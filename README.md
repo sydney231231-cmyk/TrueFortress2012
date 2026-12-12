@@ -18,3 +18,6 @@ Extract into your Steam "sourcemods" folder so you end up with
 then restart Steam. Full Windows and Linux steps are in INSTALL.txt inside the download.
 
 Server hosts: SourceMod is optional. See sourcemod_setup/README_SOURCEMOD.txt.
+
+
+CREDITS: Kridmas for letting me use their amazing hud
