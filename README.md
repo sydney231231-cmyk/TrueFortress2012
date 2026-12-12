@@ -21,3 +21,6 @@ Server hosts: SourceMod is optional. See sourcemod_setup/README_SOURCEMOD.txt.
 
 
 CREDITS: Kradmas for letting me use their amazing hud
+
+
+A steam release is planned soon 
