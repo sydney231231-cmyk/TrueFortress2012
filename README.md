@@ -20,4 +20,4 @@ then restart Steam. Full Windows and Linux steps are in INSTALL.txt inside the d
 Server hosts: SourceMod is optional. See sourcemod_setup/README_SOURCEMOD.txt.
 
 
-CREDITS: Kridmas for letting me use their amazing hud
+CREDITS: Kradmas for letting me use their amazing hud
