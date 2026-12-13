@@ -26,10 +26,8 @@ CREDITS: Kradmas for letting me use their amazing hud
 A steam release is planned soon 
  True Fortress 2012 – Public Playtest 2
 
-Changes since Playtest 1
-- The Hat With No Name is now Soldier-only, as it was in 2012. If it was equipped on Sniper, Demoman or Engineer, it gets unequipped from that class.
-- Main menu music now only plays tracks from the 2012 era; the newer menu songs (MvM onward) are replaced with era tracks.
-
+Changes since Playtest 3
+•	 dedicated-server crash fix, item fix on dedicated servers, native Linux files, and the server hosting kits.
 Install
 Delete or overwrite your old sourcemods/truefortress2012 folder, extract the new one so you end up with
   sourcemods/truefortress2012/gameinfo.txt
