@@ -3,68 +3,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>True Fortress 2012</title>
+<title>True Fortress 2012 :: News</title>
 <meta name="description" content="True Fortress 2012 is a free Team Fortress 2 mod that recreates the game as it was before Mann vs. Machine.">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="icon" href="logo.png">
 </head>
 <body>
-<div id="card">
+<div id="wrap">
 
-  <div id="header">
+  <div id="banner">
     <img src="logo.png" alt="True Fortress 2012 logo">
-    <h1 class="wordmark">True Fortress<span>2012</span></h1>
-    <div id="tabs">
-      <a class="on" href="index.html">Home</a>
-      <a href="install.html">Install</a>
-      <a href="blog.html">Blog</a>
-    </div>
+    <h1 class="name">True Fortress <b>2012</b></h1>
+    <p class="motto">"Team Fortress 2, the way you remember it."</p>
+    <div class="online">Public Playtest 5 is live</div>
   </div>
-  <div id="tabbar"></div>
 
-  <div id="content">
-    <h2>What is True Fortress 2012?</h2>
-    <p>True Fortress 2012 is a free mod for Team Fortress 2 that brings back the game as it was in the summer of 2012, just before Mann vs. Machine.</p>
-    <p>Every class's weapons have had their later balance changes rolled back to their 2012 stats. Only items from before the cutoff show up: no killstreaks, Australiums, war paints or Festives. You play on the 2012 map rotation, with classic Quickplay, the old main menu, music and loading tips.</p>
-    <p>In short: the Team Fortress 2 you remember, back the way it was.</p>
+  <div id="nav">
+    <a class="on" href="index.html">News</a>
+    <a href="install.html">Install</a>
+    <a href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">Download</a>
+    <a href="https://discord.gg/bXNUrvEXx4">Discord</a>
+  </div>
 
-    <hr class="rule">
+  <div id="ticker"><b>Latest:</b> Public Playtest 5 (build 1) is out, with automatic updates. Grab it from the Download page!</div>
 
-    <h2>Latest Posts</h2>
-    <ul class="postlist">
-      <li>
-        <a class="thumb" href="blog.html#playtest-5" aria-label="Public Playtest 5 is out"></a>
-        <div>
-          <a class="t" href="blog.html#playtest-5">Public Playtest 5 is out!</a>
-          <span class="d">December 14, 2026</span>
-          <div class="s">Automatic updates, smarter Quickplay and classic voice chat.</div>
+  <div id="main">
+    <div id="news">
+
+      <div class="post" id="playtest-5">
+        <h2 class="title">Public Playtest 5 is out!</h2>
+        <div class="meta">Posted by <b>True Fortress 2012 Team</b> on <b>December 14, 2026</b> in <b>Releases</b></div>
+        <div class="text">
+          <p>A new playtest is ready, and it's the last one you'll ever have to install by hand. Here's what's new.</p>
+
+          <h4>Automatic updates</h4>
+          <ul>
+            <li>The main menu now tells you when a newer playtest is out.</li>
+            <li>To update, close the game and run <code>Update_Windows.bat</code> (Windows) or <code>update_linux.sh</code> (Linux / Steam Deck) from the <code>truefortress2012/updater</code> folder.</li>
+            <li>The updater downloads the new build from the official release page, checks it, and keeps your settings, binds (Steam Deck binds too), loadouts and custom files.</li>
+            <li>Your previous version is kept in <code>truefortress2012_previous</code>, just in case.</li>
+          </ul>
+
+          <h4>Quickplay</h4>
+          <ul>
+            <li>Quickplay now prefers servers in your own region. If any server within 150 ms has players, it wins over servers far away.</li>
+            <li>Among nearby servers, the one with more players wins; ping breaks the tie.</li>
+            <li>Fixed a scoring bug where a server with slightly worse ping could be rated better.</li>
+            <li>Added a Quickplay button to the pause menu, so you can hop to a new server without leaving to the main menu.</li>
+          </ul>
+
+          <h4>Voice chat</h4>
+          <ul>
+            <li>Voice chat now uses a classic 2012-style low-bitrate codec.</li>
+            <li>Server hosts who prefer modern voice can set <code>sv_voicecodec steam</code> in their server.cfg.</li>
+          </ul>
+
+          <p><i>Coming from an older playtest? Back up <code>cfg/config.cfg</code> before you delete the old folder, then put it back. This is the last time you'll need to.</i></p>
         </div>
-      </li>
-      <li>
-        <a class="thumb blu" href="blog.html#welcome" aria-label="Welcome to True Fortress 2012"></a>
-        <div>
-          <a class="t" href="blog.html#welcome">Welcome to True Fortress 2012</a>
-          <span class="d">December 12, 2026</span>
-          <div class="s">The first public playtest is here!</div>
+        <div class="foot"><a href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">Download</a> &nbsp;|&nbsp; <a href="https://discord.gg/bXNUrvEXx4">Discuss on Discord</a></div>
+      </div>
+
+      <div class="post" id="welcome">
+        <h2 class="title">Welcome to True Fortress 2012</h2>
+        <div class="meta">Posted by <b>True Fortress 2012 Team</b> on <b>December 12, 2026</b> in <b>Announcements</b></div>
+        <div class="text">
+          <p>Remember Team Fortress 2 in the summer of 2012? Before Mann vs. Machine, before killstreaks, war paints and Australiums? True Fortress 2012 brings it back.</p>
+          <p>True Fortress 2012 is a free mod built on the Source SDK 2013. It recreates the game as it was just before August 15, 2012, and everything is tuned to match that era:</p>
+          <ul>
+            <li><b>Weapons with their 2012 stats.</b> Every class's weapons have had their later balance changes rolled back, one by one, using the patch notes and wiki history of the time.</li>
+            <li><b>Era-accurate items.</b> Only items released before the cutoff show up, with no killstreaks, Australiums, war paints, Festives or later Strange parts.</li>
+            <li><b>2012 maps.</b> The official map rotation from before Mann vs. Machine.</li>
+            <li><b>Classic Quickplay.</b> A Start Playing button that finds you a game, the way it used to.</li>
+            <li><b>The old feel.</b> Dropped weapons as ammo packs, the 2012 main menu, music and loading tips, classic rendering and an old-school voice codec.</li>
+          </ul>
+          <p>The mod is in public playtesting. Expect bugs, and please report anything you find on our <a href="https://discord.gg/bXNUrvEXx4">Discord</a>. See you on 2Fort!</p>
         </div>
-      </li>
-    </ul>
-    <a href="blog.html">Show more</a>
+        <div class="foot"><a href="install.html">How to install</a> &nbsp;|&nbsp; <a href="https://discord.gg/bXNUrvEXx4">Discuss on Discord</a></div>
+      </div>
 
-    <hr class="rule">
+    </div>
 
-    <div class="buttons">
-      <a class="btn get" href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">Get True Fortress 2012 now!</a>
-      <div class="btnrow">
-        <a class="btn discord" href="https://discord.gg/bXNUrvEXx4">Discord</a>
-        <a class="btn github" href="https://github.com/sydney231231-cmyk/TrueFortress2012">GitHub</a>
+    <div id="side">
+      <a class="bigbtn" href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">Download now<small>Free &bull; Windows, Linux &amp; Steam Deck</small></a>
+
+      <div class="panel">
+        <div class="head">Mod info</div>
+        <div class="body">
+          <table class="info">
+            <tr><td>Status</td><td>Public playtest</td></tr>
+            <tr><td>Current version</td><td>Playtest 5 (build 1)</td></tr>
+            <tr><td>Era</td><td>Before Aug 15, 2012</td></tr>
+            <tr><td>Price</td><td>Free</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel red">
+        <div class="head">Community</div>
+        <div class="body">
+          Find people to play with, report bugs and hear about new playtests first.
+          <a class="btn discord" href="https://discord.gg/bXNUrvEXx4">Join our Discord</a>
+          <a class="btn github" href="https://github.com/sydney231231-cmyk/TrueFortress2012">GitHub</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="head">Requirements</div>
+        <div class="body">
+          <ul>
+            <li>Steam</li>
+            <li>Team Fortress 2</li>
+            <li>Source SDK Base 2013 Multiplayer</li>
+          </ul>
+          <p style="margin:8px 0 0"><a href="install.html">Install guide &raquo;</a></p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="head">Find a game</div>
+        <div class="body">
+          Click <b>Start Playing</b> in the main menu for Quickplay, or use the <b>Servers</b> button to browse every True Fortress 2012 server.
+        </div>
       </div>
     </div>
   </div>
 
   <div id="footer">
-    <img src="logo.png" alt="">
-    <div>True Fortress 2012 is a free fan-made modification and is not affiliated with or endorsed by Valve Corporation. Valve, the Valve logo, Steam, the Steam logo, Team Fortress, the Team Fortress logo, Source and the Source logo are trademarks and/or registered trademarks of Valve Corporation.</div>
+    <div class="badges">
+      <div class="badge"><span>2012</span><span>Era rules</span></div>
+      <div class="badge blu"><span>SDK</span><span>Source 2013</span></div>
+      <div class="badge grn"><span>$0</span><span>Free mod</span></div>
+    </div>
+    True Fortress 2012 is a free fan-made modification and is not affiliated with or endorsed by Valve Corporation.<br>
+    Valve, Steam, Team Fortress and Source are trademarks and/or registered trademarks of Valve Corporation.<br>
+    Best viewed at 1024&times;768.
   </div>
 
 </div>
