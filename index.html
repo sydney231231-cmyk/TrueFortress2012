@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>True Fortress 2012 - Official Blog</title>
+<meta name="description" content="True Fortress 2012 is a free Team Fortress 2 mod that recreates the game as it was before Mann vs. Machine.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.png">
+</head>
+<body>
+<div id="page">
+
+  <div id="banner">
+    <img src="logo.png" alt="True Fortress 2012 logo">
+    <h1 class="title">True Fortress 2012</h1>
+    <p class="tagline">Team Fortress 2, the way it was before Mann vs. Machine</p>
+    <div class="stamp">Free mod</div>
+  </div>
+
+  <div id="tabs">
+    <a class="on" href="#blog">Blog</a>
+    <a href="#patch-notes">Patch Notes</a>
+    <a href="#install">Install</a>
+    <a href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">Download</a>
+    <a href="https://discord.gg/bXNUrvEXx4">Discord</a>
+  </div>
+
+  <div id="columns">
+    <div id="posts">
+      <span id="blog"></span>
+
+      <div class="post" id="patch-notes">
+        <h2><a href="#patch-notes">Public Playtest 5 Is Out</a></h2>
+        <div class="date">December 14, 2026 &mdash; Build 1</div>
+        <p>A new playtest is ready, and it's the last one you'll ever have to install by hand. Here's what's new.</p>
+
+        <h3>Automatic updates</h3>
+        <ul>
+          <li>The main menu now tells you when a newer playtest is out.</li>
+          <li>To update, close the game and run <code>Update_Windows.bat</code> (Windows) or <code>update_linux.sh</code> (Linux / Steam Deck) from the <code>truefortress2012/updater</code> folder.</li>
+          <li>The updater downloads the new build from the official release page, checks it, and keeps your settings, binds (Steam Deck binds too), loadouts and custom files.</li>
+          <li>Your previous version is kept in <code>truefortress2012_previous</code>, just in case.</li>
+        </ul>
+
+        <h3>Quickplay</h3>
+        <ul>
+          <li>Quickplay now prefers servers in your own region. If any server within 150 ms has players, it wins over servers far away.</li>
+          <li>Among nearby servers, the one with more players wins; ping breaks the tie.</li>
+          <li>Fixed a scoring bug where a server with slightly worse ping could be rated better.</li>
+          <li>Added a Quickplay button to the pause menu, so you can hop to a new server without leaving to the main menu.</li>
+        </ul>
+
+        <h3>Voice chat</h3>
+        <ul>
+          <li>Voice chat now uses a classic 2012-style low-bitrate codec.</li>
+          <li>Server hosts who prefer modern voice can set <code>sv_voicecodec steam</code> in their server.cfg.</li>
+        </ul>
+
+        <p class="signoff">Coming from an older playtest? Back up <code>cfg/config.cfg</code> before you delete the old folder, then put it back. This is the last time you'll need to.</p>
+      </div>
+
+      <div class="post" id="install">
+        <h2><a href="#install">How to Install</a></h2>
+        <div class="date">December 14, 2026</div>
+
+        <h3>You'll need</h3>
+        <ul>
+          <li>Steam</li>
+          <li>Team Fortress 2 (installed - the mod uses its game files)</li>
+          <li>Source SDK Base 2013 Multiplayer (Steam Library &rarr; Tools)</li>
+        </ul>
+
+        <h3>Windows</h3>
+        <ul>
+          <li>Close Steam.</li>
+          <li>Download the <code>.zip</code> from the <a href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">release page</a>.</li>
+          <li>Copy the <code>truefortress2012</code> folder into <code>C:\Program Files (x86)\Steam\steamapps\sourcemods\</code></li>
+          <li>Start Steam. True Fortress 2012 appears in your Library. Press Play!</li>
+        </ul>
+
+        <h3>Linux and Steam Deck</h3>
+        <ul>
+          <li>Close Steam completely.</li>
+          <li>Download the <code>_Linux.tar.gz</code> and extract it into your sourcemods folder:</li>
+        </ul>
+        <pre>mkdir -p ~/.local/share/Steam/steamapps/sourcemods
+tar -xzf TrueFortress2012_PublicPlaytest5_Linux.tar.gz -C ~/.local/share/Steam/steamapps/sourcemods</pre>
+        <ul>
+          <li>Make sure <code>sourcemods/truefortress2012/gameinfo.txt</code> exists (one <code>truefortress2012</code> folder, all lowercase).</li>
+          <li>Recommended: run it through Proton. In the Library, right-click Source SDK Base 2013 Multiplayer &rarr; Properties &rarr; Compatibility &rarr; force Proton Experimental.</li>
+          <li>Start Steam and press Play on True Fortress 2012.</li>
+        </ul>
+
+        <h3>Playing with friends</h3>
+        <ul>
+          <li>Host from the main menu with Create Server, or find a game with Quickplay or the server browser.</li>
+          <li>Everyone needs the same build of the mod.</li>
+          <li>Want to run a dedicated server? See the <code>server_setup</code> folder in the download.</li>
+        </ul>
+      </div>
+
+      <div class="post" id="welcome">
+        <h2><a href="#welcome">Welcome to True Fortress 2012</a></h2>
+        <div class="date">December 12, 2026</div>
+        <p>Remember Team Fortress 2 in the summer of 2012? Before Mann vs. Machine, before killstreaks, war paints and Australiums? True Fortress 2012 brings it back.</p>
+        <p>True Fortress 2012 is a free mod built on the Source SDK 2013. It recreates the game as it was just before August 15, 2012, and everything is tuned to match that era:</p>
+        <ul>
+          <li><b>Weapons with their 2012 stats.</b> Every class's weapons have had their later balance changes rolled back, one by one, using the patch notes and wiki history of the time.</li>
+          <li><b>Era-accurate items.</b> Only items released before the cutoff show up, with no killstreaks, Australiums, war paints, Festives or later Strange parts.</li>
+          <li><b>2012 maps.</b> The official map rotation from before Mann vs. Machine.</li>
+          <li><b>Classic Quickplay.</b> A Start Playing button that finds you a game, the way it used to.</li>
+          <li><b>The old feel.</b> Dropped weapons as ammo packs, the 2012 main menu, music and loading tips, classic rendering and an old-school voice codec.</li>
+        </ul>
+        <p>The mod is in public playtesting. Expect bugs, and please report anything you find on our <a href="https://discord.gg/bXNUrvEXx4">Discord</a>. Grab the latest playtest from the <a href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">release page</a> and see you on 2Fort!</p>
+      </div>
+    </div>
+
+    <div id="sidebar">
+      <a class="getit" href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">
+        <span class="big">Get it free!</span>
+        <span class="small">Public Playtest 5 &bull; Build 1</span>
+      </a>
+
+      <div class="box">
+        <h4>Latest playtest</h4>
+        <div class="inner">
+          <ul>
+            <li><a href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">Windows (.zip)</a></li>
+            <li><a href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">Linux / Steam Deck (.tar.gz)</a></li>
+            <li><a href="#patch-notes">What's new</a></li>
+            <li><a href="#install">How to install</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="box">
+        <h4>Community</h4>
+        <div class="inner">
+          Find people to play with, report bugs and hear about new playtests first.<br>
+          <a href="https://discord.gg/bXNUrvEXx4"><b>Join the Discord &raquo;</b></a>
+        </div>
+      </div>
+
+      <div class="box">
+        <h4>Requirements</h4>
+        <div class="inner">
+          <ul>
+            <li>Steam</li>
+            <li>Team Fortress 2</li>
+            <li>Source SDK Base 2013 Multiplayer</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="box">
+        <h4>About</h4>
+        <div class="inner">
+          True Fortress 2012 is a free, non-commercial fan mod. It is not made by, affiliated with, or endorsed by Valve.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer">
+    True Fortress 2012 is a free fan-made mod and is not affiliated with or endorsed by Valve Corporation.<br>
+    Team Fortress, the Team Fortress logo, Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation.
+  </div>
+
+</div>
+</body>
+</html>
