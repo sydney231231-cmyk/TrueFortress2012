@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install - True Fortress 2012</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.png">
+</head>
+<body>
+<div id="card">
+
+  <div id="header">
+    <img src="logo.png" alt="True Fortress 2012 logo">
+    <h1 class="wordmark">True Fortress<span>2012</span></h1>
+    <div id="tabs">
+      <a href="index.html">Home</a>
+      <a class="on" href="install.html">Install</a>
+      <a href="blog.html">Blog</a>
+    </div>
+  </div>
+  <div id="tabbar"></div>
+
+  <div id="content">
+    <h2>How to Install</h2>
+
+    <h3>You'll need</h3>
+    <ul>
+      <li>Steam</li>
+      <li>Team Fortress 2 (installed - the mod uses its game files)</li>
+      <li>Source SDK Base 2013 Multiplayer (Steam Library &rarr; Tools)</li>
+    </ul>
+
+    <h3>Windows</h3>
+    <ul>
+      <li>Close Steam.</li>
+      <li>Download the <code>.zip</code> from the <a href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">release page</a>.</li>
+      <li>Copy the <code>truefortress2012</code> folder into <code>C:\Program Files (x86)\Steam\steamapps\sourcemods\</code></li>
+      <li>Start Steam. True Fortress 2012 appears in your Library. Press Play!</li>
+    </ul>
+
+    <h3>Linux and Steam Deck</h3>
+    <ul>
+      <li>Close Steam completely.</li>
+      <li>Download the <code>_Linux.tar.gz</code> and extract it into your sourcemods folder:</li>
+    </ul>
+    <pre>mkdir -p ~/.local/share/Steam/steamapps/sourcemods
+tar -xzf TrueFortress2012_PublicPlaytest5_Linux.tar.gz -C ~/.local/share/Steam/steamapps/sourcemods</pre>
+    <ul>
+      <li>Make sure <code>sourcemods/truefortress2012/gameinfo.txt</code> exists (one <code>truefortress2012</code> folder, all lowercase).</li>
+      <li>Recommended: run it through Proton. In the Library, right-click Source SDK Base 2013 Multiplayer &rarr; Properties &rarr; Compatibility &rarr; force Proton Experimental.</li>
+      <li>Start Steam and press Play on True Fortress 2012.</li>
+    </ul>
+
+    <h3>Updating</h3>
+    <ul>
+      <li>The main menu tells you when a new playtest is out.</li>
+      <li>Close the game and run <code>Update_Windows.bat</code> or <code>update_linux.sh</code> from the <code>truefortress2012/updater</code> folder. Your settings and binds are kept.</li>
+    </ul>
+
+    <h3>Playing with friends</h3>
+    <ul>
+      <li>Host from the main menu with Create Server, or find a game with Quickplay or the server browser.</li>
+      <li>Everyone needs the same build of the mod.</li>
+      <li>Want to run a dedicated server? See the <code>server_setup</code> folder in the download.</li>
+    </ul>
+
+    <hr class="rule">
+
+    <div class="buttons">
+      <a class="btn get" href="https://github.com/sydney231231-cmyk/TrueFortress2012/releases">Get True Fortress 2012 now!</a>
+      <div class="btnrow">
+        <a class="btn discord" href="https://discord.gg/bXNUrvEXx4">Discord</a>
+        <a class="btn github" href="https://github.com/sydney231231-cmyk/TrueFortress2012">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer">
+    <img src="logo.png" alt="">
+    <div>True Fortress 2012 is a free fan-made modification and is not affiliated with or endorsed by Valve Corporation. Valve, the Valve logo, Steam, the Steam logo, Team Fortress, the Team Fortress logo, Source and the Source logo are trademarks and/or registered trademarks of Valve Corporation.</div>
+  </div>
+
+</div>
+</body>
+</html>

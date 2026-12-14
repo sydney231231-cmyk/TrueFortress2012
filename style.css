@@ -6,244 +6,209 @@
 
 * { box-sizing: border-box; }
 
-html { background: #1f160f; }
+html { background: #bfaea6; }
 
 body {
     margin: 0;
-    color: #3b2e22;
-    font: 14px/1.6 "Libre Franklin", Verdana, sans-serif;
+    padding: 30px 12px 50px;
+    color: #e6ddd3;
+    font: 15px/1.5 "Libre Franklin", Verdana, sans-serif;
     background:
-        radial-gradient(ellipse at 50% 0%, rgba(150, 80, 30, 0.35) 0%, rgba(0, 0, 0, 0) 60%),
-        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.015) 0 2px, rgba(0, 0, 0, 0.02) 2px 4px),
-        #1f160f;
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 1px, rgba(0, 0, 0, 0.025) 1px 3px),
+        linear-gradient(#3b2a24 0px, #5e4a43 180px, #c5b4ab 420px, #bfaea6 100%) no-repeat;
     min-height: 100vh;
 }
 
-a { color: #b5501b; }
-a:hover { color: #e0752e; }
+a { color: #7fb4e8; }
+a:hover { color: #a9cff5; }
 
-#page {
-    width: 1000px;
+#card {
+    width: 520px;
     max-width: 100%;
     margin: 0 auto;
-    padding: 24px 0 40px;
+    background: #312b28;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
 
-/* ---------- Banner ---------- */
-#banner {
+/* ---------- Header ---------- */
+#header {
     position: relative;
-    height: 230px;
-    border: 3px solid #120c07;
-    border-radius: 6px 6px 0 0;
-    overflow: hidden;
+    height: 160px;
     background:
-        repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.07) 0 14px, rgba(0, 0, 0, 0) 14px 28px),
-        radial-gradient(ellipse at 25% 40%, rgba(255, 200, 120, 0.35) 0%, rgba(0, 0, 0, 0) 55%),
-        linear-gradient(#c96a24 0%, #9a4517 55%, #5a250c 100%);
-    box-shadow: inset 0 -30px 60px rgba(0, 0, 0, 0.45), 0 6px 18px rgba(0, 0, 0, 0.6);
+        repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.05) 0 12px, rgba(0, 0, 0, 0) 12px 24px),
+        linear-gradient(#efa257, #e38c3f);
+    clip-path: polygon(0 10px, 24px 0, 100% 12px, 100% 100%, 0 100%);
 }
 
-#banner img {
+#header img {
     position: absolute;
-    left: 28px;
-    top: 21px;
-    width: 188px;
-    height: 188px;
-    border: 4px solid #2b1c11;
-    border-radius: 8px;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+    left: 18px;
+    top: 22px;
+    width: 92px;
+    height: 92px;
+    border: 3px solid #4a2f1f;
+    border-radius: 6px;
 }
 
-#banner .title {
+#header .wordmark {
     position: absolute;
-    left: 250px;
-    top: 52px;
+    left: 124px;
+    top: 30px;
     margin: 0;
-    font: 900 52px/1 "League Spartan", "Arial Black", sans-serif;
-    letter-spacing: 1px;
+    font: 900 50px/0.9 "League Spartan", "Arial Black", sans-serif;
     text-transform: uppercase;
-    color: #f4e6c3;
-    text-shadow: 0 3px 0 #3a1a08, 0 6px 14px rgba(0, 0, 0, 0.6);
+    color: #5a3a2a;
+    letter-spacing: -1px;
+    text-shadow: 2px 2px 0 #f7c58c;
 }
 
-#banner .tagline {
-    position: absolute;
-    left: 254px;
-    top: 128px;
-    margin: 0;
-    font: bold 15px/1.4 "Libre Franklin", Verdana, sans-serif;
-    color: #f9dcae;
-    text-shadow: 0 2px 3px rgba(0, 0, 0, 0.7);
-    text-transform: uppercase;
-    letter-spacing: 2px;
+#header .wordmark span {
+    display: block;
+    margin-top: 2px;
+    text-align: right;
+    font-size: 40px;
+    color: #fff6e6;
+    text-shadow: 0 2px 0 #9b5320, 0 4px 8px rgba(0, 0, 0, 0.25);
 }
 
-#banner .stamp {
-    position: absolute;
-    right: 26px;
-    bottom: 22px;
-    padding: 6px 14px;
-    border: 3px solid #f4e6c3;
-    border-radius: 4px;
-    font: 900 16px "League Spartan", "Arial Black", sans-serif;
-    color: #f4e6c3;
-    transform: rotate(-6deg);
-    text-transform: uppercase;
-    opacity: 0.85;
-}
-
-/* ---------- Tab bar ---------- */
 #tabs {
+    position: absolute;
+    left: 10px;
+    bottom: 0;
     display: flex;
-    gap: 4px;
-    padding: 8px 10px 0;
-    background: linear-gradient(#3d2b1d, #2a1d13);
-    border-left: 3px solid #120c07;
-    border-right: 3px solid #120c07;
+    gap: 2px;
 }
 
 #tabs a {
     display: block;
-    padding: 8px 20px 7px;
+    padding: 5px 10px 2px;
     border-radius: 5px 5px 0 0;
-    background: linear-gradient(#6e4a2f, #4d3220);
-    color: #e9d8b4;
+    color: #6a4430;
     font: 900 13px "League Spartan", "Arial Black", sans-serif;
-    letter-spacing: 1px;
     text-transform: uppercase;
     text-decoration: none;
 }
 
-#tabs a:hover,
-#tabs a.on {
-    background: linear-gradient(#e07a2f, #b2541b);
-    color: #fff4dc;
+#tabs a:hover { color: #3b2418; }
+#tabs a.on { background: #5b5653; color: #ffffff; }
+
+#tabbar { height: 14px; background: #5b5653; }
+
+/* ---------- Content ---------- */
+#content { padding: 22px 24px 8px; }
+
+#content h1,
+#content h2 {
+    margin: 0 0 12px;
+    color: #f2ebe2;
+    font: 700 24px/1.2 "Libre Franklin", Verdana, sans-serif;
 }
 
-/* ---------- Columns ---------- */
-#columns {
-    display: flex;
-    gap: 20px;
-    padding: 20px;
-    background: #2f2117;
-    border: 3px solid #120c07;
-    border-top: 0;
-    border-radius: 0 0 6px 6px;
-}
-
-#posts { flex: 1 1 auto; min-width: 0; }
-#sidebar { flex: 0 0 290px; }
-
-/* ---------- Posts ---------- */
-.post {
-    margin-bottom: 22px;
-    padding: 22px 28px 18px;
-    background: linear-gradient(#f2e8cc, #e8dab6);
-    border: 1px solid #b39b6d;
-    border-radius: 4px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
-}
-
-.post h2 {
-    margin: 0;
-    font: 900 22px/1.2 "League Spartan", "Arial Black", sans-serif;
-    text-transform: uppercase;
-    color: #8c3a12;
-}
-
-.post h2 a { color: inherit; text-decoration: none; }
-
-.post .date {
-    margin: 4px 0 14px;
-    padding-bottom: 10px;
-    border-bottom: 3px double #b39b6d;
-    color: #7d6a52;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.post h3 {
+#content h3 {
     margin: 18px 0 6px;
-    font: 900 14px "League Spartan", "Arial Black", sans-serif;
+    color: #f7d9a8;
+    font: 900 15px "League Spartan", "Arial Black", sans-serif;
     text-transform: uppercase;
-    color: #5a3416;
 }
 
-.post ul { margin: 6px 0 10px; padding-left: 22px; }
-.post li { margin: 3px 0; }
+#content p { margin: 0 0 14px; }
+#content ul { margin: 4px 0 14px; padding-left: 22px; }
+#content li { margin: 3px 0; }
 
-.post code,
-.post pre {
-    font: 12px Consolas, "Courier New", monospace;
-    background: #d8c69c;
-    border-radius: 3px;
+hr.rule {
+    width: 90%;
+    margin: 26px auto;
+    border: 0;
+    border-top: 3px solid #565049;
 }
 
-.post code { padding: 1px 4px; }
-.post pre { padding: 8px 10px; overflow-x: auto; white-space: pre-wrap; }
+code, pre { font: 13px Consolas, "Courier New", monospace; background: #45403b; border-radius: 3px; }
+code { padding: 1px 4px; }
+pre { padding: 8px 10px; overflow-x: auto; white-space: pre-wrap; }
 
-.post .signoff {
-    margin-top: 14px;
-    font-style: italic;
-    color: #6b5843;
-}
+/* ---------- Post list (home) ---------- */
+#content .postlist { list-style: none; margin: 0; padding: 0; }
+.postlist li { display: flex; gap: 16px; margin: 0 0 20px; }
 
-/* ---------- Sidebar ---------- */
-.getit {
+.thumb {
     display: block;
-    margin-bottom: 18px;
-    padding: 16px 10px 14px;
-    border: 3px solid #120c07;
+    flex: 0 0 200px;
+    height: 112px;
+    border: 2px solid #6a625b;
     border-radius: 6px;
-    background: linear-gradient(#f08a3a, #c25a1c 60%, #9a4114);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-    color: #fff4dc;
+    background:
+        url("logo.png") center / 76px no-repeat,
+        repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.08) 0 10px, rgba(0, 0, 0, 0) 10px 20px),
+        linear-gradient(#b05a22, #5a2a10);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.thumb.blu {
+    background:
+        url("logo.png") center / 76px no-repeat,
+        repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.08) 0 10px, rgba(0, 0, 0, 0) 10px 20px),
+        linear-gradient(#4f6a86, #26323f);
+}
+
+.postlist .t { display: block; color: #f7d9a8; font: 700 19px/1.2 "Libre Franklin", Verdana, sans-serif; text-decoration: none; }
+.postlist .t:hover { color: #ffe9c4; }
+.postlist .d { display: block; color: #cfc4b8; font-size: 14px; }
+.postlist .s { margin-top: 8px; font-size: 14px; }
+
+/* ---------- Full posts (blog) ---------- */
+.post .date { margin: -8px 0 14px; color: #b9ad9f; font-size: 13px; }
+.post .signoff { font-style: italic; color: #cfc4b8; }
+
+/* ---------- Buttons ---------- */
+.buttons { width: 90%; margin: 0 auto 22px; }
+
+.btn {
+    display: block;
+    padding: 9px 12px 7px;
+    border-radius: 3px;
     text-align: center;
     text-decoration: none;
-    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
-}
-
-.getit:hover { background: linear-gradient(#ff9c4c, #d4682a 60%, #a84a18); color: #fff; }
-.getit .big { display: block; font: 900 26px/1.1 "League Spartan", "Arial Black", sans-serif; text-transform: uppercase; }
-.getit .small { display: block; margin-top: 4px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
-
-.box {
-    margin-bottom: 18px;
-    background: #e8dab6;
-    border: 1px solid #b39b6d;
-    border-radius: 4px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
-    overflow: hidden;
-}
-
-.box h4 {
-    margin: 0;
-    padding: 7px 12px;
-    background: linear-gradient(#6e4a2f, #4d3220);
-    color: #f4e6c3;
-    font: 900 12px "League Spartan", "Arial Black", sans-serif;
-    letter-spacing: 1px;
+    font: 900 15px "League Spartan", "Arial Black", sans-serif;
     text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.35);
 }
 
-.box .inner { padding: 10px 12px; font-size: 13px; }
-.box ul { margin: 0; padding-left: 18px; }
+.btn.get {
+    margin-bottom: 14px;
+    padding: 12px 12px 9px;
+    font-size: 22px;
+    color: #7a4b31;
+    background: linear-gradient(#fff7c9, #f8dc86);
+}
+
+.btn.get:hover { background: linear-gradient(#fffbe0, #fce59f); color: #5e3622; }
+
+.btnrow { display: flex; gap: 30px; }
+.btnrow .btn { flex: 1; color: #fff; }
+.btn.discord { background: linear-gradient(#6d7fd6, #4b5bb0); }
+.btn.discord:hover { background: linear-gradient(#7d8fe6, #5868c0); color: #fff; }
+.btn.github { background: linear-gradient(#5a5a5a, #353535); }
+.btn.github:hover { background: linear-gradient(#6a6a6a, #444); color: #fff; }
 
 /* ---------- Footer ---------- */
 #footer {
-    margin-top: 16px;
-    color: #9b8669;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 10px 14px;
+    background: #5b5653;
+    color: #e8e2dc;
     font-size: 11px;
-    text-align: center;
+    line-height: 1.4;
 }
 
-#footer a { color: #c98a55; }
+#footer img { width: 44px; height: 44px; border-radius: 4px; opacity: 0.75; filter: grayscale(1); }
 
-@media (max-width: 860px) {
-    #columns { flex-direction: column; }
-    #sidebar { flex-basis: auto; }
-    #banner .title { font-size: 34px; left: 230px; }
-    #banner .tagline { left: 232px; top: 100px; font-size: 11px; }
-    #banner .stamp { display: none; }
+@media (max-width: 520px) {
+    #header .wordmark { font-size: 34px; left: 110px; }
+    #header .wordmark span { font-size: 28px; }
+    .postlist li { flex-direction: column; }
+    .thumb { flex-basis: 112px; }
+    .btnrow { flex-direction: column; gap: 10px; }
 }
