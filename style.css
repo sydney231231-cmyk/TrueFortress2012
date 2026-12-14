@@ -1,4 +1,8 @@
-/* True Fortress 2012 - site stylesheet. Original CSS, no third-party images or fonts. */
+/* True Fortress 2012 - site stylesheet. Original CSS, no third-party images.
+   Fonts: League Spartan and Libre Franklin, SIL Open Font License 1.1 (see fonts/*-OFL.txt), served from this site. */
+
+@font-face { font-family: "League Spartan"; src: url("fonts/LeagueSpartan.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Libre Franklin"; src: url("fonts/LibreFranklin.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
 
 * { box-sizing: border-box; }
 
@@ -7,7 +11,7 @@ html { background: #1f160f; }
 body {
     margin: 0;
     color: #3b2e22;
-    font: 13px/1.6 Verdana, Geneva, Tahoma, sans-serif;
+    font: 14px/1.6 "Libre Franklin", Verdana, sans-serif;
     background:
         radial-gradient(ellipse at 50% 0%, rgba(150, 80, 30, 0.35) 0%, rgba(0, 0, 0, 0) 60%),
         repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.015) 0 2px, rgba(0, 0, 0, 0.02) 2px 4px),
@@ -55,7 +59,7 @@ a:hover { color: #e0752e; }
     left: 250px;
     top: 52px;
     margin: 0;
-    font: 900 52px/1 "Arial Black", "Arial Bold", Impact, sans-serif;
+    font: 900 52px/1 "League Spartan", "Arial Black", sans-serif;
     letter-spacing: 1px;
     text-transform: uppercase;
     color: #f4e6c3;
@@ -67,7 +71,7 @@ a:hover { color: #e0752e; }
     left: 254px;
     top: 128px;
     margin: 0;
-    font: bold 15px/1.4 Verdana, Geneva, sans-serif;
+    font: bold 15px/1.4 "Libre Franklin", Verdana, sans-serif;
     color: #f9dcae;
     text-shadow: 0 2px 3px rgba(0, 0, 0, 0.7);
     text-transform: uppercase;
@@ -81,7 +85,7 @@ a:hover { color: #e0752e; }
     padding: 6px 14px;
     border: 3px solid #f4e6c3;
     border-radius: 4px;
-    font: 900 16px "Arial Black", Impact, sans-serif;
+    font: 900 16px "League Spartan", "Arial Black", sans-serif;
     color: #f4e6c3;
     transform: rotate(-6deg);
     text-transform: uppercase;
@@ -104,7 +108,7 @@ a:hover { color: #e0752e; }
     border-radius: 5px 5px 0 0;
     background: linear-gradient(#6e4a2f, #4d3220);
     color: #e9d8b4;
-    font: 900 13px "Arial Black", Impact, sans-serif;
+    font: 900 13px "League Spartan", "Arial Black", sans-serif;
     letter-spacing: 1px;
     text-transform: uppercase;
     text-decoration: none;
@@ -142,7 +146,7 @@ a:hover { color: #e0752e; }
 
 .post h2 {
     margin: 0;
-    font: 900 22px/1.2 "Arial Black", Impact, sans-serif;
+    font: 900 22px/1.2 "League Spartan", "Arial Black", sans-serif;
     text-transform: uppercase;
     color: #8c3a12;
 }
@@ -161,7 +165,7 @@ a:hover { color: #e0752e; }
 
 .post h3 {
     margin: 18px 0 6px;
-    font: 900 14px "Arial Black", Impact, sans-serif;
+    font: 900 14px "League Spartan", "Arial Black", sans-serif;
     text-transform: uppercase;
     color: #5a3416;
 }
@@ -201,7 +205,7 @@ a:hover { color: #e0752e; }
 }
 
 .getit:hover { background: linear-gradient(#ff9c4c, #d4682a 60%, #a84a18); color: #fff; }
-.getit .big { display: block; font: 900 26px/1.1 "Arial Black", Impact, sans-serif; text-transform: uppercase; }
+.getit .big { display: block; font: 900 26px/1.1 "League Spartan", "Arial Black", sans-serif; text-transform: uppercase; }
 .getit .small { display: block; margin-top: 4px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
 
 .box {
@@ -218,12 +222,12 @@ a:hover { color: #e0752e; }
     padding: 7px 12px;
     background: linear-gradient(#6e4a2f, #4d3220);
     color: #f4e6c3;
-    font: 900 12px "Arial Black", Impact, sans-serif;
+    font: 900 12px "League Spartan", "Arial Black", sans-serif;
     letter-spacing: 1px;
     text-transform: uppercase;
 }
 
-.box .inner { padding: 10px 12px; font-size: 12px; }
+.box .inner { padding: 10px 12px; font-size: 13px; }
 .box ul { margin: 0; padding-left: 18px; }
 
 /* ---------- Footer ---------- */
