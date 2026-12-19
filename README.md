@@ -28,11 +28,3 @@ CREDITS: Kradmas for letting me use their amazing hud
 
 
 A steam release is planned soon 
- True Fortress 2012 – Public Playtest 2
-
-Changes since Playtest 3
-•	 dedicated-server crash fix, item fix on dedicated servers, native Linux files, and the server hosting kits.
-Install
-Delete or overwrite your old sourcemods/truefortress2012 folder, extract the new one so you end up with
-  sourcemods/truefortress2012/gameinfo.txt
-and restart Steam. Full steps are in INSTALL.txt.
