@@ -4,7 +4,7 @@ import type { ImageMetadata } from "astro";
 import Layout from "../layouts/default.astro";
 import cosmetics from "../data/cosmetics.json";
 
-type Cosmetic = { name: string; icon: string | null; classes: string[] };
+type Cosmetic = { name: string; def: number; icon: string | null; classes: string[] };
 type Group = { key: string; name: string; items: Cosmetic[] };
 
 const groups = (cosmetics as Group[]).filter((group) => group.items.length > 0);
@@ -34,6 +34,12 @@ const className = (key: string) => key.charAt(0).toUpperCase() + key.slice(1);
       <span class="tf2-number">{total}</span> cosmetics from before August 15, 2012 can be equipped in True Fortress 2012.
       Anything newer is hidden from your backpack.
     </p>
+    <div class="links cosmetic-sort" role="group" aria-label="Sort cosmetics" hidden>
+      <span class="cosmetic-sort-label">Sort:</span>
+      <button type="button" class="cosmetic-sort-button" data-sort="name" aria-pressed="true">A-Z</button>
+      <button type="button" class="cosmetic-sort-button" data-sort="oldest" aria-pressed="false">Oldest first</button>
+      <button type="button" class="cosmetic-sort-button" data-sort="newest" aria-pressed="false">Newest first</button>
+    </div>
     <nav class="links class-jump" aria-label="Jump to class">
       {groups.map((group) => {
         const icon = jumpIcon(group.key);
@@ -58,10 +64,10 @@ const className = (key: string) => key.charAt(0).toUpperCase() + key.slice(1);
             <span class="cosmetic-count">{group.items.length}</span>
           </h2>
           <div class="cosmetic-grid">
-            {group.items.map((item) => {
+            {group.items.map((item, index) => {
               const icon = item.icon ? cosmeticIcon(item.icon) : undefined;
               return (
-                <article class="question revert-card cosmetic-card">
+                <article class="question revert-card cosmetic-card" data-name-order={index} data-release={item.def}>
                   {icon && <Image src={icon} alt="" width={128} height={128} class="weapon-icon" loading="lazy" decoding="async" />}
                   <h3>{item.name}</h3>
                   {group.key === "multi" && <p class="cosmetic-classes">{item.classes.map(className).join(", ")}</p>}
@@ -73,5 +79,28 @@ const className = (key: string) => key.charAt(0).toUpperCase() + key.slice(1);
       );
     })}
   </div>
+
+  <script>
+    const wrap = document.querySelector<HTMLElement>(".cosmetic-sort");
+    if (wrap) {
+      const buttons = [...wrap.querySelectorAll<HTMLButtonElement>("button[data-sort]")];
+      const grids = [...document.querySelectorAll<HTMLElement>(".cosmetic-grid")];
+      const num = (card: Element, key: string) => Number((card as HTMLElement).dataset[key]);
+      const sortBy = (mode: string) => {
+        for (const grid of grids) {
+          const cards = [...grid.children];
+          cards.sort((a, b) => {
+            if (mode === "name") return num(a, "nameOrder") - num(b, "nameOrder");
+            const diff = num(a, "release") - num(b, "release");
+            return (mode === "newest" ? -diff : diff) || num(a, "nameOrder") - num(b, "nameOrder");
+          });
+          grid.append(...cards);
+        }
+        for (const button of buttons) button.setAttribute("aria-pressed", String(button.dataset.sort === mode));
+      };
+      for (const button of buttons) button.addEventListener("click", () => sortBy(button.dataset.sort ?? "name"));
+      wrap.hidden = false;
+    }
+  </script>
 
 </Layout>

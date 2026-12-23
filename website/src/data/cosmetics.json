@@ -5,6 +5,7 @@
   "items": [
    {
     "name": "A Rather Festive Tree",
+    "def": 341,
     "icon": "341",
     "classes": [
      "scout",
@@ -20,6 +21,7 @@
    },
    {
     "name": "Alien Swarm Parasite",
+    "def": 189,
     "icon": "189",
     "classes": [
      "scout",
@@ -35,6 +37,7 @@
    },
    {
     "name": "Amber's Rad As All Hell Hat",
+    "def": 136,
     "icon": "136",
     "classes": [
      "scout",
@@ -50,6 +53,7 @@
    },
    {
     "name": "Aperture Labs Hard Hat",
+    "def": 420,
     "icon": "420",
     "classes": [
      "scout",
@@ -65,6 +69,7 @@
    },
    {
     "name": "The Athletic Supporter",
+    "def": 345,
     "icon": "345",
     "classes": [
      "scout",
@@ -80,6 +85,7 @@
    },
    {
     "name": "Atomic Accolade",
+    "def": 767,
     "icon": "767",
     "classes": [
      "scout",
@@ -95,6 +101,7 @@
    },
    {
     "name": "Awesomenauts Badge",
+    "def": 818,
     "icon": "818",
     "classes": [
      "scout",
@@ -110,6 +117,7 @@
    },
    {
     "name": "B.M.O.C.",
+    "def": 666,
     "icon": "666",
     "classes": [
      "scout",
@@ -125,6 +133,7 @@
    },
    {
     "name": "Balloonicorn",
+    "def": 738,
     "icon": "738",
     "classes": [
      "scout",
@@ -140,6 +149,7 @@
    },
    {
     "name": "Benefactor's Kanmuri",
+    "def": 409,
     "icon": "409",
     "classes": [
      "scout",
@@ -155,6 +165,7 @@
    },
    {
     "name": "Bill's Hat",
+    "def": 126,
     "icon": "126",
     "classes": [
      "scout",
@@ -170,6 +181,7 @@
    },
    {
     "name": "Bolgan Family Crest",
+    "def": 704,
     "icon": "704",
     "classes": [
      "scout",
@@ -185,6 +197,7 @@
    },
    {
     "name": "Bolt Action Blitzer",
+    "def": 756,
     "icon": "756",
     "classes": [
      "scout",
@@ -200,6 +213,7 @@
    },
    {
     "name": "Bombinomicon",
+    "def": 583,
     "icon": "583",
     "classes": [
      "scout",
@@ -215,6 +229,7 @@
    },
    {
     "name": "Bounty Hat",
+    "def": 332,
     "icon": "332",
     "classes": [
      "scout",
@@ -230,6 +245,7 @@
    },
    {
     "name": "Bronze Dueling Badge",
+    "def": 242,
     "icon": "242",
     "classes": [
      "scout",
@@ -245,6 +261,7 @@
    },
    {
     "name": "Brown Bomber",
+    "def": 671,
     "icon": "671",
     "classes": [
      "scout",
@@ -260,6 +277,7 @@
    },
    {
     "name": "Cheater's Lament",
+    "def": 125,
     "icon": "125",
     "classes": [
      "scout",
@@ -275,6 +293,7 @@
    },
    {
     "name": "Clan Pride",
+    "def": 625,
     "icon": "625",
     "classes": [
      "scout",
@@ -290,6 +309,7 @@
    },
    {
     "name": "Companion Cube Pin",
+    "def": 299,
     "icon": "299",
     "classes": [
      "scout",
@@ -305,6 +325,7 @@
    },
    {
     "name": "Company Man",
+    "def": 523,
     "icon": "523",
     "classes": [
      "scout",
@@ -320,6 +341,7 @@
    },
    {
     "name": "Demoman Mask",
+    "def": 271,
     "icon": "271",
     "classes": [
      "scout",
@@ -335,6 +357,7 @@
    },
    {
     "name": "Deus Specs",
+    "def": 522,
     "icon": "522",
     "classes": [
      "scout",
@@ -350,6 +373,7 @@
    },
    {
     "name": "Dr's Dapper Topper",
+    "def": 252,
     "icon": "252",
     "classes": [
      "scout",
@@ -365,6 +389,7 @@
    },
    {
     "name": "Dr. Grordbort's Copper Crest",
+    "def": 592,
     "icon": "592",
     "classes": [
      "scout",
@@ -380,6 +405,7 @@
    },
    {
     "name": "Dr. Grordbort's Crest",
+    "def": 443,
     "icon": "443",
     "classes": [
      "scout",
@@ -395,6 +421,7 @@
    },
    {
     "name": "Dr. Grordbort's Silver Crest",
+    "def": 636,
     "icon": "636",
     "classes": [
      "scout",
@@ -410,6 +437,7 @@
    },
    {
     "name": "Dueler",
+    "def": 711,
     "icon": "711",
     "classes": [
      "scout",
@@ -425,6 +453,7 @@
    },
    {
     "name": "Earbuds",
+    "def": 143,
     "icon": "143",
     "classes": [
      "scout",
@@ -440,6 +469,7 @@
    },
    {
     "name": "Ebenezer",
+    "def": 675,
     "icon": "675",
     "classes": [
      "scout",
@@ -455,6 +485,7 @@
    },
    {
     "name": "Ellis' Cap",
+    "def": 263,
     "icon": "263",
     "classes": [
      "scout",
@@ -470,6 +501,7 @@
    },
    {
     "name": "Engineer Mask",
+    "def": 275,
     "icon": "275",
     "classes": [
      "scout",
@@ -485,6 +517,7 @@
    },
    {
     "name": "First Place - ETF2L Highlander Tournament",
+    "def": 499,
     "icon": "499",
     "classes": [
      "scout",
@@ -500,6 +533,7 @@
    },
    {
     "name": "First Place - Gamers With Jobs Tournament",
+    "def": 496,
     "icon": "496",
     "classes": [
      "scout",
@@ -515,6 +549,7 @@
    },
    {
     "name": "Flair!",
+    "def": 619,
     "icon": "619",
     "classes": [
      "scout",
@@ -530,6 +565,7 @@
    },
    {
     "name": "Frontline Field Recorder",
+    "def": 302,
     "icon": "302",
     "classes": [
      "scout",
@@ -545,6 +581,7 @@
    },
    {
     "name": "Full Head of Steam",
+    "def": 668,
     "icon": "668",
     "classes": [
      "scout",
@@ -560,6 +597,7 @@
    },
    {
     "name": "Gentle Munitionne of Leisure",
+    "def": 774,
     "icon": "774",
     "classes": [
      "scout",
@@ -575,6 +613,7 @@
    },
    {
     "name": "Ghastlier Gibus",
+    "def": 279,
     "icon": "279",
     "classes": [
      "scout",
@@ -590,6 +629,7 @@
    },
    {
     "name": "Ghastlierest Gibus",
+    "def": 116,
     "icon": "116",
     "classes": [
      "scout",
@@ -605,6 +645,7 @@
    },
    {
     "name": "Ghastly Gibus",
+    "def": 584,
     "icon": "584",
     "classes": [
      "scout",
@@ -620,6 +661,7 @@
    },
    {
     "name": "Gifting Man from Gifting Land",
+    "def": 712,
     "icon": "712",
     "classes": [
      "scout",
@@ -635,6 +677,7 @@
    },
    {
     "name": "Gold Dueling Badge",
+    "def": 244,
     "icon": "244",
     "classes": [
      "scout",
@@ -650,6 +693,7 @@
    },
    {
     "name": "Grizzled Veteran",
+    "def": 164,
     "icon": "164",
     "classes": [
      "scout",
@@ -665,6 +709,7 @@
    },
    {
     "name": "Hat of Undeniable Wealth and Respect",
+    "def": 334,
     "icon": "334",
     "classes": [
      "scout",
@@ -680,6 +725,7 @@
    },
    {
     "name": "Heavy Mask",
+    "def": 273,
     "icon": "273",
     "classes": [
      "scout",
@@ -695,6 +741,7 @@
    },
    {
     "name": "Holiday Headcase",
+    "def": 667,
     "icon": "667",
     "classes": [
      "scout",
@@ -710,6 +757,7 @@
    },
    {
     "name": "Horrific Headsplitter",
+    "def": 291,
     "icon": "291",
     "classes": [
      "scout",
@@ -725,6 +773,7 @@
    },
    {
     "name": "Horseless Headless Horsemann's Head",
+    "def": 278,
     "icon": "278",
     "classes": [
      "scout",
@@ -740,6 +789,7 @@
    },
    {
     "name": "Hot Dogger",
+    "def": 614,
     "icon": "614",
     "classes": [
      "scout",
@@ -755,6 +805,7 @@
    },
    {
     "name": "Human Cannonball",
+    "def": 817,
     "icon": "817",
     "classes": [
      "scout",
@@ -770,6 +821,7 @@
    },
    {
     "name": "Humanitarian's Hachimaki",
+    "def": 408,
     "icon": "408",
     "classes": [
      "scout",
@@ -785,6 +837,7 @@
    },
    {
     "name": "J.Axer's Dapper Topper",
+    "def": 134,
     "icon": "134",
     "classes": [
      "scout",
@@ -800,6 +853,7 @@
    },
    {
     "name": "Killer Exclusive",
+    "def": 538,
     "icon": "538",
     "classes": [
      "scout",
@@ -815,6 +869,7 @@
    },
    {
     "name": "License to Maim",
+    "def": 296,
     "icon": "296",
     "classes": [
      "scout",
@@ -830,6 +885,7 @@
    },
    {
     "name": "Lo-Fi Longwave",
+    "def": 470,
     "icon": "470",
     "classes": [
      "scout",
@@ -845,6 +901,7 @@
    },
    {
     "name": "Magnanimous Monarch",
+    "def": 410,
     "icon": "410",
     "classes": [
      "scout",
@@ -860,6 +917,7 @@
    },
    {
     "name": "Mann Co. Cap",
+    "def": 261,
     "icon": "261",
     "classes": [
      "scout",
@@ -875,6 +933,7 @@
    },
    {
     "name": "Manniversary Paper Hat",
+    "def": 598,
     "icon": "598",
     "classes": [
      "scout",
@@ -890,6 +949,7 @@
    },
    {
     "name": "Map Maker's Medallion",
+    "def": 717,
     "icon": "717",
     "classes": [
      "scout",
@@ -905,6 +965,7 @@
    },
    {
     "name": "Mark of the Saint",
+    "def": 586,
     "icon": "586",
     "classes": [
      "scout",
@@ -920,6 +981,7 @@
    },
    {
     "name": "Marxman",
+    "def": 816,
     "icon": "816",
     "classes": [
      "scout",
@@ -935,6 +997,7 @@
    },
    {
     "name": "Max's Severed Head",
+    "def": 162,
     "icon": "162",
     "classes": [
      "scout",
@@ -950,6 +1013,7 @@
    },
    {
     "name": "Medic Mask",
+    "def": 272,
     "icon": "272",
     "classes": [
      "scout",
@@ -965,6 +1029,7 @@
    },
    {
     "name": "Merc Medal",
+    "def": 718,
     "icon": "718",
     "classes": [
      "scout",
@@ -980,6 +1045,7 @@
    },
    {
     "name": "Merc's Pride Scarf",
+    "def": 541,
     "icon": "541",
     "classes": [
      "scout",
@@ -995,6 +1061,7 @@
    },
    {
     "name": "Mercenary",
+    "def": 166,
     "icon": "166",
     "classes": [
      "scout",
@@ -1010,6 +1077,7 @@
    },
    {
     "name": "Mildly Disturbing Halloween Mask",
+    "def": 115,
     "icon": "115",
     "classes": [
      "scout",
@@ -1025,6 +1093,7 @@
    },
    {
     "name": "Modest Pile of Hat",
+    "def": 139,
     "icon": "139",
     "classes": [
      "scout",
@@ -1040,6 +1109,7 @@
    },
    {
     "name": "MONOCULUS!",
+    "def": 581,
     "icon": "581",
     "classes": [
      "scout",
@@ -1055,6 +1125,7 @@
    },
    {
     "name": "Noble Amassment of Hats",
+    "def": 137,
     "icon": "137",
     "classes": [
      "scout",
@@ -1070,6 +1141,7 @@
    },
    {
     "name": "Participant - ETF2L Highlander Tournament",
+    "def": 502,
     "icon": "502",
     "classes": [
      "scout",
@@ -1085,6 +1157,7 @@
    },
    {
     "name": "Participant - Gamers With Jobs Tournament",
+    "def": 498,
     "icon": "498",
     "classes": [
      "scout",
@@ -1100,6 +1173,7 @@
    },
    {
     "name": "Philateler",
+    "def": 713,
     "icon": "713",
     "classes": [
      "scout",
@@ -1115,6 +1189,7 @@
    },
    {
     "name": "Photo Badge",
+    "def": 623,
     "icon": "623",
     "classes": [
      "scout",
@@ -1130,6 +1205,7 @@
    },
    {
     "name": "Platinum Dueling Badge",
+    "def": 245,
     "icon": "245",
     "classes": [
      "scout",
@@ -1145,6 +1221,7 @@
    },
    {
     "name": "Point and Shoot",
+    "def": 634,
     "icon": "634",
     "classes": [
      "scout",
@@ -1160,6 +1237,7 @@
    },
    {
     "name": "Polycount Pin",
+    "def": 262,
     "icon": "262",
     "classes": [
      "scout",
@@ -1175,6 +1253,7 @@
    },
    {
     "name": "Primeval Warrior",
+    "def": 170,
     "icon": "170",
     "classes": [
      "scout",
@@ -1190,6 +1269,7 @@
    },
    {
     "name": "Professor Speks",
+    "def": 343,
     "icon": "343",
     "classes": [
      "scout",
@@ -1205,6 +1285,7 @@
    },
    {
     "name": "Proof of Purchase",
+    "def": 471,
     "icon": "471",
     "classes": [
      "scout",
@@ -1220,6 +1301,7 @@
    },
    {
     "name": "Pyro Mask",
+    "def": 276,
     "icon": "276",
     "classes": [
      "scout",
@@ -1235,6 +1317,7 @@
    },
    {
     "name": "Pyrovision Goggles",
+    "def": 743,
     "icon": "743",
     "classes": [
      "scout",
@@ -1250,6 +1333,7 @@
    },
    {
     "name": "Reissued License to Maim",
+    "def": 1204,
     "icon": "1204",
     "classes": [
      "scout",
@@ -1265,6 +1349,7 @@
    },
    {
     "name": "Resurrection Associate Pin",
+    "def": 422,
     "icon": "422",
     "classes": [
      "scout",
@@ -1280,6 +1365,7 @@
    },
    {
     "name": "Saxton Hale Mask",
+    "def": 277,
     "icon": "277",
     "classes": [
      "scout",
@@ -1295,6 +1381,7 @@
    },
    {
     "name": "Scout Mask",
+    "def": 268,
     "icon": "268",
     "classes": [
      "scout",
@@ -1310,6 +1397,7 @@
    },
    {
     "name": "Seal Mask",
+    "def": 582,
     "icon": "582",
     "classes": [
      "scout",
@@ -1325,6 +1413,7 @@
    },
    {
     "name": "Second Place - ETF2L Highlander Tournament",
+    "def": 500,
     "icon": "500",
     "classes": [
      "scout",
@@ -1340,6 +1429,7 @@
    },
    {
     "name": "Second Place - Gamers With Jobs Tournament",
+    "def": 497,
     "icon": "497",
     "classes": [
      "scout",
@@ -1355,6 +1445,7 @@
    },
    {
     "name": "Silver Dueling Badge",
+    "def": 243,
     "icon": "243",
     "classes": [
      "scout",
@@ -1370,6 +1461,7 @@
    },
    {
     "name": "Sniper Mask",
+    "def": 269,
     "icon": "269",
     "classes": [
      "scout",
@@ -1385,6 +1477,7 @@
    },
    {
     "name": "Soldier Mask",
+    "def": 270,
     "icon": "270",
     "classes": [
      "scout",
@@ -1400,6 +1493,7 @@
    },
    {
     "name": "Soldier of Fortune",
+    "def": 165,
     "icon": "165",
     "classes": [
      "scout",
@@ -1415,6 +1509,7 @@
    },
    {
     "name": "Something Special For Someone Special",
+    "def": 5075,
     "icon": "5075",
     "classes": [
      "scout",
@@ -1430,6 +1525,7 @@
    },
    {
     "name": "SpaceChem Pin",
+    "def": 432,
     "icon": "432",
     "classes": [
      "scout",
@@ -1445,6 +1541,7 @@
    },
    {
     "name": "Spine-Chilling Skull",
+    "def": 287,
     "icon": "287",
     "classes": [
      "scout",
@@ -1460,6 +1557,7 @@
    },
    {
     "name": "Spine-Chilling Skull 2011",
+    "def": 576,
     "icon": "576",
     "classes": [
      "scout",
@@ -1475,6 +1573,7 @@
    },
    {
     "name": "Spine-Cooling Skull",
+    "def": 579,
     "icon": "579",
     "classes": [
      "scout",
@@ -1490,6 +1589,7 @@
    },
    {
     "name": "Spine-Tingling Skull",
+    "def": 578,
     "icon": "578",
     "classes": [
      "scout",
@@ -1505,6 +1605,7 @@
    },
    {
     "name": "Spine-Twisting Skull",
+    "def": 580,
     "icon": "580",
     "classes": [
      "scout",
@@ -1520,6 +1621,7 @@
    },
    {
     "name": "Spiral Sallet",
+    "def": 473,
     "icon": "473",
     "classes": [
      "scout",
@@ -1535,6 +1637,7 @@
    },
    {
     "name": "Spirit of Giving",
+    "def": 655,
     "icon": "655",
     "classes": [
      "scout",
@@ -1550,6 +1653,7 @@
    },
    {
     "name": "Spy Mask",
+    "def": 274,
     "icon": "274",
     "classes": [
      "scout",
@@ -1565,6 +1669,7 @@
    },
    {
     "name": "Summer Hat",
+    "def": 492,
     "icon": "492",
     "classes": [
      "scout",
@@ -1580,6 +1685,7 @@
    },
    {
     "name": "Summer Shades",
+    "def": 486,
     "icon": "486",
     "classes": [
      "scout",
@@ -1595,6 +1701,7 @@
    },
    {
     "name": "TF Birthday Hat 2011",
+    "def": 537,
     "icon": "537",
     "classes": [
      "scout",
@@ -1610,6 +1717,7 @@
    },
    {
     "name": "Third Place - ETF2L Highlander Tournament",
+    "def": 501,
     "icon": "501",
     "classes": [
      "scout",
@@ -1625,6 +1733,7 @@
    },
    {
     "name": "Top Notch",
+    "def": 640,
     "icon": "640",
     "classes": [
      "scout",
@@ -1640,6 +1749,7 @@
    },
    {
     "name": "Towering Pillar of Hats",
+    "def": 135,
     "icon": "135",
     "classes": [
      "scout",
@@ -1655,6 +1765,7 @@
    },
    {
     "name": "Treasure Hat",
+    "def": 333,
     "icon": "333",
     "classes": [
      "scout",
@@ -1670,6 +1781,7 @@
    },
    {
     "name": "UGC Highlander Euro Iron",
+    "def": 693,
     "icon": "693",
     "classes": [
      "scout",
@@ -1685,6 +1797,7 @@
    },
    {
     "name": "UGC Highlander Euro Participant",
+    "def": 698,
     "icon": "698",
     "classes": [
      "scout",
@@ -1700,6 +1813,7 @@
    },
    {
     "name": "UGC Highlander Euro Platinum",
+    "def": 684,
     "icon": "684",
     "classes": [
      "scout",
@@ -1715,6 +1829,7 @@
    },
    {
     "name": "UGC Highlander Euro Silver",
+    "def": 689,
     "icon": "689",
     "classes": [
      "scout",
@@ -1730,6 +1845,7 @@
    },
    {
     "name": "UGC Highlander Iron 1st Place",
+    "def": 510,
     "icon": "510",
     "classes": [
      "scout",
@@ -1745,6 +1861,7 @@
    },
    {
     "name": "UGC Highlander Iron 2nd Place",
+    "def": 511,
     "icon": "511",
     "classes": [
      "scout",
@@ -1760,6 +1877,7 @@
    },
    {
     "name": "UGC Highlander Iron 3rd Place",
+    "def": 512,
     "icon": "512",
     "classes": [
      "scout",
@@ -1775,6 +1893,7 @@
    },
    {
     "name": "UGC Highlander Participant",
+    "def": 503,
     "icon": "503",
     "classes": [
      "scout",
@@ -1790,6 +1909,7 @@
    },
    {
     "name": "UGC Highlander Platinum 1st Place",
+    "def": 504,
     "icon": "504",
     "classes": [
      "scout",
@@ -1805,6 +1925,7 @@
    },
    {
     "name": "UGC Highlander Platinum 2nd Place",
+    "def": 505,
     "icon": "505",
     "classes": [
      "scout",
@@ -1820,6 +1941,7 @@
    },
    {
     "name": "UGC Highlander Platinum 3rd Place",
+    "def": 506,
     "icon": "506",
     "classes": [
      "scout",
@@ -1835,6 +1957,7 @@
    },
    {
     "name": "UGC Highlander Platinum Participant",
+    "def": 683,
     "icon": "683",
     "classes": [
      "scout",
@@ -1850,6 +1973,7 @@
    },
    {
     "name": "UGC Highlander Silver 1st Place",
+    "def": 507,
     "icon": "507",
     "classes": [
      "scout",
@@ -1865,6 +1989,7 @@
    },
    {
     "name": "UGC Highlander Silver 2nd Place",
+    "def": 508,
     "icon": "508",
     "classes": [
      "scout",
@@ -1880,6 +2005,7 @@
    },
    {
     "name": "UGC Highlander Silver 3rd Place",
+    "def": 509,
     "icon": "509",
     "classes": [
      "scout",
@@ -1895,6 +2021,7 @@
    },
    {
     "name": "UGC Highlander Silver Participant",
+    "def": 688,
     "icon": "688",
     "classes": [
      "scout",
@@ -1910,6 +2037,7 @@
    },
    {
     "name": "UGC Highlander Tin 1st Place",
+    "def": 694,
     "icon": "694",
     "classes": [
      "scout",
@@ -1925,6 +2053,7 @@
    },
    {
     "name": "UGC Highlander Tin 2nd Place",
+    "def": 695,
     "icon": "695",
     "classes": [
      "scout",
@@ -1940,6 +2069,7 @@
    },
    {
     "name": "UGC Highlander Tin 3rd Place",
+    "def": 696,
     "icon": "696",
     "classes": [
      "scout",
@@ -1955,6 +2085,7 @@
    },
    {
     "name": "Uncle Sam",
+    "def": 138,
     "icon": "138",
     "classes": [
      "scout",
@@ -1970,6 +2101,7 @@
    },
    {
     "name": "Voodoo Juju",
+    "def": 289,
     "icon": "289",
     "classes": [
      "scout",
@@ -1985,6 +2117,7 @@
    },
    {
     "name": "Warsworn Helmet",
+    "def": 702,
     "icon": "702",
     "classes": [
      "scout",
@@ -2000,6 +2133,7 @@
    },
    {
     "name": "Wiki Cap",
+    "def": 260,
     "icon": "260",
     "classes": [
      "scout",
@@ -2015,6 +2149,7 @@
    },
    {
     "name": "World Traveler's Hat",
+    "def": 1899,
     "icon": "1899",
     "classes": [
      "scout",
@@ -2036,6 +2171,7 @@
   "items": [
    {
     "name": "All-Father",
+    "def": 647,
     "icon": "647",
     "classes": [
      "soldier",
@@ -2044,6 +2180,7 @@
    },
    {
     "name": "Champ Stamp",
+    "def": 815,
     "icon": "815",
     "classes": [
      "scout",
@@ -2054,6 +2191,7 @@
    },
    {
     "name": "Doublecross-Comm",
+    "def": 766,
     "icon": "766",
     "classes": [
      "sniper",
@@ -2062,6 +2200,7 @@
    },
    {
     "name": "Dr. Whoa",
+    "def": 639,
     "icon": "639",
     "classes": [
      "medic",
@@ -2070,6 +2209,7 @@
    },
    {
     "name": "Itsy Bitsy Spyer",
+    "def": 646,
     "icon": "646",
     "classes": [
      "engineer",
@@ -2078,6 +2218,7 @@
    },
    {
     "name": "Ornament Armament",
+    "def": 641,
     "icon": "641",
     "classes": [
      "soldier",
@@ -2087,6 +2228,7 @@
    },
    {
     "name": "Pocket Medic",
+    "def": 392,
     "icon": "392",
     "classes": [
      "soldier",
@@ -2095,6 +2237,7 @@
    },
    {
     "name": "Private Eye",
+    "def": 388,
     "icon": "388",
     "classes": [
      "demoman",
@@ -2104,6 +2247,7 @@
    },
    {
     "name": "Professor's Pineapple",
+    "def": 768,
     "icon": "768",
     "classes": [
      "soldier",
@@ -2113,6 +2257,7 @@
    },
    {
     "name": "Scrap Pack",
+    "def": 754,
     "icon": "754",
     "classes": [
      "pyro",
@@ -2121,6 +2266,7 @@
    },
    {
     "name": "Team Captain",
+    "def": 378,
     "icon": "378",
     "classes": [
      "soldier",
@@ -2130,6 +2276,7 @@
    },
    {
     "name": "Teufort Tooth Kicker",
+    "def": 734,
     "icon": "734",
     "classes": [
      "scout",
@@ -2141,6 +2288,7 @@
    },
    {
     "name": "Triad Trinket",
+    "def": 814,
     "icon": "814",
     "classes": [
      "scout",
@@ -2158,6 +2306,7 @@
   "items": [
    {
     "name": "B-Ankh!",
+    "def": 547,
     "icon": "547",
     "classes": [
      "scout"
@@ -2165,6 +2314,7 @@
    },
    {
     "name": "Backwards Ballcap",
+    "def": 617,
     "icon": "617",
     "classes": [
      "scout"
@@ -2172,6 +2322,7 @@
    },
    {
     "name": "Ball-Kicking Boots",
+    "def": 540,
     "icon": "540",
     "classes": [
      "scout"
@@ -2179,6 +2330,7 @@
    },
    {
     "name": "Baseball Bill's Sports Shine",
+    "def": 111,
     "icon": "111",
     "classes": [
      "scout"
@@ -2186,6 +2338,7 @@
    },
    {
     "name": "Batter's Helmet",
+    "def": 52,
     "icon": "52",
     "classes": [
      "scout"
@@ -2193,6 +2346,7 @@
    },
    {
     "name": "Big Elfin Deal",
+    "def": 652,
     "icon": "652",
     "classes": [
      "scout"
@@ -2200,6 +2354,7 @@
    },
    {
     "name": "Bombing Run",
+    "def": 249,
     "icon": "249",
     "classes": [
      "scout"
@@ -2207,6 +2362,7 @@
    },
    {
     "name": "Bonk Boy",
+    "def": 451,
     "icon": "451",
     "classes": [
      "scout"
@@ -2214,6 +2370,7 @@
    },
    {
     "name": "Bonk Helm",
+    "def": 106,
     "icon": "106",
     "classes": [
      "scout"
@@ -2221,6 +2378,7 @@
    },
    {
     "name": "Bootie Time",
+    "def": 653,
     "icon": "653",
     "classes": [
      "scout"
@@ -2228,6 +2386,7 @@
    },
    {
     "name": "Boston Boom-Bringer",
+    "def": 707,
     "icon": "707",
     "classes": [
      "scout"
@@ -2235,6 +2394,7 @@
    },
    {
     "name": "Cross-Comm Express",
+    "def": 765,
     "icon": "765",
     "classes": [
      "scout"
@@ -2242,6 +2402,7 @@
    },
    {
     "name": "Dillinger's Duffel",
+    "def": 781,
     "icon": "781",
     "classes": [
      "scout"
@@ -2249,6 +2410,7 @@
    },
    {
     "name": "The El Jefe",
+    "def": 539,
     "icon": "539",
     "classes": [
      "scout"
@@ -2256,6 +2418,7 @@
    },
    {
     "name": "The Essential Accessories",
+    "def": 347,
     "icon": "347",
     "classes": [
      "scout"
@@ -2263,6 +2426,7 @@
    },
    {
     "name": "Fast Learner",
+    "def": 722,
     "icon": "722",
     "classes": [
      "scout"
@@ -2270,6 +2434,7 @@
    },
    {
     "name": "Fed-Fightin' Fedora",
+    "def": 780,
     "icon": "780",
     "classes": [
      "scout"
@@ -2277,6 +2442,7 @@
    },
    {
     "name": "Flip-Flops",
+    "def": 490,
     "icon": "490",
     "classes": [
      "scout"
@@ -2284,6 +2450,7 @@
    },
    {
     "name": "Flipped Trilby",
+    "def": 324,
     "icon": "324",
     "classes": [
      "scout"
@@ -2291,6 +2458,7 @@
    },
    {
     "name": "Front Runner",
+    "def": 760,
     "icon": "760",
     "classes": [
      "scout"
@@ -2298,6 +2466,7 @@
    },
    {
     "name": "Futankhamun",
+    "def": 548,
     "icon": "548",
     "classes": [
      "scout"
@@ -2305,6 +2474,7 @@
    },
    {
     "name": "Hermes",
+    "def": 633,
     "icon": "633",
     "classes": [
      "scout"
@@ -2312,6 +2482,7 @@
    },
    {
     "name": "Hero's Tail",
+    "def": 453,
     "icon": "453",
     "classes": [
      "scout"
@@ -2319,6 +2490,7 @@
    },
    {
     "name": "Lucky No. 42",
+    "def": 491,
     "icon": "491",
     "classes": [
      "scout"
@@ -2326,6 +2498,7 @@
    },
    {
     "name": "Milkman",
+    "def": 219,
     "icon": "219",
     "classes": [
      "scout"
@@ -2333,6 +2506,7 @@
    },
    {
     "name": "Planeswalker Goggles",
+    "def": 468,
     "icon": "468",
     "classes": [
      "scout"
@@ -2340,6 +2514,7 @@
    },
    {
     "name": "Sign of the Wolf's School",
+    "def": 454,
     "icon": "454",
     "classes": [
      "scout"
@@ -2347,6 +2522,7 @@
    },
    {
     "name": "Stereoscopic Shades",
+    "def": 630,
     "icon": "630",
     "classes": [
      "scout"
@@ -2354,6 +2530,7 @@
    },
    {
     "name": "The Superfan",
+    "def": 346,
     "icon": "346",
     "classes": [
      "scout"
@@ -2361,6 +2538,7 @@
    },
    {
     "name": "Troublemaker's Tossle Cap",
+    "def": 150,
     "icon": "150",
     "classes": [
      "scout"
@@ -2368,6 +2546,7 @@
    },
    {
     "name": "Void Monk Hair",
+    "def": 788,
     "icon": "788",
     "classes": [
      "scout"
@@ -2375,6 +2554,7 @@
    },
    {
     "name": "Whoopee Cap",
+    "def": 174,
     "icon": "174",
     "classes": [
      "scout"
@@ -2382,6 +2562,7 @@
    },
    {
     "name": "Wrap Battler",
+    "def": 546,
     "icon": "546",
     "classes": [
      "scout"
@@ -2389,6 +2570,7 @@
    },
    {
     "name": "Ye Olde Baker Boy",
+    "def": 107,
     "icon": "107",
     "classes": [
      "scout"
@@ -2402,6 +2584,7 @@
   "items": [
    {
     "name": "Armored Authority",
+    "def": 445,
     "icon": "445",
     "classes": [
      "soldier"
@@ -2409,6 +2592,7 @@
    },
    {
     "name": "Battle Bob",
+    "def": 719,
     "icon": "719",
     "classes": [
      "soldier"
@@ -2416,6 +2600,7 @@
    },
    {
     "name": "Brain Bucket",
+    "def": 434,
     "icon": "434",
     "classes": [
      "soldier"
@@ -2423,6 +2608,7 @@
    },
    {
     "name": "Captain's Cocktails",
+    "def": 731,
     "icon": "731",
     "classes": [
      "soldier"
@@ -2430,6 +2616,7 @@
    },
    {
     "name": "Chieftain's Challenge",
+    "def": 250,
     "icon": "250",
     "classes": [
      "soldier"
@@ -2437,6 +2624,7 @@
    },
    {
     "name": "Conquistador",
+    "def": 721,
     "icon": "721",
     "classes": [
      "soldier"
@@ -2444,6 +2632,7 @@
    },
    {
     "name": "Cross-Comm Crash Helmet",
+    "def": 764,
     "icon": "764",
     "classes": [
      "soldier"
@@ -2451,6 +2640,7 @@
    },
    {
     "name": "Defiant Spartan",
+    "def": 340,
     "icon": "340",
     "classes": [
      "soldier"
@@ -2458,6 +2648,7 @@
    },
    {
     "name": "Exquisite Rack",
+    "def": 339,
     "icon": "339",
     "classes": [
      "soldier"
@@ -2465,6 +2656,7 @@
    },
    {
     "name": "Fancy Dress Uniform",
+    "def": 446,
     "icon": "446",
     "classes": [
      "soldier"
@@ -2472,6 +2664,7 @@
    },
    {
     "name": "Furious Fukaamigasa",
+    "def": 395,
     "icon": "395",
     "classes": [
      "soldier"
@@ -2479,6 +2672,7 @@
    },
    {
     "name": "Gentle Manne's Service Medal",
+    "def": 121,
     "icon": "121",
     "classes": [
      "soldier"
@@ -2486,6 +2680,7 @@
    },
    {
     "name": "Grenadier's Softcap",
+    "def": 227,
     "icon": "227",
     "classes": [
      "soldier"
@@ -2493,6 +2688,7 @@
    },
    {
     "name": "Hat with No Name",
+    "def": 631,
     "icon": "631",
     "classes": [
      "soldier"
@@ -2500,6 +2696,7 @@
    },
    {
     "name": "Helmet without a Home",
+    "def": 732,
     "icon": "732",
     "classes": [
      "soldier"
@@ -2507,6 +2704,7 @@
    },
    {
     "name": "Hero's Hachimaki",
+    "def": 360,
     "icon": "360",
     "classes": [
      "soldier"
@@ -2514,6 +2712,7 @@
    },
    {
     "name": "Honcho's Headgear",
+    "def": 391,
     "icon": "391",
     "classes": [
      "soldier"
@@ -2521,6 +2720,7 @@
    },
    {
     "name": "Idiot Box",
+    "def": 555,
     "icon": "555",
     "classes": [
      "soldier"
@@ -2528,6 +2728,7 @@
    },
    {
     "name": "Infernal Impaler",
+    "def": 575,
     "icon": "575",
     "classes": [
      "soldier"
@@ -2535,6 +2736,7 @@
    },
    {
     "name": "Jumper's Jeepcap",
+    "def": 417,
     "icon": "417",
     "classes": [
      "soldier"
@@ -2542,6 +2744,7 @@
    },
    {
     "name": "Killer's Kabuto",
+    "def": 152,
     "icon": "152",
     "classes": [
      "soldier"
@@ -2549,6 +2752,7 @@
    },
    {
     "name": "Kringle Collection",
+    "def": 650,
     "icon": "650",
     "classes": [
      "soldier"
@@ -2556,6 +2760,7 @@
    },
    {
     "name": "Lord Cockswain's Novelty Mutton Chops and Pipe",
+    "def": 440,
     "icon": "440",
     "classes": [
      "soldier"
@@ -2563,6 +2768,7 @@
    },
    {
     "name": "Lord Cockswain's Pith Helmet",
+    "def": 439,
     "icon": "439",
     "classes": [
      "soldier"
@@ -2570,6 +2776,7 @@
    },
    {
     "name": "Lucky Shot",
+    "def": 701,
     "icon": "701",
     "classes": [
      "soldier"
@@ -2577,6 +2784,7 @@
    },
    {
     "name": "Lumbricus Lid",
+    "def": 240,
     "icon": "240",
     "classes": [
      "soldier"
@@ -2584,6 +2792,7 @@
    },
    {
     "name": "Salty Dog",
+    "def": 611,
     "icon": "611",
     "classes": [
      "soldier"
@@ -2591,6 +2800,7 @@
    },
    {
     "name": "Sergeant's Drill Hat",
+    "def": 183,
     "icon": "183",
     "classes": [
      "soldier"
@@ -2598,6 +2808,7 @@
    },
    {
     "name": "Shoestring Budget",
+    "def": 557,
     "icon": "557",
     "classes": [
      "soldier"
@@ -2605,6 +2816,7 @@
    },
    {
     "name": "Soldier's Stash",
+    "def": 54,
     "icon": "54",
     "classes": [
      "soldier"
@@ -2612,6 +2824,7 @@
    },
    {
     "name": "Stahlhelm",
+    "def": 516,
     "icon": "516",
     "classes": [
      "soldier"
@@ -2619,6 +2832,7 @@
    },
    {
     "name": "Stainless Pot",
+    "def": 98,
     "icon": "98",
     "classes": [
      "soldier"
@@ -2626,6 +2840,7 @@
    },
    {
     "name": "Steel Pipes",
+    "def": 556,
     "icon": "556",
     "classes": [
      "soldier"
@@ -2633,6 +2848,7 @@
    },
    {
     "name": "Stout Shako",
+    "def": 251,
     "icon": "251",
     "classes": [
      "soldier"
@@ -2640,6 +2856,7 @@
    },
    {
     "name": "Tyrant's Helm",
+    "def": 99,
     "icon": "99",
     "classes": [
      "soldier"
@@ -2653,6 +2870,7 @@
   "items": [
    {
     "name": "Apparition's Aspect",
+    "def": 571,
     "icon": "571",
     "classes": [
      "pyro"
@@ -2660,6 +2878,7 @@
    },
    {
     "name": "Attendant",
+    "def": 213,
     "icon": "213",
     "classes": [
      "pyro"
@@ -2667,6 +2886,7 @@
    },
    {
     "name": "Birdcage",
+    "def": 615,
     "icon": "615",
     "classes": [
      "pyro"
@@ -2674,6 +2894,7 @@
    },
    {
     "name": "Blazing Bull",
+    "def": 549,
     "icon": "549",
     "classes": [
      "pyro"
@@ -2681,6 +2902,7 @@
    },
    {
     "name": "Brigade Helm",
+    "def": 105,
     "icon": "105",
     "classes": [
      "pyro"
@@ -2688,6 +2910,7 @@
    },
    {
     "name": "Bubble Pipe",
+    "def": 597,
     "icon": "597",
     "classes": [
      "pyro"
@@ -2695,6 +2918,7 @@
    },
    {
     "name": "Burning Bongos",
+    "def": 746,
     "icon": "746",
     "classes": [
      "pyro"
@@ -2702,6 +2926,7 @@
    },
    {
     "name": "Connoisseur's Cap",
+    "def": 394,
     "icon": "394",
     "classes": [
      "pyro"
@@ -2709,6 +2934,7 @@
    },
    {
     "name": "Cremator's Conscience",
+    "def": 632,
     "icon": "632",
     "classes": [
      "pyro"
@@ -2716,6 +2942,7 @@
    },
    {
     "name": "Dead Cone",
+    "def": 435,
     "icon": "435",
     "classes": [
      "pyro"
@@ -2723,6 +2950,7 @@
    },
    {
     "name": "Fallen Angel",
+    "def": 550,
     "icon": "550",
     "classes": [
      "pyro"
@@ -2730,6 +2958,7 @@
    },
    {
     "name": "Flamboyant Flamenco",
+    "def": 627,
     "icon": "627",
     "classes": [
      "pyro"
@@ -2737,6 +2966,7 @@
    },
    {
     "name": "Foster's Facade",
+    "def": 335,
     "icon": "335",
     "classes": [
      "pyro"
@@ -2744,6 +2974,7 @@
    },
    {
     "name": "Handyman's Handle",
+    "def": 253,
     "icon": "253",
     "classes": [
      "pyro"
@@ -2751,6 +2982,7 @@
    },
    {
     "name": "HazMat Headcase",
+    "def": 783,
     "icon": "783",
     "classes": [
      "pyro"
@@ -2758,6 +2990,7 @@
    },
    {
     "name": "Head Warmer",
+    "def": 644,
     "icon": "644",
     "classes": [
      "pyro"
@@ -2765,6 +2998,7 @@
    },
    {
     "name": "Hottie's Hoodie",
+    "def": 377,
     "icon": "377",
     "classes": [
      "pyro"
@@ -2772,6 +3006,7 @@
    },
    {
     "name": "Infernal Orchestrina",
+    "def": 745,
     "icon": "745",
     "classes": [
      "pyro"
@@ -2779,6 +3014,7 @@
    },
    {
     "name": "Jingle Belt",
+    "def": 651,
     "icon": "651",
     "classes": [
      "pyro"
@@ -2786,6 +3022,7 @@
    },
    {
     "name": "Last Breath",
+    "def": 570,
     "icon": "570",
     "classes": [
      "pyro"
@@ -2793,6 +3030,7 @@
    },
    {
     "name": "Little Buddy",
+    "def": 612,
     "icon": "612",
     "classes": [
      "pyro"
@@ -2800,6 +3038,7 @@
    },
    {
     "name": "Madame Dixie",
+    "def": 321,
     "icon": "321",
     "classes": [
      "pyro"
@@ -2807,6 +3046,7 @@
    },
    {
     "name": "Moonman Backpack",
+    "def": 596,
     "icon": "596",
     "classes": [
      "pyro"
@@ -2814,6 +3054,7 @@
    },
    {
     "name": "Napper's Respite",
+    "def": 248,
     "icon": "248",
     "classes": [
      "pyro"
@@ -2821,6 +3062,7 @@
    },
    {
     "name": "Old Guadalajara",
+    "def": 247,
     "icon": "247",
     "classes": [
      "pyro"
@@ -2828,6 +3070,7 @@
    },
    {
     "name": "Prancer's Pride",
+    "def": 318,
     "icon": "318",
     "classes": [
      "pyro"
@@ -2835,6 +3078,7 @@
    },
    {
     "name": "Pyro's Beanie",
+    "def": 51,
     "icon": "51",
     "classes": [
      "pyro"
@@ -2842,6 +3086,7 @@
    },
    {
     "name": "Pyromancer's Mask",
+    "def": 316,
     "icon": "316",
     "classes": [
      "pyro"
@@ -2849,6 +3094,7 @@
    },
    {
     "name": "Respectless Rubber Glove",
+    "def": 102,
     "icon": "102",
     "classes": [
      "pyro"
@@ -2856,6 +3102,7 @@
    },
    {
     "name": "Russian Rocketeer",
+    "def": 820,
     "icon": "820",
     "classes": [
      "pyro"
@@ -2863,6 +3110,7 @@
    },
    {
     "name": "Sight for Sore Eyes",
+    "def": 387,
     "icon": "387",
     "classes": [
      "pyro"
@@ -2870,6 +3118,7 @@
    },
    {
     "name": "Stately Steel Toe",
+    "def": 481,
     "icon": "481",
     "classes": [
      "pyro"
@@ -2877,6 +3126,7 @@
    },
    {
     "name": "Stockbroker's Scarf",
+    "def": 336,
     "icon": "336",
     "classes": [
      "pyro"
@@ -2884,6 +3134,7 @@
    },
    {
     "name": "Tail from the Crypt",
+    "def": 551,
     "icon": "551",
     "classes": [
      "pyro"
@@ -2891,6 +3142,7 @@
    },
    {
     "name": "Tribal Bones",
+    "def": 787,
     "icon": "787",
     "classes": [
      "pyro"
@@ -2898,6 +3150,7 @@
    },
    {
     "name": "Triboniophorus Tyrannus",
+    "def": 151,
     "icon": "151",
     "classes": [
      "pyro"
@@ -2905,6 +3158,7 @@
    },
    {
     "name": "Triclops",
+    "def": 761,
     "icon": "761",
     "classes": [
      "pyro"
@@ -2912,6 +3166,7 @@
    },
    {
     "name": "Vintage Merryweather",
+    "def": 182,
     "icon": "182",
     "classes": [
      "pyro"
@@ -2919,6 +3174,7 @@
    },
    {
     "name": "Waxy Wayfinder",
+    "def": 753,
     "icon": "753",
     "classes": [
      "pyro"
@@ -2926,6 +3182,7 @@
    },
    {
     "name": "Whiskered Gentleman",
+    "def": 175,
     "icon": "175",
     "classes": [
      "pyro"
@@ -2939,6 +3196,7 @@
   "items": [
    {
     "name": "A Whiff of the Old Brimstone",
+    "def": 610,
     "icon": "610",
     "classes": [
      "demoman"
@@ -2946,6 +3204,7 @@
    },
    {
     "name": "Aladdin's Private Reserve",
+    "def": 708,
     "icon": "708",
     "classes": [
      "demoman"
@@ -2953,6 +3212,7 @@
    },
    {
     "name": "Bird-Man of Aberdeen",
+    "def": 776,
     "icon": "776",
     "classes": [
      "demoman"
@@ -2960,6 +3220,7 @@
    },
    {
     "name": "Bolgan",
+    "def": 703,
     "icon": "703",
     "classes": [
      "demoman"
@@ -2967,6 +3228,7 @@
    },
    {
     "name": "Buccaneer's Bicorne",
+    "def": 607,
     "icon": "607",
     "classes": [
      "demoman"
@@ -2974,6 +3236,7 @@
    },
    {
     "name": "Carouser's Capotain",
+    "def": 259,
     "icon": "259",
     "classes": [
      "demoman"
@@ -2981,6 +3244,7 @@
    },
    {
     "name": "Conjurer's Cowl",
+    "def": 465,
     "icon": "465",
     "classes": [
      "demoman"
@@ -2988,6 +3252,7 @@
    },
    {
     "name": "Dangeresque, Too?",
+    "def": 295,
     "icon": "295",
     "classes": [
      "demoman"
@@ -2995,6 +3260,7 @@
    },
    {
     "name": "Demoman's Fro",
+    "def": 47,
     "icon": "47",
     "classes": [
      "demoman"
@@ -3002,6 +3268,7 @@
    },
    {
     "name": "Glengarry Bonnet",
+    "def": 100,
     "icon": "100",
     "classes": [
      "demoman"
@@ -3009,6 +3276,7 @@
    },
    {
     "name": "Grenadier Helm",
+    "def": 786,
     "icon": "786",
     "classes": [
      "demoman"
@@ -3016,6 +3284,7 @@
    },
    {
     "name": "Hair of the Dog",
+    "def": 543,
     "icon": "543",
     "classes": [
      "demoman"
@@ -3023,6 +3292,7 @@
    },
    {
     "name": "Hustler's Hallmark",
+    "def": 146,
     "icon": "146",
     "classes": [
      "demoman"
@@ -3030,6 +3300,7 @@
    },
    {
     "name": "Liquor Locker",
+    "def": 771,
     "icon": "771",
     "classes": [
      "demoman"
@@ -3037,6 +3308,7 @@
    },
    {
     "name": "Mask of the Shaman",
+    "def": 514,
     "icon": "514",
     "classes": [
      "demoman"
@@ -3044,6 +3316,7 @@
    },
    {
     "name": "Pickled Paws",
+    "def": 545,
     "icon": "545",
     "classes": [
      "demoman"
@@ -3051,6 +3324,7 @@
    },
    {
     "name": "Prince Tavish's Crown",
+    "def": 342,
     "icon": "342",
     "classes": [
      "demoman"
@@ -3058,6 +3332,7 @@
    },
    {
     "name": "Reggaelator",
+    "def": 390,
     "icon": "390",
     "classes": [
      "demoman"
@@ -3065,6 +3340,7 @@
    },
    {
     "name": "Reissued Dangeresque, Too?",
+    "def": 1203,
     "icon": "1203",
     "classes": [
      "demoman"
@@ -3072,6 +3348,7 @@
    },
    {
     "name": "Rimmed Raincatcher",
+    "def": 216,
     "icon": "216",
     "classes": [
      "demoman"
@@ -3079,6 +3356,7 @@
    },
    {
     "name": "Samur-Eye",
+    "def": 359,
     "icon": "359",
     "classes": [
      "demoman"
@@ -3086,6 +3364,7 @@
    },
    {
     "name": "Scotch Bonnet",
+    "def": 306,
     "icon": "306",
     "classes": [
      "demoman"
@@ -3093,6 +3372,7 @@
    },
    {
     "name": "Scotsman's Stove Pipe",
+    "def": 120,
     "icon": "120",
     "classes": [
      "demoman"
@@ -3100,6 +3380,7 @@
    },
    {
     "name": "Scottish Snarl",
+    "def": 544,
     "icon": "544",
     "classes": [
      "demoman"
@@ -3107,6 +3388,7 @@
    },
    {
     "name": "Snapped Pupil",
+    "def": 709,
     "icon": "709",
     "classes": [
      "demoman"
@@ -3114,6 +3396,7 @@
    },
    {
     "name": "Sober Stuntman",
+    "def": 255,
     "icon": "255",
     "classes": [
      "demoman"
@@ -3121,6 +3404,7 @@
    },
    {
     "name": "Sultan's Ceremonial",
+    "def": 403,
     "icon": "403",
     "classes": [
      "demoman"
@@ -3128,6 +3412,7 @@
    },
    {
     "name": "Tam O' Shanter",
+    "def": 480,
     "icon": "480",
     "classes": [
      "demoman"
@@ -3135,6 +3420,7 @@
    },
    {
     "name": "Tavish DeGroot Experience",
+    "def": 604,
     "icon": "604",
     "classes": [
      "demoman"
@@ -3142,6 +3428,7 @@
    },
    {
     "name": "Tippler's Tricorne",
+    "def": 179,
     "icon": "179",
     "classes": [
      "demoman"
@@ -3155,6 +3442,7 @@
   "items": [
    {
     "name": "Apparatchik's Apparel",
+    "def": 777,
     "icon": "777",
     "classes": [
      "heavy"
@@ -3162,6 +3450,7 @@
    },
    {
     "name": "Big Chief",
+    "def": 309,
     "icon": "309",
     "classes": [
      "heavy"
@@ -3169,6 +3458,7 @@
    },
    {
     "name": "Big Steel Jaw of Summer Fun",
+    "def": 485,
     "icon": "485",
     "classes": [
      "heavy"
@@ -3176,6 +3466,7 @@
    },
    {
     "name": "Cadaver's Cranium",
+    "def": 290,
     "icon": "290",
     "classes": [
      "heavy"
@@ -3183,6 +3474,7 @@
    },
    {
     "name": "Can Opener",
+    "def": 561,
     "icon": "561",
     "classes": [
      "heavy"
@@ -3190,6 +3482,7 @@
    },
    {
     "name": "Capo's Capper",
+    "def": 427,
     "icon": "427",
     "classes": [
      "heavy"
@@ -3197,6 +3490,7 @@
    },
    {
     "name": "Cold War Luchador",
+    "def": 585,
     "icon": "585",
     "classes": [
      "heavy"
@@ -3204,6 +3498,7 @@
    },
    {
     "name": "Copper's Hard Top",
+    "def": 478,
     "icon": "478",
     "classes": [
      "heavy"
@@ -3211,6 +3506,7 @@
    },
    {
     "name": "Coupe D'isaster",
+    "def": 330,
     "icon": "330",
     "classes": [
      "heavy"
@@ -3218,6 +3514,7 @@
    },
    {
     "name": "Dealer's Visor",
+    "def": 292,
     "icon": "292",
     "classes": [
      "heavy"
@@ -3225,6 +3522,7 @@
    },
    {
     "name": "Dragonborn Helmet",
+    "def": 517,
     "icon": "517",
     "classes": [
      "heavy"
@@ -3232,6 +3530,7 @@
    },
    {
     "name": "Dread Knot",
+    "def": 358,
     "icon": "358",
     "classes": [
      "heavy"
@@ -3239,6 +3538,7 @@
    },
    {
     "name": "Football Helmet",
+    "def": 49,
     "icon": "49",
     "classes": [
      "heavy"
@@ -3246,6 +3546,7 @@
    },
    {
     "name": "Gym Rat",
+    "def": 613,
     "icon": "613",
     "classes": [
      "heavy"
@@ -3253,6 +3554,7 @@
    },
    {
     "name": "Hard Counter",
+    "def": 254,
     "icon": "254",
     "classes": [
      "heavy"
@@ -3260,6 +3562,7 @@
    },
    {
     "name": "Heavy Duty Rag",
+    "def": 185,
     "icon": "185",
     "classes": [
      "heavy"
@@ -3267,6 +3570,7 @@
    },
    {
     "name": "Hound Dog",
+    "def": 145,
     "icon": "145",
     "classes": [
      "heavy"
@@ -3274,6 +3578,7 @@
    },
    {
     "name": "Large Luchador",
+    "def": 380,
     "icon": "380",
     "classes": [
      "heavy"
@@ -3281,6 +3586,7 @@
    },
    {
     "name": "Magnificent Mongolian",
+    "def": 313,
     "icon": "313",
     "classes": [
      "heavy"
@@ -3288,6 +3594,7 @@
    },
    {
     "name": "Officer's Ushanka",
+    "def": 96,
     "icon": "96",
     "classes": [
      "heavy"
@@ -3295,6 +3602,7 @@
    },
    {
     "name": "One-Man Army",
+    "def": 601,
     "icon": "601",
     "classes": [
      "heavy"
@@ -3302,6 +3610,7 @@
    },
    {
     "name": "Outdoorsman",
+    "def": 603,
     "icon": "603",
     "classes": [
      "heavy"
@@ -3309,6 +3618,7 @@
    },
    {
     "name": "Pilotka",
+    "def": 515,
     "icon": "515",
     "classes": [
      "heavy"
@@ -3316,6 +3626,7 @@
    },
    {
     "name": "Pugilist's Protector",
+    "def": 246,
     "icon": "246",
     "classes": [
      "heavy"
@@ -3323,6 +3634,7 @@
    },
    {
     "name": "Purity Fist",
+    "def": 524,
     "icon": "524",
     "classes": [
      "heavy"
@@ -3330,6 +3642,7 @@
    },
    {
     "name": "Reissued Dealer's Visor",
+    "def": 1201,
     "icon": "1201",
     "classes": [
      "heavy"
@@ -3337,6 +3650,7 @@
    },
    {
     "name": "Sandvich Safe",
+    "def": 643,
     "icon": "643",
     "classes": [
      "heavy"
@@ -3344,6 +3658,7 @@
    },
    {
     "name": "Security Shades",
+    "def": 479,
     "icon": "479",
     "classes": [
      "heavy"
@@ -3351,6 +3666,7 @@
    },
    {
     "name": "Soviet Stitch-Up",
+    "def": 562,
     "icon": "562",
     "classes": [
      "heavy"
@@ -3358,6 +3674,7 @@
    },
    {
     "name": "Steel-Toed Stompers",
+    "def": 563,
     "icon": "563",
     "classes": [
      "heavy"
@@ -3365,6 +3682,7 @@
    },
    {
     "name": "Storm Spirit's Jolly Hat",
+    "def": 535,
     "icon": "535",
     "classes": [
      "heavy"
@@ -3372,6 +3690,7 @@
    },
    {
     "name": "Toss-Proof Towel",
+    "def": 757,
     "icon": "757",
     "classes": [
      "heavy"
@@ -3379,6 +3698,7 @@
    },
    {
     "name": "Tough Guy's Toque",
+    "def": 97,
     "icon": "97",
     "classes": [
      "heavy"
@@ -3386,6 +3706,7 @@
    },
    {
     "name": "War Head",
+    "def": 635,
     "icon": "635",
     "classes": [
      "heavy"
@@ -3399,6 +3720,7 @@
   "items": [
    {
     "name": "Big Country",
+    "def": 382,
     "icon": "382",
     "classes": [
      "engineer"
@@ -3406,6 +3728,7 @@
    },
    {
     "name": "Brainiac Goggles",
+    "def": 591,
     "icon": "591",
     "classes": [
      "engineer"
@@ -3413,6 +3736,7 @@
    },
    {
     "name": "Brainiac Hairpiece",
+    "def": 590,
     "icon": "590",
     "classes": [
      "engineer"
@@ -3420,6 +3744,7 @@
    },
    {
     "name": "Buckaroo's Hat",
+    "def": 322,
     "icon": "322",
     "classes": [
      "engineer"
@@ -3427,6 +3752,7 @@
    },
    {
     "name": "Builder's Blueprints",
+    "def": 606,
     "icon": "606",
     "classes": [
      "engineer"
@@ -3434,6 +3760,7 @@
    },
    {
     "name": "Buzz Killer",
+    "def": 567,
     "icon": "567",
     "classes": [
      "engineer"
@@ -3441,6 +3768,7 @@
    },
    {
     "name": "Clockwerk's Helm",
+    "def": 533,
     "icon": "533",
     "classes": [
      "engineer"
@@ -3448,6 +3776,7 @@
    },
    {
     "name": "Engineer's Cap",
+    "def": 95,
     "icon": "95",
     "classes": [
      "engineer"
@@ -3455,6 +3784,7 @@
    },
    {
     "name": "Frontier Flyboy",
+    "def": 568,
     "icon": "568",
     "classes": [
      "engineer"
@@ -3462,6 +3792,7 @@
    },
    {
     "name": "Googly Gazer",
+    "def": 389,
     "icon": "389",
     "classes": [
      "engineer"
@@ -3469,6 +3800,7 @@
    },
    {
     "name": "Hetman's Headpiece",
+    "def": 436,
     "icon": "436",
     "classes": [
      "engineer"
@@ -3476,6 +3808,7 @@
    },
    {
     "name": "Hotrod",
+    "def": 148,
     "icon": "148",
     "classes": [
      "engineer"
@@ -3483,6 +3816,7 @@
    },
    {
     "name": "Idea Tube",
+    "def": 784,
     "icon": "784",
     "classes": [
      "engineer"
@@ -3490,6 +3824,7 @@
    },
    {
     "name": "Industrial Festivizer",
+    "def": 338,
     "icon": "338",
     "classes": [
      "engineer"
@@ -3497,6 +3832,7 @@
    },
    {
     "name": "Legend of Bugfoot",
+    "def": 569,
     "icon": "569",
     "classes": [
      "engineer"
@@ -3504,6 +3840,7 @@
    },
    {
     "name": "Mining Light",
+    "def": 48,
     "icon": "48",
     "classes": [
      "engineer"
@@ -3511,6 +3848,7 @@
    },
    {
     "name": "Ol' Geezer",
+    "def": 399,
     "icon": "399",
     "classes": [
      "engineer"
@@ -3518,6 +3856,7 @@
    },
    {
     "name": "Pencil Pusher",
+    "def": 605,
     "icon": "605",
     "classes": [
      "engineer"
@@ -3525,6 +3864,7 @@
    },
    {
     "name": "Pip-Boy",
+    "def": 519,
     "icon": "519",
     "classes": [
      "engineer"
@@ -3532,6 +3872,7 @@
    },
    {
     "name": "Prairie Heel Biters",
+    "def": 484,
     "icon": "484",
     "classes": [
      "engineer"
@@ -3539,6 +3880,7 @@
    },
    {
     "name": "Professor's Peculiarity",
+    "def": 384,
     "icon": "384",
     "classes": [
      "engineer"
@@ -3546,6 +3888,7 @@
    },
    {
     "name": "Safe'n'Sound",
+    "def": 178,
     "icon": "178",
     "classes": [
      "engineer"
@@ -3553,6 +3896,7 @@
    },
    {
     "name": "Stocking Stuffer",
+    "def": 670,
     "icon": "670",
     "classes": [
      "engineer"
@@ -3560,6 +3904,7 @@
    },
    {
     "name": "Teddy Roosebelt",
+    "def": 386,
     "icon": "386",
     "classes": [
      "engineer"
@@ -3567,6 +3912,7 @@
    },
    {
     "name": "Texas Half-Pants",
+    "def": 755,
     "icon": "755",
     "classes": [
      "engineer"
@@ -3574,6 +3920,7 @@
    },
    {
     "name": "Texas Slim's Dome Shine",
+    "def": 118,
     "icon": "118",
     "classes": [
      "engineer"
@@ -3581,6 +3928,7 @@
    },
    {
     "name": "Texas Ten Gallon",
+    "def": 94,
     "icon": "94",
     "classes": [
      "engineer"
@@ -3588,6 +3936,7 @@
    },
    {
     "name": "Virtual Reality Headset",
+    "def": 628,
     "icon": "628",
     "classes": [
      "engineer"
@@ -3595,6 +3944,7 @@
    },
    {
     "name": "Western Wear",
+    "def": 379,
     "icon": "379",
     "classes": [
      "engineer"
@@ -3602,6 +3952,7 @@
    },
    {
     "name": "Wingstick",
+    "def": 520,
     "icon": "520",
     "classes": [
      "engineer"
@@ -3615,6 +3966,7 @@
   "items": [
    {
     "name": "Berliner's Bucket Helm",
+    "def": 303,
     "icon": "303",
     "classes": [
      "medic"
@@ -3622,6 +3974,7 @@
    },
    {
     "name": "Blighted Beak",
+    "def": 315,
     "icon": "315",
     "classes": [
      "medic"
@@ -3629,6 +3982,7 @@
    },
    {
     "name": "Couvre Corner",
+    "def": 620,
     "icon": "620",
     "classes": [
      "medic"
@@ -3636,6 +3990,7 @@
    },
    {
     "name": "Doctor's Sack",
+    "def": 398,
     "icon": "398",
     "classes": [
      "medic"
@@ -3643,6 +3998,7 @@
    },
    {
     "name": "Dr. Gogglestache",
+    "def": 553,
     "icon": "553",
     "classes": [
      "medic"
@@ -3650,6 +4006,7 @@
    },
    {
     "name": "Einstein",
+    "def": 552,
     "icon": "552",
     "classes": [
      "medic"
@@ -3657,6 +4014,7 @@
    },
    {
     "name": "Emerald Jarate",
+    "def": 554,
     "icon": "554",
     "classes": [
      "medic"
@@ -3664,6 +4022,7 @@
    },
    {
     "name": "Geisha Boy",
+    "def": 363,
     "icon": "363",
     "classes": [
      "medic"
@@ -3671,6 +4030,7 @@
    },
    {
     "name": "Gentleman's Gatsby",
+    "def": 184,
     "icon": "184",
     "classes": [
      "medic"
@@ -3678,6 +4038,7 @@
    },
    {
     "name": "Gentleman's Ushanka",
+    "def": 778,
     "icon": "778",
     "classes": [
      "medic"
@@ -3685,6 +4046,7 @@
    },
    {
     "name": "German Gonzila",
+    "def": 323,
     "icon": "323",
     "classes": [
      "medic"
@@ -3692,6 +4054,7 @@
    },
    {
     "name": "Grimm Hatte",
+    "def": 383,
     "icon": "383",
     "classes": [
      "medic"
@@ -3699,6 +4062,7 @@
    },
    {
     "name": "Medic's Mountain Cap",
+    "def": 381,
     "icon": "381",
     "classes": [
      "medic"
@@ -3706,6 +4070,7 @@
    },
    {
     "name": "Nine-Pipe Problem",
+    "def": 657,
     "icon": "657",
     "classes": [
      "medic"
@@ -3713,6 +4078,7 @@
    },
    {
     "name": "Otolaryngologist's Mirror",
+    "def": 104,
     "icon": "104",
     "classes": [
      "medic"
@@ -3720,6 +4086,7 @@
    },
    {
     "name": "Physician's Procedure Mask",
+    "def": 144,
     "icon": "144",
     "classes": [
      "medic"
@@ -3727,6 +4094,7 @@
    },
    {
     "name": "Planeswalker Helm",
+    "def": 467,
     "icon": "467",
     "classes": [
      "medic"
@@ -3734,6 +4102,7 @@
    },
    {
     "name": "Prussian Pickelhaube",
+    "def": 50,
     "icon": "50",
     "classes": [
      "medic"
@@ -3741,6 +4110,7 @@
    },
    {
     "name": "Quadwrangler",
+    "def": 769,
     "icon": "769",
     "classes": [
      "medic"
@@ -3748,6 +4118,7 @@
    },
    {
     "name": "Surgeon's Side Satchel",
+    "def": 770,
     "icon": "770",
     "classes": [
      "medic"
@@ -3755,6 +4126,7 @@
    },
    {
     "name": "Surgeon's Stahlhelm",
+    "def": 616,
     "icon": "616",
     "classes": [
      "medic"
@@ -3762,6 +4134,7 @@
    },
    {
     "name": "Surgeon's Stethoscope",
+    "def": 621,
     "icon": "621",
     "classes": [
      "medic"
@@ -3769,6 +4142,7 @@
    },
    {
     "name": "Vintage Tyrolean",
+    "def": 101,
     "icon": "101",
     "classes": [
      "medic"
@@ -3776,6 +4150,7 @@
    },
    {
     "name": "Ze Goggles",
+    "def": 177,
     "icon": "177",
     "classes": [
      "medic"
@@ -3789,6 +4164,7 @@
   "items": [
    {
     "name": "Anger",
+    "def": 518,
     "icon": "518",
     "classes": [
      "sniper"
@@ -3796,6 +4172,7 @@
    },
    {
     "name": "Bloke's Bucket Hat",
+    "def": 181,
     "icon": "181",
     "classes": [
      "sniper"
@@ -3803,6 +4180,7 @@
    },
    {
     "name": "Bushman's Boonie",
+    "def": 720,
     "icon": "720",
     "classes": [
      "sniper"
@@ -3810,6 +4188,7 @@
    },
    {
     "name": "Crocleather Slouch",
+    "def": 344,
     "icon": "344",
     "classes": [
      "sniper"
@@ -3817,6 +4196,7 @@
    },
    {
     "name": "Crocodile Smile",
+    "def": 618,
     "icon": "618",
     "classes": [
      "sniper"
@@ -3824,6 +4204,7 @@
    },
    {
     "name": "Desert Marauder",
+    "def": 400,
     "icon": "400",
     "classes": [
      "sniper"
@@ -3831,6 +4212,7 @@
    },
    {
     "name": "Flamingo Kid",
+    "def": 762,
     "icon": "762",
     "classes": [
      "sniper"
@@ -3838,6 +4220,7 @@
    },
    {
     "name": "Fruit Shoot",
+    "def": 759,
     "icon": "759",
     "classes": [
      "sniper"
@@ -3845,6 +4228,7 @@
    },
    {
     "name": "Garlic Flank Stake",
+    "def": 566,
     "icon": "566",
     "classes": [
      "sniper"
@@ -3852,6 +4236,7 @@
    },
    {
     "name": "Holy Hunter",
+    "def": 564,
     "icon": "564",
     "classes": [
      "sniper"
@@ -3859,6 +4244,7 @@
    },
    {
     "name": "Larrikin Robin",
+    "def": 314,
     "icon": "314",
     "classes": [
      "sniper"
@@ -3866,6 +4252,7 @@
    },
    {
     "name": "Liquidator's Lid",
+    "def": 779,
     "icon": "779",
     "classes": [
      "sniper"
@@ -3873,6 +4260,7 @@
    },
    {
     "name": "Lone Star",
+    "def": 819,
     "icon": "819",
     "classes": [
      "sniper"
@@ -3880,6 +4268,7 @@
    },
    {
     "name": "Master's Yellow Belt",
+    "def": 110,
     "icon": "110",
     "classes": [
      "sniper"
@@ -3887,6 +4276,7 @@
    },
    {
     "name": "Ol' Snaggletooth",
+    "def": 229,
     "icon": "229",
     "classes": [
      "sniper"
@@ -3894,6 +4284,7 @@
    },
    {
     "name": "Outback Intellectual",
+    "def": 645,
     "icon": "645",
     "classes": [
      "sniper"
@@ -3901,6 +4292,7 @@
    },
    {
     "name": "Professional's Panama",
+    "def": 109,
     "icon": "109",
     "classes": [
      "sniper"
@@ -3908,6 +4300,7 @@
    },
    {
     "name": "Ritzy Rick's Hair Fixative",
+    "def": 117,
     "icon": "117",
     "classes": [
      "sniper"
@@ -3915,6 +4308,7 @@
    },
    {
     "name": "Shooter's Sola Topi",
+    "def": 158,
     "icon": "158",
     "classes": [
      "sniper"
@@ -3922,6 +4316,7 @@
    },
    {
     "name": "Silver Bullets",
+    "def": 565,
     "icon": "565",
     "classes": [
      "sniper"
@@ -3929,6 +4324,7 @@
    },
    {
     "name": "Sniper's Snipin' Glass",
+    "def": 534,
     "icon": "534",
     "classes": [
      "sniper"
@@ -3936,6 +4332,7 @@
    },
    {
     "name": "Swagman's Swatter",
+    "def": 626,
     "icon": "626",
     "classes": [
      "sniper"
@@ -3943,6 +4340,7 @@
    },
    {
     "name": "Trophy Belt",
+    "def": 53,
     "icon": "53",
     "classes": [
      "sniper"
@@ -3950,6 +4348,7 @@
    },
    {
     "name": "Villain's Veil",
+    "def": 393,
     "icon": "393",
     "classes": [
      "sniper"
@@ -3957,6 +4356,7 @@
    },
    {
     "name": "Your Worst Nightmare",
+    "def": 600,
     "icon": "600",
     "classes": [
      "sniper"
@@ -3970,6 +4370,7 @@
   "items": [
    {
     "name": "Backbiter's Billycock",
+    "def": 108,
     "icon": "108",
     "classes": [
      "spy"
@@ -3977,6 +4378,7 @@
    },
    {
     "name": "Business Casual",
+    "def": 782,
     "icon": "782",
     "classes": [
      "spy"
@@ -3984,6 +4386,7 @@
    },
    {
     "name": "Camera Beard",
+    "def": 103,
     "icon": "103",
     "classes": [
      "spy"
@@ -3991,6 +4394,7 @@
    },
    {
     "name": "Charmer's Chapeau",
+    "def": 397,
     "icon": "397",
     "classes": [
      "spy"
@@ -3998,6 +4402,7 @@
    },
    {
     "name": "Cosa Nostra Cap",
+    "def": 459,
     "icon": "459",
     "classes": [
      "spy"
@@ -4005,6 +4410,7 @@
    },
    {
     "name": "Counterfeit Billycock",
+    "def": 602,
     "icon": "602",
     "classes": [
      "spy"
@@ -4012,6 +4418,7 @@
    },
    {
     "name": "Dashin' Hashshashin",
+    "def": 637,
     "icon": "637",
     "classes": [
      "spy"
@@ -4019,6 +4426,7 @@
    },
    {
     "name": "Détective Noir",
+    "def": 319,
     "icon": "319",
     "classes": [
      "spy"
@@ -4026,6 +4434,7 @@
    },
    {
     "name": "Familiar Fez",
+    "def": 223,
     "icon": "223",
     "classes": [
      "spy"
@@ -4033,6 +4442,7 @@
    },
    {
     "name": "Fancy Fedora",
+    "def": 55,
     "icon": "55",
     "classes": [
      "spy"
@@ -4040,6 +4450,7 @@
    },
    {
     "name": "Frenchman's Beret",
+    "def": 180,
     "icon": "180",
     "classes": [
      "spy"
@@ -4047,6 +4458,7 @@
    },
    {
     "name": "Griffin's Gog",
+    "def": 559,
     "icon": "559",
     "classes": [
      "spy"
@@ -4054,6 +4466,7 @@
    },
    {
     "name": "Intangible Ascot",
+    "def": 560,
     "icon": "560",
     "classes": [
      "spy"
@@ -4061,6 +4474,7 @@
    },
    {
     "name": "Janissary Ketche",
+    "def": 437,
     "icon": "437",
     "classes": [
      "spy"
@@ -4068,6 +4482,7 @@
    },
    {
     "name": "L'Inspecteur",
+    "def": 622,
     "icon": "622",
     "classes": [
      "spy"
@@ -4075,6 +4490,7 @@
    },
    {
     "name": "Le Party Phantom",
+    "def": 337,
     "icon": "337",
     "classes": [
      "spy"
@@ -4082,6 +4498,7 @@
    },
    {
     "name": "Made Man",
+    "def": 462,
     "icon": "462",
     "classes": [
      "spy"
@@ -4089,6 +4506,7 @@
    },
    {
     "name": "Magistrate's Mullet",
+    "def": 147,
     "icon": "147",
     "classes": [
      "spy"
@@ -4096,6 +4514,7 @@
    },
    {
     "name": "Nanobalaclava",
+    "def": 521,
     "icon": "521",
     "classes": [
      "spy"
@@ -4103,6 +4522,7 @@
    },
    {
     "name": "Ninja Cowl",
+    "def": 789,
     "icon": "789",
     "classes": [
      "spy"
@@ -4110,6 +4530,7 @@
    },
    {
     "name": "Noh Mercy",
+    "def": 361,
     "icon": "361",
     "classes": [
      "spy"
@@ -4117,6 +4538,7 @@
    },
    {
     "name": "Rogue's Col Roule",
+    "def": 483,
     "icon": "483",
     "classes": [
      "spy"
@@ -4124,6 +4546,7 @@
    },
    {
     "name": "Sneaky Spats of Sneaking",
+    "def": 763,
     "icon": "763",
     "classes": [
      "spy"
@@ -4131,6 +4554,7 @@
    },
    {
     "name": "Spectre's Spectacles",
+    "def": 629,
     "icon": "629",
     "classes": [
      "spy"
@@ -4138,6 +4562,7 @@
    },
    {
     "name": "Under Cover",
+    "def": 558,
     "icon": "558",
     "classes": [
      "spy"

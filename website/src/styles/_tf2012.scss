@@ -113,7 +113,7 @@
 
   h4 {
     margin: 0 0 0.25rem;
-    color: colors.$primary;
+    color: colors.$quality-unique;
     font-family: fonts.$tf2-build;
     font-size: 1.2rem;
     font-weight: normal;
@@ -355,6 +355,40 @@
   gap: 0.85rem;
 }
 
+.cosmetic-sort {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.cosmetic-sort-label {
+  color: colors.$text-soft;
+  font-family: fonts.$tf2-build;
+  text-transform: uppercase;
+}
+
+.cosmetic-sort > button.cosmetic-sort-button {
+  font-family: fonts.$tf2-build;
+  font-weight: normal;
+  text-transform: uppercase;
+
+  &[aria-pressed="false"] {
+    background: colors.$surface-card;
+    box-shadow: 0 3px 0 colors.$surface-deep;
+  }
+
+  &[aria-pressed="false"]:hover,
+  &[aria-pressed="false"]:focus-visible {
+    background: colors.$surface-card-hover;
+  }
+}
+
 .cosmetic-card {
   display: flex;
   flex-direction: column;
@@ -370,7 +404,7 @@
 
   > h3 {
     margin: 0;
-    color: colors.$primary;
+    color: colors.$quality-unique;
     font-family: fonts.$tf2-build;
     font-size: 1rem;
     font-weight: normal;
