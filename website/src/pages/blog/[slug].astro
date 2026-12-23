@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import Layout from "../../layouts/default.astro";
 import { posts, formatDate } from "../../lib/blog";
 import { url } from "../../lib/url";
@@ -16,6 +17,9 @@ const { Content } = post;
   <article class="blog-post">
     <p class="blog-date"><time datetime={post.date.toISOString().slice(0, 10)}>{formatDate(post.date)}</time></p>
     <h1>{post.title}</h1>
+    {post.image && (
+      <Image src={post.image} alt="" class="blog-hero" width={1280} widths={[640, 960, 1280, 1600]} sizes="(max-width: 52rem) 100vw, 48rem" loading="eager" decoding="async" />
+    )}
     <div class="blog-body">
       <Content />
     </div>

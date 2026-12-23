@@ -1,10 +1,11 @@
-import type { MarkdownInstance } from "astro";
+import type { ImageMetadata, MarkdownInstance } from "astro";
 
 export type PostFrontmatter = {
   title: string;
   date: string | Date;
   summary?: string;
   build?: number;
+  image?: string;
 };
 
 export type Post = {
@@ -13,10 +14,19 @@ export type Post = {
   date: Date;
   build: number;
   summary?: string;
+  image?: ImageMetadata;
   Content: MarkdownInstance<PostFrontmatter>["Content"];
 };
 
 const modules = import.meta.glob<MarkdownInstance<PostFrontmatter>>("../content/blog/*.md", { eager: true });
+const images = import.meta.glob<{ default: ImageMetadata }>("../assets/blog/*.{png,jpg,jpeg,webp}", { eager: true });
+
+const imageFor = (name: string | undefined, post: string) => {
+  if (!name) return undefined;
+  const found = images[`../assets/blog/${name}`]?.default;
+  if (!found) throw new Error(`Blog post ${post}: image "${name}" not found in src/assets/blog`);
+  return found;
+};
 
 export const posts: Post[] = Object.entries(modules)
   .map(([path, mod]) => ({
@@ -24,6 +34,7 @@ export const posts: Post[] = Object.entries(modules)
     title: mod.frontmatter.title,
     date: new Date(mod.frontmatter.date),
     build: mod.frontmatter.build ?? 0,
+    image: imageFor(mod.frontmatter.image, path),
     summary: mod.frontmatter.summary,
     Content: mod.Content,
   }))
