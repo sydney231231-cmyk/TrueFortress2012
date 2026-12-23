@@ -1,0 +1,68 @@
+// IMPORTS
+
+@use './fonts';
+@use './colors';
+
+// RULES
+
+body {
+  background-color: colors.$bg-color;
+  color: colors.$text-color;
+  font-family: fonts.$inter;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header,
+footer {
+  background-color: colors.$secondary-bg;
+  font-size: 14px;
+  padding: 1em;
+  font-weight: normal;
+}
+
+main {
+  padding: 2em;
+  flex: 1;
+}
+
+h1,
+h2,
+h3 {
+  color: colors.$primary;
+  font-family: fonts.$tf2-build;
+  font-weight: normal;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  line-height: 0.95;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 3.3vw, 2.55rem);
+}
+
+a {
+  color: colors.$primary;
+  text-decoration: none;
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease;
+
+  &:hover,
+  &:focus-visible {
+    color: colors.$accent;
+  }
+}

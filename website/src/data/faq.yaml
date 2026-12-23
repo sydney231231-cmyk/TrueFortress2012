@@ -1,0 +1,52 @@
+- question: What is True Fortress 2012?
+  answer: |
+    A free Team Fortress 2 mod that brings the game back to how it was just before the
+    Mann vs. Machine update (August 15, 2012): the old weapon stats, the old HUD and menus,
+    Quickplay-era rules and the 2012 versions of the official maps.
+
+- question: When is it coming to Steam?
+  answer: |
+    The Steam release is planned for around March 2027. The date may change.
+    Until then, the free public playtests are on the
+  link:
+    label: GitHub release page
+    social: download
+
+- question: Is this made by Valve?
+  answer: |
+    No. True Fortress 2012 is a fan project and isn't affiliated with Valve.
+    Team Fortress 2 and its content belong to Valve Corporation.
+
+- question: Is the old voice codec safe?
+  answer: |
+    Yes. The classic voice codec is back as the server default, with security updates.
+    The old Speex library had known security problems, so the mod doesn't use it:
+    voice data is checked before it's decoded, and decoding runs on Valve's maintained
+    audio decoder. Server hosts can also switch to the modern Steam voice with
+    sv_voicecodec steam.
+
+- question: Can I use my TF2 items?
+  answer: |
+    Yes. Items released before August 15, 2012 show up from your normal TF2 backpack.
+    Newer items are hidden. The in-game store and crafting are display-only, and the mod
+    never changes your real items.
+
+- question: How do I install it?
+  answer: |
+    Download the installer for Windows or Linux from the
+  link:
+    label: GitHub release page
+    social: download
+
+- question: How do I join a server?
+  answer: |
+    Open the in-game server browser. Servers use Steam networking, so their addresses can
+    change on every restart; the browser always shows the current ones. See the Servers page
+    for the servers that are up right now.
+
+- question: Where can I report bugs or talk to other players?
+  answer: |
+    Join our
+  link:
+    label: Discord server
+    social: discord

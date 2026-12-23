@@ -1,0 +1,46 @@
+---
+import Layout from "../layouts/default.astro";
+import ExternalLink from "../components/external_link.astro";
+import socials from "../data/socials.yaml";
+import { url } from "../lib/url";
+---
+
+<Layout
+  title="Credits | True Fortress 2012"
+  description="The people who helped make True Fortress 2012 and this website.">
+
+  <section class="page-intro">
+    <h1>Credits</h1>
+    <p class="page-lead">Thank you to everyone who made True Fortress 2012 possible.</p>
+    <div class="links">
+      <a href={url("/developer/")}>Meet the developer</a>
+    </div>
+  </section>
+
+  <div class="about-content">
+    <section class="faq-list" aria-label="Credits">
+      <article class="question">
+        <h3>Website Layout: _Spark</h3>
+        <p>
+          This website is built on the site layout made by
+          {" "}<ExternalLink href={socials.spark}>_Spark</ExternalLink>, used with his permission.
+          {" "}<ExternalLink href={socials.layout}>Original layout</ExternalLink> (MIT License).
+        </p>
+      </article>
+      <article class="question">
+        <h3>HUD: Kradmas</h3>
+        <p>
+          Thanks to Kradmas for letting us use their amazing HUD in True Fortress 2012.
+        </p>
+      </article>
+      <article class="question">
+        <h3>Team Fortress 2: Valve</h3>
+        <p>
+          Team Fortress 2, its artwork, weapon icons and fonts are property of Valve Corporation.
+          True Fortress 2012 is a fan project and isn't affiliated with Valve.
+        </p>
+      </article>
+    </section>
+  </div>
+
+</Layout>

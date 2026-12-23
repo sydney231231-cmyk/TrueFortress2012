@@ -1,0 +1,21 @@
+---
+import { inline, type Note } from "../lib/inline";
+
+type Props = { notes: Note[]; dates?: boolean };
+const { notes, dates = true } = Astro.props;
+// With dates off, "[...]" date markers are dropped from the text.
+const fmt = (text: string) => inline(dates ? text : text.replace(/\s*\[[^\]]+\]/g, ""));
+---
+
+<ul class="note-list">
+  {notes.map((note) =>
+    typeof note === "string" ? (
+      <li set:html={fmt(note)} />
+    ) : (
+      <li>
+        <span set:html={fmt(note.text)} />
+        {note.children && <Astro.self notes={note.children} dates={dates} />}
+      </li>
+    )
+  )}
+</ul>

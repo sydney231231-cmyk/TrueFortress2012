@@ -1,0 +1,6 @@
+# Official trailer shown on the home page, above News & Updates.
+# When the trailer is out, paste its YouTube video ID between the quotes.
+# Example: for https://www.youtube.com/watch?v=dQw4w9WgXcQ the ID is dQw4w9WgXcQ
+# Leave it empty to show the "coming soon" placeholder.
+youtube_id: ""
+title: "True Fortress 2012 - Official Trailer"

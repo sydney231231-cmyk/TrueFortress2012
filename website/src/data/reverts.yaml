@@ -1,0 +1,638 @@
+# Weapon reverts, grouped by class and loadout slot.
+# Source: REVERTS.md shipped with the mod. Text in [brackets] is shown as a date badge.
+# "icon" names a file in src/assets/icons/weapons (without .png).
+
+- key: scout
+  name: Scout
+  slots:
+    - name: Primary
+      items:
+        - name: Force-A-Nature
+          icon: force_a_nature
+          notes:
+            - Shows the -60% clip size text from before Sept 4 2012 (still a 2-shot clip).
+        - name: Shortstop
+          icon: shortstop
+          when: Gun Mettle, July 2015
+          notes:
+            - No increased knockback taken, no airblast vulnerability, no alt-fire shove.
+        - name: Soda Popper
+          icon: soda_popper
+          when: Smissmas 2013
+          notes:
+            - Hype builds up while you run instead of from damage dealt.
+            - At full Hype you automatically get mini-crits on all weapons for 8 s.
+            - No extra mid-air jumps; no alt-fire activation.
+        - name: Baby Face's Blaster
+          icon: baby_faces_blaster
+          when: Two Cities, Nov 2013
+          notes:
+            - 6-shot clip, -30% damage, -35% move speed.
+            - Boost builds from damage dealt and raises move speed; any jump resets Boost.
+            - Boost isn't lost when you take damage.
+    - name: Secondary
+      items:
+        - name: Bonk! Atomic Punch
+          icon: bonk_atomic_punch
+          notes:
+            - No slowdown after the effect ends.
+        - name: Crit-a-Cola
+          icon: crit_a_cola
+          when: Jungle Inferno, Oct 2017
+          notes:
+            - +25% move speed and you take mini-crits while active; attacking doesn't mark you for death.
+        - name: Mad Milk
+          icon: mad_milk
+          when: Tough Break
+          notes:
+            - Extinguishing teammates doesn't reduce its recharge.
+        - name: Winger
+          icon: winger
+          when: July 2013
+          notes:
+            - No jump height bonus.
+        - name: Pretty Boy's Pocket Pistol
+          icon: pretty_boys_pocket_pistol
+          when: Gun Mettle
+          notes:
+            - +15 max health and no falling damage while equipped.
+            - 25% slower firing, +50% fire damage vulnerability.
+        - name: Flying Guillotine
+          icon: flying_guillotine
+          when: Jungle Inferno
+          notes:
+            - Always crits stunned targets, mini-crits after 1 s of flight, crits don't reduce its recharge.
+    - name: Melee
+      items:
+        - name: Sandman
+          icon: sandman
+          when: Jungle Inferno
+          notes:
+            - Ball stuns on any hit; a moonshot (maximum distance) is a full stun.
+            - Ball recharges in 15 s.
+        - name: Fan O'War
+          icon: fan_o_war
+          when: Gun Mettle
+          notes:
+            - -90% damage; mini-crits don't turn into crits.
+        - name: Wrap Assassin
+          icon: wrap_assassin
+          when: Tough Break
+          notes:
+            - -70% damage, 15 s recharge.
+            - The ornament only shatters on a direct enemy hit (no splash); otherwise it bounces like a baseball.
+        - name: Atomizer
+          icon: atomizer
+          when: Jungle Inferno
+          notes:
+            - Triple jump whenever it's equipped (the third jump deals 10 damage to you).
+            - 30% slower swing, -20% damage vs players, no slower switch-to.
+            - Doesn't mini-crit airborne targets.
+        - name: Sun-on-a-Stick
+          icon: sun_on_a_stick
+          when: Meet Your Match, July 2016
+          notes:
+            - No fire resistance while active.
+    - name: Class-wide
+      items:
+        - name: Throwables
+          icon: mad_milk
+          notes:
+            - Jarate, Mad Milk and the Flying Guillotine hit enemies right away (no grace period passing through teammates).
+
+- key: soldier
+  name: Soldier
+  slots:
+    - name: Primary
+      items:
+        - name: Cow Mangler 5000
+          icon: cow_mangler_5000
+          notes:
+            - 5 shots per clip, -10% damage, 5% slower reload.
+            - Can't deal critical hits at all. Kritzkrieg, other crit boosts and end-of-round crits give it no crits, and they don't turn into mini-crits either (no "crits become mini-crits").
+        - name: Liberty Launcher
+          icon: liberty_launcher
+          notes:
+            - Full damage, -25% clip size (3 rockets), +40% projectile speed; no reduced blast-jump damage.
+        - name: Black Box
+          icon: black_box
+          when: Gun Mettle
+          notes:
+            - +15 health for each enemy hit by a rocket (no overheal).
+        - name: Beggar's Bazooka
+          icon: beggars_bazooka
+          notes:
+            - Normal explosion radius [Tough Break].
+            - A misfire puts the rocket back in the clip [July 2013].
+            - With no reserve ammo, rockets wait until you let go instead of misfiring.
+            - Can't take ammo from dispensers.
+        - name: Rocket Jumper
+          icon: rocket_jumper
+          notes:
+            - Self-blasts still play the hurt sound and show the red damage indicator, even though they deal no damage.
+            - Survives your own Equalizer / Escape Plan Kamikaze taunt (a 2012 glitch, restored). The explosion still kills enemies normally.
+            - The description says "Wearer cannot carry the intelligence briefcase" (no "or PASS Time JACK").
+    - name: Secondary
+      items:
+        - name: Righteous Bison
+          icon: righteous_bison
+          when: Meet Your Match
+          notes:
+            - 16 damage per hit.
+            - Old damage over distance. 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too).
+            - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
+            - Shots light a friendly Sniper's Huntsman arrow.
+        - name: Concheror
+          icon: concheror
+          when: July 2013
+          notes:
+            - No passive health regen; the buff doesn't give a speed boost.
+        - name: Battalion's Backup
+          icon: battalions_backup
+          notes:
+            - No max health bonus.
+            - Rage builds from damage you take (350 damage to fill).
+            - The buff gives a flat 35% damage resistance, including against sentries.
+        - name: Buff Banner
+          icon: buff_banner
+          notes:
+            - Description without the rage line (as before July 2013).
+        - name: Reserve Shooter
+          icon: reserve_shooter
+          notes:
+            - 3-shell clip, +15% faster switch speed for all weapons.
+            - Mini-crits any airborne target for 3 s after switching to it.
+        - name: Mantreads
+          icon: mantreads
+          notes:
+            - No airblast resistance, no extra air control while blast jumping, no "stomp" text above the victim.
+    - name: Melee
+      items:
+        - name: Market Gardener
+          icon: market_gardener
+          when: Tough Break
+          notes:
+            - Normal swing speed.
+        - name: Equalizer / Escape Plan
+          icon: equalizer
+          when: July 2013 / Gun Mettle
+          notes:
+            - Blocks all healing while active (no Medic calls); the Escape Plan doesn't mark you for death.
+        - name: Disciplinary Action
+          icon: disciplinary_action
+          notes:
+            - Hitting a teammate gives them 3 s of speed.
+
+- key: pyro
+  name: Pyro
+  slots:
+    - name: Primary
+      items:
+        - name: Flamethrowers (all)
+          icon: flame_thrower
+          notes:
+            - "The old flame system: flames spawned per shot, pre-Tough Break damage falloff and particles."
+            - "The old airblast: plain push and the old larger hit box."
+            - Afterburn deals 3 per tick for a flat 10 s; it doesn't stack and doesn't reduce healing.
+            - No "+20 health on extinguish" [Tough Break].
+        - name: Backburner
+          icon: backburner
+          notes:
+            - Crits from behind, +150% airblast cost.
+        - name: Degreaser
+          icon: degreaser
+          when: Tough Break
+          notes:
+            - Faster weapon switch for all weapons.
+            - -10% damage, -25% afterburn damage.
+            - Normal airblast cost.
+        - name: Phlogistinator
+          icon: phlogistinator
+          notes:
+            - -10% damage; 225 damage fills Mmmph.
+            - The Mmmph taunt instantly refills your health to full (no overheal) and gives 75% damage resistance for 3 s (no invulnerability).
+    - name: Secondary
+      items:
+        - name: Manmelter
+          icon: manmelter
+          notes:
+            - 20% slower firing (hidden).
+            - Description says the projectile can't be deflected.
+        - name: Scorch Shot
+          icon: scorch_shot
+          when: Gun Mettle
+          notes:
+            - -50% damage, no guaranteed mini-crits vs burning targets.
+            - Knocks back every target it hits, harder at long range *(approximate knockback curve)*.
+        - name: Detonator
+          icon: detonator
+          when: Gun Mettle
+          notes:
+            - No damage penalty, +25% self damage.
+            - Explosion radius 92 units.
+            - Detonations don't mini-crit burning targets.
+    - name: Melee
+      items:
+        - name: Axtinguisher / Postal Pummeler / Festive Axtinguisher
+          icon: axtinguisher
+          when: Jungle Inferno
+          notes:
+            - Always crits burning players, -50% damage vs non-burning players, no random crits.
+        - name: Third Degree
+          icon: third_degree
+          when: Sept 4 2012
+          notes:
+            - Kills make normal ragdolls (no ash).
+        - name: Powerjack
+          icon: powerjack
+          when: Gun Mettle
+          notes:
+            - +75 health on kill (it can overheal you, up to your normal overheal limit), +20% damage taken from melee while active.
+        - name: Sharpened Volcano Fragment
+          icon: sharpened_volcano_fragment
+          notes:
+            - Description fixed ("increasing their portability").
+
+- key: demoman
+  name: Demoman
+  slots:
+    - name: Primary
+      items:
+        - name: Grenade Launcher / Stickybomb Launcher
+          icon: grenade_launcher
+          when: Smissmas 2014
+          notes:
+            - Explosion radius 159 units.
+            - Old damage spread.
+            - Blast jumps use the full radius.
+            - Direct-hit grenades don't get automatic full damage; damage depends on how close the blast is to the target's feet or center, as before Dec 22 2014.
+        - name: Loch-n-Load
+          icon: loch_n_load
+          notes:
+            - +20% damage, -60% clip size, +25% self damage.
+            - Normal explosion radius; grenades tumble.
+        - name: Ali Baba's Wee Booties / Bootlegger
+          icon: ali_babas_wee_booties
+          notes:
+            - +100% turning control while charging; no charge refill on kill and no extra speed with a shield.
+    - name: Secondary
+      items:
+        - name: Chargin' Targe
+          icon: chargin_targe
+          notes:
+            - +40% explosive damage resistance.
+            - The charge becomes a full crit in the last third of the meter *(approximate)*.
+            - "Impact damage only near the end of a charge: 50 + 10 per head (max 5 heads)."
+            - Charging doesn't remove debuffs [Tough Break].
+        - name: Splendid Screen
+          icon: splendid_screen
+          notes:
+            - Impact damage at any point of the charge, +15% explosive resistance, normal recharge rate.
+        - name: Stickybomb Launchers
+          icon: stickybomb_launcher
+          when: Sept 2014
+          notes:
+            - Stickybombs can be detonated while taunting.
+        - name: Sticky Jumper
+          icon: sticky_jumper
+          notes:
+            - Up to 8 stickybombs out.
+            - Self-blasts still play the hurt sound and show the red damage indicator, even though they deal no damage.
+            - The description says "Wearer cannot carry the intelligence briefcase" (no "or PASS Time JACK").
+        - name: Scottish Resistance
+          icon: scottish_resistance
+          notes:
+            - 2012 range for detonating bombs under your feet.
+    - name: Melee
+      items:
+        - name: Swords
+          icon: eyelander
+          notes:
+            - No slower switch speed. Eyelander heads give +8% speed and +15 health each (max 4).
+        - name: Half-Zatoichi
+          icon: half_zatoichi
+          notes:
+            - "On kill: heals you up to 100% of your max health (no overheal)."
+            - Can't be put away until it gets a kill, with no damage taken when you do.
+            - Normal melee range (not a sword).
+            - Random critical hits.
+            - Alt-fire doesn't taunt.
+        - name: Scotsman's Skullcutter
+          icon: scotsmans_skullcutter
+          notes:
+            - -15% move speed whenever equipped (not only while active).
+        - name: Persian Persuader
+          icon: persian_persuader
+          notes:
+            - Ammo pickups give health instead; normal ammo capacity; faster charge recharge.
+        - name: Claidheamh Mòr
+          icon: claidheamh_mor
+          notes:
+            - -15 max health; no charge refill on kill, no extra damage taken while active.
+        - name: Ullapool Caber
+          icon: ullapool_caber
+          notes:
+            - Explosion deals 100 base damage with full close-range ramp-up.
+            - The explosion is explosive damage, not melee damage, and ignores damage and radius attributes, as in the August 2012 game files.
+            - 35 melee damage; normal swing speed and switch speed [Tough Break].
+
+- key: heavy
+  name: Heavy
+  slots:
+    - name: Primary
+      items:
+        - name: Minigun
+          icon: minigun
+          when: Love & War, June 2014
+          notes:
+            - Full damage and accuracy from the first second of firing; the firing sound keeps its normal pitch.
+        - name: Natascha
+          icon: natascha
+          notes:
+            - Slows targets by 60% up close, easing to 40% at 1500 units (no falloff to zero); no damage resistance while spun up.
+        - name: Brass Beast
+          icon: brass_beast
+          notes:
+            - +20% damage, 50% slower spin-up, -60% move speed while deployed; no damage resistance while spun up.
+        - name: Tomislav
+          icon: tomislav
+          notes:
+            - +10% faster spin-up; no accuracy bonus.
+        - name: Huo-Long Heater
+          icon: huo_long_heater
+          when: Meet Your Match
+          notes:
+            - No damage penalty, no bonus vs burning targets.
+            - The ring of fire deals 15 damage and uses 6 ammo per second.
+    - name: Secondary
+      items:
+        - name: Family Business
+          icon: family_business
+          notes:
+            - +40% clip size; no firing speed bonus.
+        - name: Dalokohs Bar / Fishcake
+          icon: dalokohs_bar
+          notes:
+            - Heals 15 per bite with no overheal; can't be thrown; no cooldown.
+        - name: Buffalo Steak Sandvich
+          icon: buffalo_steak_sandvich
+          notes:
+            - You take mini-crits while the effect is active, which lasts 15 s; 2012 speed boost.
+    - name: Melee
+      items:
+        - name: Eviction Notice
+          icon: eviction_notice
+          notes:
+            - +50% firing speed, -60% damage; no speed boost on hit, no max-health drain.
+        - name: Gloves of Running Urgently
+          icon: gloves_of_running_urgently
+          notes:
+            - +30% move speed while active, marked for death while active and 3 s after switching away, -25% damage.
+        - name: Warrior's Spirit
+          icon: warriors_spirit
+          notes:
+            - +30% damage, -20 max health; no extra damage taken, no health on kill.
+        - name: Fists of Steel
+          icon: fists_of_steel
+          notes:
+            - -40% ranged damage taken and +100% melee damage taken while active, 20% slower switch-to; no healing penalties.
+
+- key: engineer
+  name: Engineer
+  slots:
+    - name: Primary
+      items:
+        - name: Widowmaker
+          icon: widowmaker
+          when: Meet Your Match
+          notes:
+            - No bonus damage vs your sentry's target; hitting disguised Spies still gives metal.
+        - name: Pomson 6000
+          icon: pomson_6000
+          notes:
+            - The beam passes through enemies and deals 16 damage per tick.
+            - Drains Über and cloak at any distance.
+            - Old damage over distance. 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too).
+            - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
+            - Shots light a friendly Sniper's Huntsman arrow.
+    - name: Secondary
+      items:
+        - name: Wrangler
+          icon: wrangler
+          when: July 2013
+          notes:
+            - The shield doesn't slow repairs or ammo; wrangled sentries fire perfectly accurately; sentries come back on 1 s after you stop wrangling.
+        - name: Short Circuit
+          icon: short_circuit
+          notes:
+            - "Fires a short-range electrical field: 5 damage per hit, 35 metal per shot."
+            - The field destroys enemy projectiles in front of you *(approximate reach)*.
+            - No alt-fire orb.
+            - No continuous spark stream while holding fire.
+            - A lightning arc shoots from the arm to every projectile or enemy the field hits.
+    - name: Melee
+      items:
+        - name: Wrench and buildings
+          icon: wrench
+          when: Gun Mettle
+          notes:
+            - Wrench hits speed up construction as in 2012.
+            - Redeployed buildings build twice as fast (all buildings), as in 2012.
+            - Repairs use 2012 rates.
+            - Carrying a building slows you by 25%.
+            - Switching to a different melee weapon destroys your buildings.
+            - Teleporters cost 125 metal.
+            - No double upgrades during setup.
+        - name: Gunslinger
+          icon: gunslinger
+          notes:
+            - Mini-sentries build in 2.625 s at full health; they can't be repaired or sped up by wrench hits, and their gibs give metal.
+        - name: Jag
+          icon: jag
+          notes:
+            - +30% construction speed, -25% damage; normal swing speed, repair rate and damage vs buildings.
+        - name: Eureka Effect
+          icon: eureka_effect
+          notes:
+            - Alt-Fire teleports you to spawn and resupplies you; can't pick up buildings; normal construction speed, metal pickups and teleporter cost.
+    - name: Buildings
+      items:
+        - name: Sentry Gun
+          icon: build_pda
+          notes:
+            - Minigun damage resistance is 20% at level 2 and 33% at level 3 [Gun Mettle].
+            - A sapped sentry deals 34% damage to the sapping Spy.
+        - name: Teleporters
+          icon: build_pda
+          notes:
+            - Players don't get a glow outline after teleporting [July 2023] and have no sparkles around them after teleporting; no teleporter bread.
+
+- key: medic
+  name: Medic
+  slots:
+    - name: Primary
+      items:
+        - name: Crusader's Crossbow
+          icon: crusaders_crossbow
+          notes:
+            - Fires an arrow with a healing trail.
+            - Crossbow heals don't build Übercharge.
+            - Doesn't reload while holstered.
+            - About 1.4 s per shot.
+        - name: Overdose
+          icon: overdose
+          when: Meet Your Match
+          notes:
+            - -10% damage; up to +10% move speed at full Übercharge. The description says +10% again.
+    - name: Secondary
+      items:
+        - name: Medi Gun
+          icon: medi_gun
+          when: Tough Break
+          notes:
+            - No 3x Übercharge rate during setup.
+        - name: Quick-Fix
+          icon: quick_fix
+          notes:
+            - +25% Übercharge rate, can't overheal; can capture points while Über'd.
+            - Mirrors only Soldier and Demoman blast jumps; no Detonator / Scorch Shot jumps [July 24 2013].
+            - Healing a charging Demoman raises your max speed, but you aren't pulled along at full charge speed [Feb 7 2014].
+            - Only the Quick-Fix lets you match a faster heal target's speed.
+    - name: Melee
+      items:
+        - name: Vita-Saw
+          icon: vita_saw
+          notes:
+            - Keeps up to 20% Übercharge when you die (no organs, no Organs meter), -10 max health.
+        - name: Amputator
+          icon: amputator
+          when: Tough Break, Dec 17 2015
+          notes:
+            - Bonesaw damage, no health regen; the healing taunt doesn't build Übercharge; alt-fire doesn't start the taunt (taunt key only).
+        - name: Solemn Vow
+          icon: solemn_vow
+          notes:
+            - Normal firing speed.
+
+- key: sniper
+  name: Sniper
+  slots:
+    - name: Primary
+      items:
+        - name: Sniper Rifles
+          icon: sniper_rifle
+          when: Aug 27 2014
+          notes:
+            - You can jump right after a scoped shot again.
+        - name: Huntsman
+          icon: huntsman
+          notes:
+            - Releasing a shot in mid-air fires when you land; old draw speed.
+        - name: Sydney Sleeper
+          icon: sydney_sleeper
+          notes:
+            - Scoped shots after 1 s zoomed apply Jarate for a flat 8 s; no headshot mini-crits; doesn't extinguish teammates.
+        - name: Bazaar Bargain
+          icon: bazaar_bargain
+          notes:
+            - Scoped headshots give a head (max 7); scoped body shots or misses lose one.
+            - Charge rate changes with heads, including the doubled -20% penalty bug from before July 2013.
+        - name: Hitman's Heatmaker
+          icon: hitmans_heatmaker
+          notes:
+            - Focus turns on automatically when the meter is full, and speeds up the rifle's charge by 25%.
+    - name: Secondary
+      items:
+        - name: Cleaner's Carbine
+          icon: cleaners_carbine
+          notes:
+            - 3 s of crits on kill, -20% clip size, 35% slower firing.
+        - name: Razorback
+          icon: razorback
+          notes:
+            - Blocks one backstab, then it's gone until you respawn or resupply; no overheal penalty.
+        - name: Darwin's Danger Shield
+          icon: darwins_danger_shield
+          notes:
+            - +25 max health.
+        - name: Cozy Camper
+          icon: cozy_camper
+          notes:
+            - +1 health per second, no flinching while aiming, -20% knockback, -80% move speed while aiming.
+        - name: Jarate
+          icon: jarate
+          when: Tough Break
+          notes:
+            - Extinguishing teammates doesn't reduce its recharge.
+    - name: Melee
+      items:
+        - name: Bushwacka
+          icon: bushwacka
+          notes:
+            - Crits whenever it would mini-crit; +20% fire damage taken whenever equipped; normal random crits.
+
+- key: spy
+  name: Spy
+  slots:
+    - name: Revolver
+      items:
+        - name: Ambassador
+          icon: ambassador
+          notes:
+            - Headshots crit at any range with no crit damage falloff.
+        - name: L'Etranger
+          icon: letranger
+          notes:
+            - +15 cloak on hit, -20% damage; normal cloak duration.
+        - name: Enforcer
+          icon: enforcer
+          notes:
+            - +20% damage while **undisguised**; doesn't pierce resistances.
+        - name: Diamondback
+          icon: diamondback
+          when: Dec 2013
+          notes:
+            - Sapper kills give crits (not backstab kills).
+    - name: Sapper
+      items:
+        - name: Sapper / Red-Tape Recorder
+          icon: sapper
+          when: Mar 12 2013
+          notes:
+            - Breaks into 3 gibs when destroyed. Removed from a Dispenser, each gib gives 3 metal; otherwise they can't be picked up.
+    - name: Knife
+      items:
+        - name: Your Eternal Reward / Wanga Prick
+          icon: your_eternal_reward
+          notes:
+            - Backstab kills disguise you as the victim, silent kills; you can't disguise normally.
+        - name: Conniver's Kunai
+          icon: connivers_kunai
+          notes:
+            - -65 max health; backstabs absorb the victim's health up to 180.
+        - name: Big Earner
+          icon: big_earner
+          notes:
+            - +30% cloak on kill, -25 max health; no speed boost on kill.
+        - name: Spy-cicle
+          icon: spy_cicle
+          notes:
+            - Becomes fireproof for 2 s when hit by fire (no Über screen overlay); no afterburn immunity; silent killer.
+    - name: Watch
+      items:
+        - name: Dead Ringer
+          icon: dead_ringer
+          notes:
+            - Feign death lasts 6.5 s with 90% damage reduction.
+            - No speed boost or afterburn immunity while feigning.
+            - +80% cloak regen, +60% cloak drain; ammo refills cloak (35% max per pickup).
+            - No feign screen overlay.
+        - name: Cloak and Dagger
+          icon: cloak_and_dagger
+          notes:
+            - +100% cloak regen; ammo gives no cloak.
+        - name: Cloaking (all watches)
+          icon: invis_watch
+          when: Gun Mettle
+          notes:
+            - Debuffs no longer wear off faster while cloaked.

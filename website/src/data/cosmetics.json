@@ -1,0 +1,4148 @@
+[
+ {
+  "key": "all",
+  "name": "All Classes",
+  "items": [
+   {
+    "name": "A Rather Festive Tree",
+    "icon": "341",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Alien Swarm Parasite",
+    "icon": "189",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Amber's Rad As All Hell Hat",
+    "icon": "136",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Aperture Labs Hard Hat",
+    "icon": "420",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "The Athletic Supporter",
+    "icon": "345",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Atomic Accolade",
+    "icon": "767",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Awesomenauts Badge",
+    "icon": "818",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "B.M.O.C.",
+    "icon": "666",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Balloonicorn",
+    "icon": "738",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Benefactor's Kanmuri",
+    "icon": "409",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Bill's Hat",
+    "icon": "126",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Bolgan Family Crest",
+    "icon": "704",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Bolt Action Blitzer",
+    "icon": "756",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Bombinomicon",
+    "icon": "583",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Bounty Hat",
+    "icon": "332",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Bronze Dueling Badge",
+    "icon": "242",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Brown Bomber",
+    "icon": "671",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Cheater's Lament",
+    "icon": "125",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Clan Pride",
+    "icon": "625",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Companion Cube Pin",
+    "icon": "299",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Company Man",
+    "icon": "523",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Demoman Mask",
+    "icon": "271",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Deus Specs",
+    "icon": "522",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Dr's Dapper Topper",
+    "icon": "252",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Dr. Grordbort's Copper Crest",
+    "icon": "592",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Dr. Grordbort's Crest",
+    "icon": "443",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Dr. Grordbort's Silver Crest",
+    "icon": "636",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Dueler",
+    "icon": "711",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Earbuds",
+    "icon": "143",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Ebenezer",
+    "icon": "675",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Ellis' Cap",
+    "icon": "263",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Engineer Mask",
+    "icon": "275",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "First Place - ETF2L Highlander Tournament",
+    "icon": "499",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "First Place - Gamers With Jobs Tournament",
+    "icon": "496",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Flair!",
+    "icon": "619",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Frontline Field Recorder",
+    "icon": "302",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Full Head of Steam",
+    "icon": "668",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Gentle Munitionne of Leisure",
+    "icon": "774",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Ghastlier Gibus",
+    "icon": "279",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Ghastlierest Gibus",
+    "icon": "116",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Ghastly Gibus",
+    "icon": "584",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Gifting Man from Gifting Land",
+    "icon": "712",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Gold Dueling Badge",
+    "icon": "244",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Grizzled Veteran",
+    "icon": "164",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Hat of Undeniable Wealth and Respect",
+    "icon": "334",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Heavy Mask",
+    "icon": "273",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Holiday Headcase",
+    "icon": "667",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Horrific Headsplitter",
+    "icon": "291",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Horseless Headless Horsemann's Head",
+    "icon": "278",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Hot Dogger",
+    "icon": "614",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Human Cannonball",
+    "icon": "817",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Humanitarian's Hachimaki",
+    "icon": "408",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "J.Axer's Dapper Topper",
+    "icon": "134",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Killer Exclusive",
+    "icon": "538",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "License to Maim",
+    "icon": "296",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Lo-Fi Longwave",
+    "icon": "470",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Magnanimous Monarch",
+    "icon": "410",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Mann Co. Cap",
+    "icon": "261",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Manniversary Paper Hat",
+    "icon": "598",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Map Maker's Medallion",
+    "icon": "717",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Mark of the Saint",
+    "icon": "586",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Marxman",
+    "icon": "816",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Max's Severed Head",
+    "icon": "162",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Medic Mask",
+    "icon": "272",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Merc Medal",
+    "icon": "718",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Merc's Pride Scarf",
+    "icon": "541",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Mercenary",
+    "icon": "166",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Mildly Disturbing Halloween Mask",
+    "icon": "115",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Modest Pile of Hat",
+    "icon": "139",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "MONOCULUS!",
+    "icon": "581",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Noble Amassment of Hats",
+    "icon": "137",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Participant - ETF2L Highlander Tournament",
+    "icon": "502",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Participant - Gamers With Jobs Tournament",
+    "icon": "498",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Philateler",
+    "icon": "713",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Photo Badge",
+    "icon": "623",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Platinum Dueling Badge",
+    "icon": "245",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Point and Shoot",
+    "icon": "634",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Polycount Pin",
+    "icon": "262",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Primeval Warrior",
+    "icon": "170",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Professor Speks",
+    "icon": "343",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Proof of Purchase",
+    "icon": "471",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Pyro Mask",
+    "icon": "276",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Pyrovision Goggles",
+    "icon": "743",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Reissued License to Maim",
+    "icon": "1204",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Resurrection Associate Pin",
+    "icon": "422",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Saxton Hale Mask",
+    "icon": "277",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Scout Mask",
+    "icon": "268",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Seal Mask",
+    "icon": "582",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Second Place - ETF2L Highlander Tournament",
+    "icon": "500",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Second Place - Gamers With Jobs Tournament",
+    "icon": "497",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Silver Dueling Badge",
+    "icon": "243",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Sniper Mask",
+    "icon": "269",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Soldier Mask",
+    "icon": "270",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Soldier of Fortune",
+    "icon": "165",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Something Special For Someone Special",
+    "icon": "5075",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "SpaceChem Pin",
+    "icon": "432",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Spine-Chilling Skull",
+    "icon": "287",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Spine-Chilling Skull 2011",
+    "icon": "576",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Spine-Cooling Skull",
+    "icon": "579",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Spine-Tingling Skull",
+    "icon": "578",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Spine-Twisting Skull",
+    "icon": "580",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Spiral Sallet",
+    "icon": "473",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Spirit of Giving",
+    "icon": "655",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Spy Mask",
+    "icon": "274",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Summer Hat",
+    "icon": "492",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Summer Shades",
+    "icon": "486",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "TF Birthday Hat 2011",
+    "icon": "537",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Third Place - ETF2L Highlander Tournament",
+    "icon": "501",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Top Notch",
+    "icon": "640",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Towering Pillar of Hats",
+    "icon": "135",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Treasure Hat",
+    "icon": "333",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Euro Iron",
+    "icon": "693",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Euro Participant",
+    "icon": "698",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Euro Platinum",
+    "icon": "684",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Euro Silver",
+    "icon": "689",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Iron 1st Place",
+    "icon": "510",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Iron 2nd Place",
+    "icon": "511",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Iron 3rd Place",
+    "icon": "512",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Participant",
+    "icon": "503",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Platinum 1st Place",
+    "icon": "504",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Platinum 2nd Place",
+    "icon": "505",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Platinum 3rd Place",
+    "icon": "506",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Platinum Participant",
+    "icon": "683",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Silver 1st Place",
+    "icon": "507",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Silver 2nd Place",
+    "icon": "508",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Silver 3rd Place",
+    "icon": "509",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Silver Participant",
+    "icon": "688",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Tin 1st Place",
+    "icon": "694",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Tin 2nd Place",
+    "icon": "695",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "UGC Highlander Tin 3rd Place",
+    "icon": "696",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Uncle Sam",
+    "icon": "138",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Voodoo Juju",
+    "icon": "289",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Warsworn Helmet",
+    "icon": "702",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Wiki Cap",
+    "icon": "260",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "World Traveler's Hat",
+    "icon": "1899",
+    "classes": [
+     "scout",
+     "soldier",
+     "pyro",
+     "demoman",
+     "heavy",
+     "engineer",
+     "medic",
+     "sniper",
+     "spy"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "multi",
+  "name": "Multi-Class",
+  "items": [
+   {
+    "name": "All-Father",
+    "icon": "647",
+    "classes": [
+     "soldier",
+     "heavy"
+    ]
+   },
+   {
+    "name": "Champ Stamp",
+    "icon": "815",
+    "classes": [
+     "scout",
+     "heavy",
+     "engineer",
+     "sniper"
+    ]
+   },
+   {
+    "name": "Doublecross-Comm",
+    "icon": "766",
+    "classes": [
+     "sniper",
+     "spy"
+    ]
+   },
+   {
+    "name": "Dr. Whoa",
+    "icon": "639",
+    "classes": [
+     "medic",
+     "spy"
+    ]
+   },
+   {
+    "name": "Itsy Bitsy Spyer",
+    "icon": "646",
+    "classes": [
+     "engineer",
+     "sniper"
+    ]
+   },
+   {
+    "name": "Ornament Armament",
+    "icon": "641",
+    "classes": [
+     "soldier",
+     "pyro",
+     "demoman"
+    ]
+   },
+   {
+    "name": "Pocket Medic",
+    "icon": "392",
+    "classes": [
+     "soldier",
+     "heavy"
+    ]
+   },
+   {
+    "name": "Private Eye",
+    "icon": "388",
+    "classes": [
+     "demoman",
+     "medic",
+     "spy"
+    ]
+   },
+   {
+    "name": "Professor's Pineapple",
+    "icon": "768",
+    "classes": [
+     "soldier",
+     "pyro",
+     "demoman"
+    ]
+   },
+   {
+    "name": "Scrap Pack",
+    "icon": "754",
+    "classes": [
+     "pyro",
+     "medic"
+    ]
+   },
+   {
+    "name": "Team Captain",
+    "icon": "378",
+    "classes": [
+     "soldier",
+     "heavy",
+     "medic"
+    ]
+   },
+   {
+    "name": "Teufort Tooth Kicker",
+    "icon": "734",
+    "classes": [
+     "scout",
+     "soldier",
+     "demoman",
+     "engineer",
+     "sniper"
+    ]
+   },
+   {
+    "name": "Triad Trinket",
+    "icon": "814",
+    "classes": [
+     "scout",
+     "heavy",
+     "engineer",
+     "sniper",
+     "spy"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "scout",
+  "name": "Scout",
+  "items": [
+   {
+    "name": "B-Ankh!",
+    "icon": "547",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Backwards Ballcap",
+    "icon": "617",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Ball-Kicking Boots",
+    "icon": "540",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Baseball Bill's Sports Shine",
+    "icon": "111",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Batter's Helmet",
+    "icon": "52",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Big Elfin Deal",
+    "icon": "652",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Bombing Run",
+    "icon": "249",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Bonk Boy",
+    "icon": "451",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Bonk Helm",
+    "icon": "106",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Bootie Time",
+    "icon": "653",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Boston Boom-Bringer",
+    "icon": "707",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Cross-Comm Express",
+    "icon": "765",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Dillinger's Duffel",
+    "icon": "781",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "The El Jefe",
+    "icon": "539",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "The Essential Accessories",
+    "icon": "347",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Fast Learner",
+    "icon": "722",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Fed-Fightin' Fedora",
+    "icon": "780",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Flip-Flops",
+    "icon": "490",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Flipped Trilby",
+    "icon": "324",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Front Runner",
+    "icon": "760",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Futankhamun",
+    "icon": "548",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Hermes",
+    "icon": "633",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Hero's Tail",
+    "icon": "453",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Lucky No. 42",
+    "icon": "491",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Milkman",
+    "icon": "219",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Planeswalker Goggles",
+    "icon": "468",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Sign of the Wolf's School",
+    "icon": "454",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Stereoscopic Shades",
+    "icon": "630",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "The Superfan",
+    "icon": "346",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Troublemaker's Tossle Cap",
+    "icon": "150",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Void Monk Hair",
+    "icon": "788",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Whoopee Cap",
+    "icon": "174",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Wrap Battler",
+    "icon": "546",
+    "classes": [
+     "scout"
+    ]
+   },
+   {
+    "name": "Ye Olde Baker Boy",
+    "icon": "107",
+    "classes": [
+     "scout"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "soldier",
+  "name": "Soldier",
+  "items": [
+   {
+    "name": "Armored Authority",
+    "icon": "445",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Battle Bob",
+    "icon": "719",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Brain Bucket",
+    "icon": "434",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Captain's Cocktails",
+    "icon": "731",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Chieftain's Challenge",
+    "icon": "250",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Conquistador",
+    "icon": "721",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Cross-Comm Crash Helmet",
+    "icon": "764",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Defiant Spartan",
+    "icon": "340",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Exquisite Rack",
+    "icon": "339",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Fancy Dress Uniform",
+    "icon": "446",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Furious Fukaamigasa",
+    "icon": "395",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Gentle Manne's Service Medal",
+    "icon": "121",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Grenadier's Softcap",
+    "icon": "227",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Hat with No Name",
+    "icon": "631",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Helmet without a Home",
+    "icon": "732",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Hero's Hachimaki",
+    "icon": "360",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Honcho's Headgear",
+    "icon": "391",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Idiot Box",
+    "icon": "555",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Infernal Impaler",
+    "icon": "575",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Jumper's Jeepcap",
+    "icon": "417",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Killer's Kabuto",
+    "icon": "152",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Kringle Collection",
+    "icon": "650",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Lord Cockswain's Novelty Mutton Chops and Pipe",
+    "icon": "440",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Lord Cockswain's Pith Helmet",
+    "icon": "439",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Lucky Shot",
+    "icon": "701",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Lumbricus Lid",
+    "icon": "240",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Salty Dog",
+    "icon": "611",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Sergeant's Drill Hat",
+    "icon": "183",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Shoestring Budget",
+    "icon": "557",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Soldier's Stash",
+    "icon": "54",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Stahlhelm",
+    "icon": "516",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Stainless Pot",
+    "icon": "98",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Steel Pipes",
+    "icon": "556",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Stout Shako",
+    "icon": "251",
+    "classes": [
+     "soldier"
+    ]
+   },
+   {
+    "name": "Tyrant's Helm",
+    "icon": "99",
+    "classes": [
+     "soldier"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "pyro",
+  "name": "Pyro",
+  "items": [
+   {
+    "name": "Apparition's Aspect",
+    "icon": "571",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Attendant",
+    "icon": "213",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Birdcage",
+    "icon": "615",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Blazing Bull",
+    "icon": "549",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Brigade Helm",
+    "icon": "105",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Bubble Pipe",
+    "icon": "597",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Burning Bongos",
+    "icon": "746",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Connoisseur's Cap",
+    "icon": "394",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Cremator's Conscience",
+    "icon": "632",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Dead Cone",
+    "icon": "435",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Fallen Angel",
+    "icon": "550",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Flamboyant Flamenco",
+    "icon": "627",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Foster's Facade",
+    "icon": "335",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Handyman's Handle",
+    "icon": "253",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "HazMat Headcase",
+    "icon": "783",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Head Warmer",
+    "icon": "644",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Hottie's Hoodie",
+    "icon": "377",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Infernal Orchestrina",
+    "icon": "745",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Jingle Belt",
+    "icon": "651",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Last Breath",
+    "icon": "570",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Little Buddy",
+    "icon": "612",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Madame Dixie",
+    "icon": "321",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Moonman Backpack",
+    "icon": "596",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Napper's Respite",
+    "icon": "248",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Old Guadalajara",
+    "icon": "247",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Prancer's Pride",
+    "icon": "318",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Pyro's Beanie",
+    "icon": "51",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Pyromancer's Mask",
+    "icon": "316",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Respectless Rubber Glove",
+    "icon": "102",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Russian Rocketeer",
+    "icon": "820",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Sight for Sore Eyes",
+    "icon": "387",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Stately Steel Toe",
+    "icon": "481",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Stockbroker's Scarf",
+    "icon": "336",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Tail from the Crypt",
+    "icon": "551",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Tribal Bones",
+    "icon": "787",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Triboniophorus Tyrannus",
+    "icon": "151",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Triclops",
+    "icon": "761",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Vintage Merryweather",
+    "icon": "182",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Waxy Wayfinder",
+    "icon": "753",
+    "classes": [
+     "pyro"
+    ]
+   },
+   {
+    "name": "Whiskered Gentleman",
+    "icon": "175",
+    "classes": [
+     "pyro"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "demoman",
+  "name": "Demoman",
+  "items": [
+   {
+    "name": "A Whiff of the Old Brimstone",
+    "icon": "610",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Aladdin's Private Reserve",
+    "icon": "708",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Bird-Man of Aberdeen",
+    "icon": "776",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Bolgan",
+    "icon": "703",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Buccaneer's Bicorne",
+    "icon": "607",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Carouser's Capotain",
+    "icon": "259",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Conjurer's Cowl",
+    "icon": "465",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Dangeresque, Too?",
+    "icon": "295",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Demoman's Fro",
+    "icon": "47",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Glengarry Bonnet",
+    "icon": "100",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Grenadier Helm",
+    "icon": "786",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Hair of the Dog",
+    "icon": "543",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Hustler's Hallmark",
+    "icon": "146",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Liquor Locker",
+    "icon": "771",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Mask of the Shaman",
+    "icon": "514",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Pickled Paws",
+    "icon": "545",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Prince Tavish's Crown",
+    "icon": "342",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Reggaelator",
+    "icon": "390",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Reissued Dangeresque, Too?",
+    "icon": "1203",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Rimmed Raincatcher",
+    "icon": "216",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Samur-Eye",
+    "icon": "359",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Scotch Bonnet",
+    "icon": "306",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Scotsman's Stove Pipe",
+    "icon": "120",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Scottish Snarl",
+    "icon": "544",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Snapped Pupil",
+    "icon": "709",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Sober Stuntman",
+    "icon": "255",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Sultan's Ceremonial",
+    "icon": "403",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Tam O' Shanter",
+    "icon": "480",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Tavish DeGroot Experience",
+    "icon": "604",
+    "classes": [
+     "demoman"
+    ]
+   },
+   {
+    "name": "Tippler's Tricorne",
+    "icon": "179",
+    "classes": [
+     "demoman"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "heavy",
+  "name": "Heavy",
+  "items": [
+   {
+    "name": "Apparatchik's Apparel",
+    "icon": "777",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Big Chief",
+    "icon": "309",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Big Steel Jaw of Summer Fun",
+    "icon": "485",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Cadaver's Cranium",
+    "icon": "290",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Can Opener",
+    "icon": "561",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Capo's Capper",
+    "icon": "427",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Cold War Luchador",
+    "icon": "585",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Copper's Hard Top",
+    "icon": "478",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Coupe D'isaster",
+    "icon": "330",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Dealer's Visor",
+    "icon": "292",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Dragonborn Helmet",
+    "icon": "517",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Dread Knot",
+    "icon": "358",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Football Helmet",
+    "icon": "49",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Gym Rat",
+    "icon": "613",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Hard Counter",
+    "icon": "254",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Heavy Duty Rag",
+    "icon": "185",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Hound Dog",
+    "icon": "145",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Large Luchador",
+    "icon": "380",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Magnificent Mongolian",
+    "icon": "313",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Officer's Ushanka",
+    "icon": "96",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "One-Man Army",
+    "icon": "601",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Outdoorsman",
+    "icon": "603",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Pilotka",
+    "icon": "515",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Pugilist's Protector",
+    "icon": "246",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Purity Fist",
+    "icon": "524",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Reissued Dealer's Visor",
+    "icon": "1201",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Sandvich Safe",
+    "icon": "643",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Security Shades",
+    "icon": "479",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Soviet Stitch-Up",
+    "icon": "562",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Steel-Toed Stompers",
+    "icon": "563",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Storm Spirit's Jolly Hat",
+    "icon": "535",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Toss-Proof Towel",
+    "icon": "757",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "Tough Guy's Toque",
+    "icon": "97",
+    "classes": [
+     "heavy"
+    ]
+   },
+   {
+    "name": "War Head",
+    "icon": "635",
+    "classes": [
+     "heavy"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "engineer",
+  "name": "Engineer",
+  "items": [
+   {
+    "name": "Big Country",
+    "icon": "382",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Brainiac Goggles",
+    "icon": "591",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Brainiac Hairpiece",
+    "icon": "590",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Buckaroo's Hat",
+    "icon": "322",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Builder's Blueprints",
+    "icon": "606",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Buzz Killer",
+    "icon": "567",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Clockwerk's Helm",
+    "icon": "533",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Engineer's Cap",
+    "icon": "95",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Frontier Flyboy",
+    "icon": "568",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Googly Gazer",
+    "icon": "389",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Hetman's Headpiece",
+    "icon": "436",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Hotrod",
+    "icon": "148",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Idea Tube",
+    "icon": "784",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Industrial Festivizer",
+    "icon": "338",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Legend of Bugfoot",
+    "icon": "569",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Mining Light",
+    "icon": "48",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Ol' Geezer",
+    "icon": "399",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Pencil Pusher",
+    "icon": "605",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Pip-Boy",
+    "icon": "519",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Prairie Heel Biters",
+    "icon": "484",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Professor's Peculiarity",
+    "icon": "384",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Safe'n'Sound",
+    "icon": "178",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Stocking Stuffer",
+    "icon": "670",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Teddy Roosebelt",
+    "icon": "386",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Texas Half-Pants",
+    "icon": "755",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Texas Slim's Dome Shine",
+    "icon": "118",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Texas Ten Gallon",
+    "icon": "94",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Virtual Reality Headset",
+    "icon": "628",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Western Wear",
+    "icon": "379",
+    "classes": [
+     "engineer"
+    ]
+   },
+   {
+    "name": "Wingstick",
+    "icon": "520",
+    "classes": [
+     "engineer"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "medic",
+  "name": "Medic",
+  "items": [
+   {
+    "name": "Berliner's Bucket Helm",
+    "icon": "303",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Blighted Beak",
+    "icon": "315",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Couvre Corner",
+    "icon": "620",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Doctor's Sack",
+    "icon": "398",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Dr. Gogglestache",
+    "icon": "553",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Einstein",
+    "icon": "552",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Emerald Jarate",
+    "icon": "554",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Geisha Boy",
+    "icon": "363",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Gentleman's Gatsby",
+    "icon": "184",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Gentleman's Ushanka",
+    "icon": "778",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "German Gonzila",
+    "icon": "323",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Grimm Hatte",
+    "icon": "383",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Medic's Mountain Cap",
+    "icon": "381",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Nine-Pipe Problem",
+    "icon": "657",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Otolaryngologist's Mirror",
+    "icon": "104",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Physician's Procedure Mask",
+    "icon": "144",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Planeswalker Helm",
+    "icon": "467",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Prussian Pickelhaube",
+    "icon": "50",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Quadwrangler",
+    "icon": "769",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Surgeon's Side Satchel",
+    "icon": "770",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Surgeon's Stahlhelm",
+    "icon": "616",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Surgeon's Stethoscope",
+    "icon": "621",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Vintage Tyrolean",
+    "icon": "101",
+    "classes": [
+     "medic"
+    ]
+   },
+   {
+    "name": "Ze Goggles",
+    "icon": "177",
+    "classes": [
+     "medic"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "sniper",
+  "name": "Sniper",
+  "items": [
+   {
+    "name": "Anger",
+    "icon": "518",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Bloke's Bucket Hat",
+    "icon": "181",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Bushman's Boonie",
+    "icon": "720",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Crocleather Slouch",
+    "icon": "344",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Crocodile Smile",
+    "icon": "618",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Desert Marauder",
+    "icon": "400",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Flamingo Kid",
+    "icon": "762",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Fruit Shoot",
+    "icon": "759",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Garlic Flank Stake",
+    "icon": "566",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Holy Hunter",
+    "icon": "564",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Larrikin Robin",
+    "icon": "314",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Liquidator's Lid",
+    "icon": "779",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Lone Star",
+    "icon": "819",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Master's Yellow Belt",
+    "icon": "110",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Ol' Snaggletooth",
+    "icon": "229",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Outback Intellectual",
+    "icon": "645",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Professional's Panama",
+    "icon": "109",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Ritzy Rick's Hair Fixative",
+    "icon": "117",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Shooter's Sola Topi",
+    "icon": "158",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Silver Bullets",
+    "icon": "565",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Sniper's Snipin' Glass",
+    "icon": "534",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Swagman's Swatter",
+    "icon": "626",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Trophy Belt",
+    "icon": "53",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Villain's Veil",
+    "icon": "393",
+    "classes": [
+     "sniper"
+    ]
+   },
+   {
+    "name": "Your Worst Nightmare",
+    "icon": "600",
+    "classes": [
+     "sniper"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "spy",
+  "name": "Spy",
+  "items": [
+   {
+    "name": "Backbiter's Billycock",
+    "icon": "108",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Business Casual",
+    "icon": "782",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Camera Beard",
+    "icon": "103",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Charmer's Chapeau",
+    "icon": "397",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Cosa Nostra Cap",
+    "icon": "459",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Counterfeit Billycock",
+    "icon": "602",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Dashin' Hashshashin",
+    "icon": "637",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Détective Noir",
+    "icon": "319",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Familiar Fez",
+    "icon": "223",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Fancy Fedora",
+    "icon": "55",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Frenchman's Beret",
+    "icon": "180",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Griffin's Gog",
+    "icon": "559",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Intangible Ascot",
+    "icon": "560",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Janissary Ketche",
+    "icon": "437",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "L'Inspecteur",
+    "icon": "622",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Le Party Phantom",
+    "icon": "337",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Made Man",
+    "icon": "462",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Magistrate's Mullet",
+    "icon": "147",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Nanobalaclava",
+    "icon": "521",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Ninja Cowl",
+    "icon": "789",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Noh Mercy",
+    "icon": "361",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Rogue's Col Roule",
+    "icon": "483",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Sneaky Spats of Sneaking",
+    "icon": "763",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Spectre's Spectacles",
+    "icon": "629",
+    "classes": [
+     "spy"
+    ]
+   },
+   {
+    "name": "Under Cover",
+    "icon": "558",
+    "classes": [
+     "spy"
+    ]
+   }
+  ]
+ }
+]

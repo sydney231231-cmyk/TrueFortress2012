@@ -1,0 +1,77 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import Layout from "../layouts/default.astro";
+import cosmetics from "../data/cosmetics.json";
+
+type Cosmetic = { name: string; icon: string | null; classes: string[] };
+type Group = { key: string; name: string; items: Cosmetic[] };
+
+const groups = (cosmetics as Group[]).filter((group) => group.items.length > 0);
+
+const glob = <T,>(files: Record<string, T>, dir: string, ext: string) => (key: string) =>
+  (files[`../assets/icons/${dir}/${key}.${ext}`] as { default: ImageMetadata } | undefined)?.default;
+
+const cosmeticIcon = glob(import.meta.glob("../assets/icons/cosmetics/*.png", { eager: true }), "cosmetics", "png");
+const classIcon = glob(import.meta.glob("../assets/icons/classes/*.jpg", { eager: true }), "classes", "jpg");
+const jumpIcon = glob(import.meta.glob("../assets/icons/leaderboard/*.png", { eager: true }), "leaderboard", "png");
+
+for (const group of groups)
+  for (const item of group.items)
+    if (item.icon && !cosmeticIcon(item.icon)) throw new Error(`Missing cosmetic icon: ${item.icon}`);
+
+const total = groups.reduce((n, group) => n + group.items.length, 0);
+const className = (key: string) => key.charAt(0).toUpperCase() + key.slice(1);
+---
+
+<Layout
+  title="Cosmetics | True Fortress 2012"
+  description="Every cosmetic item available in True Fortress 2012: the hats and misc items released before August 15, 2012.">
+
+  <section class="page-intro">
+    <h1>Cosmetics</h1>
+    <p class="page-lead">
+      <span class="tf2-number">{total}</span> cosmetics from before August 15, 2012 can be equipped in True Fortress 2012.
+      Anything newer is hidden from your backpack.
+    </p>
+    <nav class="links class-jump" aria-label="Jump to class">
+      {groups.map((group) => {
+        const icon = jumpIcon(group.key);
+        return (
+          <a href={`#${group.key}`} class="class-jump-link">
+            {icon && <Image src={icon} alt="" width={48} height={48} class="class-jump-icon" loading="eager" decoding="async" />}
+            {group.name}
+          </a>
+        );
+      })}
+    </nav>
+  </section>
+
+  <div class="revert-classes">
+    {groups.map((group) => {
+      const portrait = classIcon(group.key);
+      return (
+        <section class="revert-class" id={group.key} aria-labelledby={`${group.key}-title`}>
+          <h2 id={`${group.key}-title`} class="revert-class-title">
+            {portrait && <Image src={portrait} alt="" width={128} height={128} class="class-icon" loading="lazy" decoding="async" />}
+            {group.name}
+            <span class="cosmetic-count">{group.items.length}</span>
+          </h2>
+          <div class="cosmetic-grid">
+            {group.items.map((item) => {
+              const icon = item.icon ? cosmeticIcon(item.icon) : undefined;
+              return (
+                <article class="question revert-card cosmetic-card">
+                  {icon && <Image src={icon} alt="" width={128} height={128} class="weapon-icon" loading="lazy" decoding="async" />}
+                  <h3>{item.name}</h3>
+                  {group.key === "multi" && <p class="cosmetic-classes">{item.classes.map(className).join(", ")}</p>}
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+
+</Layout>

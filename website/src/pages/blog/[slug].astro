@@ -1,0 +1,27 @@
+---
+import Layout from "../../layouts/default.astro";
+import { posts, formatDate } from "../../lib/blog";
+import { url } from "../../lib/url";
+
+export function getStaticPaths() {
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = post;
+---
+
+<Layout title={`${post.title} | True Fortress 2012`} description={post.summary}>
+
+  <article class="blog-post">
+    <p class="blog-date"><time datetime={post.date.toISOString().slice(0, 10)}>{formatDate(post.date)}</time></p>
+    <h1>{post.title}</h1>
+    <div class="blog-body">
+      <Content />
+    </div>
+    <div class="links">
+      <a href={url("/")}>Back to all news</a>
+    </div>
+  </article>
+
+</Layout>

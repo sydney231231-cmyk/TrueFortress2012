@@ -1,0 +1,63 @@
+﻿---
+import { Image } from "astro:assets";
+import logo from "../assets/tf2012/site_icon.png";
+import wordmark from "../assets/tf2012/wordmark.png";
+import { url } from "../lib/url";
+
+const currentPath = Astro.url.pathname;
+const navigation = [
+  { href: "/", label: "Home" },
+  { href: "/quickplay/", label: "Quickplay" },
+  { href: "/reverts/", label: "Reverts" },
+  { href: "/misc/", label: "Misc Changes" },
+  { href: "/cosmetics/", label: "Cosmetics" },
+  { href: "/servers/", label: "Servers" },
+  { href: "/about/", label: "About" },
+  { href: "/developer/", label: "Developer" },
+  { href: "/credits/", label: "Credits" },
+];
+
+const isCurrentPage = (href: string) =>
+  href === "/"
+    ? currentPath === url("/") || currentPath === url("") || currentPath.startsWith(url("/blog/"))
+    : currentPath.startsWith(url(href));
+---
+
+<header class="site-header">
+<div class="site-header-inner">
+
+  <a href={url("/")} class="brand">
+    <Image
+      src={logo}
+      class="logo"
+      alt=""
+      width={128}
+      height={128}
+      loading="eager"
+      decoding="async"
+    />
+    <Image
+      src={wordmark}
+      class="brand-wordmark"
+      alt=""
+      height={88}
+      densities={[1, 2]}
+      loading="eager"
+      decoding="async"
+    />
+    <span class="visually-hidden">True Fortress 2012</span>
+  </a>
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    {navigation.map((item) => (
+      <a
+        href={url(item.href)}
+        aria-current={isCurrentPage(item.href) ? "page" : undefined}
+      >
+        {item.label}
+      </a>
+    ))}
+  </nav>
+
+</div>
+</header>

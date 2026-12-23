@@ -1,0 +1,36 @@
+---
+import Layout from "../layouts/default.astro";
+import Notes from "../components/notes.astro";
+import type { Note } from "../lib/inline";
+import misc from "../data/misc.yaml";
+
+type Section = { key: string; name: string; when?: string; notes: Note[] };
+const sections = misc as Section[];
+---
+
+<Layout
+  title="Misc Changes | True Fortress 2012"
+  description="Gameplay, item, visual and map changes in True Fortress 2012 that aren't tied to a single weapon.">
+
+  <section class="page-intro">
+    <h1>Misc Changes</h1>
+    <p class="page-lead">
+      Everything else the mod brings back from 2012: general gameplay, set bonuses,
+      restored glitches, items, visuals and maps.
+    </p>
+    <nav class="links class-jump" aria-label="Jump to section">
+      {sections.map((section) => <a href={`#${section.key}`}>{section.name}</a>)}
+    </nav>
+  </section>
+
+  <div class="misc-sections">
+    {sections.map((section) => (
+      <section class="question misc-section" id={section.key} aria-labelledby={`${section.key}-title`}>
+        <h2 id={`${section.key}-title`}>{section.name}</h2>
+        {section.when && <span class="when">{section.when}</span>}
+        <Notes notes={section.notes} />
+      </section>
+    ))}
+  </div>
+
+</Layout>

@@ -1,0 +1,105 @@
+---
+import Layout from "../layouts/default.astro";
+import ExternalLink from "../components/external_link.astro";
+import discordIcon from "../assets/icons/discord.svg?url";
+import steamIcon from "../assets/icons/steam.svg?url";
+import githubIcon from "../assets/icons/github.svg?url";
+import youtubeIcon from "../assets/icons/youtube.svg?url";
+import trailer from "../data/trailer.yaml";
+import socials from "../data/socials.yaml";
+import { posts, formatDate } from "../lib/blog";
+import { url } from "../lib/url";
+
+// Only a plain YouTube video ID is accepted, so nothing else can end up in the embed URL.
+const trailerId = /^[A-Za-z0-9_-]{11}$/.test(String(trailer.youtube_id ?? "")) ? String(trailer.youtube_id) : "";
+---
+
+<Layout title="True Fortress 2012">
+
+<section class="home-hero">
+  <h1 class="visually-hidden">True Fortress 2012</h1>
+
+  <p class="home-tagline page-lead">
+    Remember TF2 before Mann vs. Machine? It's back. True Fortress 2012 is a free mod
+    that puts the game back the way it was in summer 2012. Old weapon stats, old HUD,
+    the 2012 maps, and <a href={url("/quickplay/")} class="tagline-highlight">Quickplay</a>.
+    Hit Start Playing and you're in a game. Me and a lot of helpful community members researched
+    everything we could to make this mod feel as accurate as possible.
+    {" "}<a href={url("/reverts/")}>See what changed &gt;&gt;&gt;</a>
+  </p>
+
+  <aside class="session-panel" aria-label="Download and community">
+    <div class="session-panel-content">
+      <h2>Play &amp; Community</h2>
+      <div class="links session-links">
+        <ExternalLink href={socials.download}>
+          <span class="button-icon" style={`--icon: url("${githubIcon}")`} aria-hidden="true"></span>
+          Download
+        </ExternalLink>
+        <ExternalLink href={socials.discord}>
+          <span class="button-icon" style={`--icon: url("${discordIcon}")`} aria-hidden="true"></span>
+          Discord Server
+        </ExternalLink>
+        <ExternalLink href={socials.steam}>
+          <span class="button-icon" style={`--icon: url("${steamIcon}")`} aria-hidden="true"></span>
+          Steam Group
+        </ExternalLink>
+        <ExternalLink href={socials.youtube}>
+          <span class="button-icon" style={`--icon: url("${youtubeIcon}")`} aria-hidden="true"></span>
+          YouTube
+        </ExternalLink>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<aside class="steam-release" aria-label="Steam release">
+  <span class="steam-release-icon" style={`--icon: url("${steamIcon}")`} aria-hidden="true"></span>
+  <p>
+    <strong>Coming to Steam:</strong> the full release is planned for around <strong>March 2027</strong>.
+    The date may change. Until then, play the free public playtests from
+    {" "}<ExternalLink href={socials.download}>GitHub</ExternalLink>.
+  </p>
+</aside>
+
+<section class="trailer" aria-labelledby="trailer-title">
+  <h2 id="trailer-title">Official Trailer</h2>
+  <div class="trailer-frame">
+    {trailerId ? (
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${trailerId}`}
+        title={trailer.title}
+        loading="lazy"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    ) : (
+      <div class="trailer-placeholder">
+        <span class="trailer-placeholder-icon" style={`--icon: url("${youtubeIcon}")`} aria-hidden="true"></span>
+        <p class="trailer-soon">Trailer Coming Soon</p>
+        <p>
+          Subscribe on
+          {" "}<ExternalLink href={socials.youtube}>YouTube</ExternalLink>{" "}
+          so you don't miss it.
+        </p>
+      </div>
+    )}
+  </div>
+</section>
+
+<section class="blog-list" aria-labelledby="news-title">
+  <h2 id="news-title">News &amp; Updates</h2>
+  {posts.map((post) => (
+    <article class="question blog-entry">
+      <p class="blog-date"><time datetime={post.date.toISOString().slice(0, 10)}>{formatDate(post.date)}</time></p>
+      <h3><a href={url(`/blog/${post.slug}/`)}>{post.title}</a></h3>
+      {post.summary && <p>{post.summary}</p>}
+      <div class="links">
+        <a href={url(`/blog/${post.slug}/`)}>Read more</a>
+      </div>
+    </article>
+  ))}
+</section>
+
+</Layout>

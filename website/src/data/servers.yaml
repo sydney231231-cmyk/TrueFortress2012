@@ -1,0 +1,9 @@
+# Servers currently listed in the True Fortress 2012 in-game server browser.
+# Servers use Steam networking (FakeIP), so their address changes on restart.
+# Players join them from the in-game server browser, not by IP.
+- name: True Fortress 2012 Playtest Server 1 | US Chicago
+  host: True Fortress 2012
+  region: North America
+  location: Chicago, US
+  mode: 2012 map rotation plus custom maps
+  official: true

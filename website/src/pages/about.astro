@@ -1,0 +1,61 @@
+---
+import Layout from "../layouts/default.astro";
+import ExternalLink from "../components/external_link.astro";
+import faq from "../data/faq.yaml";
+import socials from "../data/socials.yaml";
+import { url } from "../lib/url";
+
+type Social = keyof typeof socials;
+
+type FAQ = {
+  question: string;
+  answer: string;
+  link?: {
+    label: string;
+    social: Social;
+  };
+};
+
+const questions: FAQ[] = faq;
+---
+
+<Layout
+  title="About | True Fortress 2012"
+  description="About True Fortress 2012">
+
+  <section class="page-intro">
+    <h1>About</h1>
+    <p class="page-lead">
+      True Fortress 2012 is a free mod that recreates Team Fortress 2 as it was just before
+      the Mann vs. Machine update in August 2012.
+    </p>
+    <p class="page-lead">
+      Our mission is to recreate 2012 TF2 to the fullest accuracy we can.
+    </p>
+    <p class="page-lead">Join our Discord server and Steam group for news and playtests!</p>
+    <div class="links">
+      <ExternalLink href={socials.discord}>Discord Server</ExternalLink>
+      <ExternalLink href={socials.steam}>Steam Group</ExternalLink>
+      <a href={url("/servers/")}>Server List</a>
+    </div>
+  </section>
+
+  <div class="about-content">
+    <section class="faq-list" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">FAQ</h2>
+      {questions.map((item) => (
+        <article class="question">
+          <h3>{item.question}</h3>
+          <p>
+            {item.answer}
+            {item.link && (
+              <> <ExternalLink href={socials[item.link.social]}>{item.link.label}</ExternalLink>.</>
+            )}
+          </p>
+        </article>
+      ))}
+    </section>
+
+  </div>
+
+</Layout>

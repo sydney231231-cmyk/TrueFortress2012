@@ -1,0 +1,89 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import Layout from "../layouts/default.astro";
+import Notes from "../components/notes.astro";
+import reverts from "../data/reverts.yaml";
+
+type Item = { name: string; icon?: string; notes: string[] };
+type Slot = { name: string; items: Item[] };
+type ClassEntry = { key: string; name: string; slots: Slot[] };
+
+const classes = reverts as ClassEntry[];
+const icons = import.meta.glob<{ default: ImageMetadata }>("../assets/icons/weapons/*.png", { eager: true });
+const classIcons = import.meta.glob<{ default: ImageMetadata }>("../assets/icons/classes/*.jpg", { eager: true });
+const leaderboardIcons = import.meta.glob<{ default: ImageMetadata }>("../assets/icons/leaderboard/*.png", { eager: true });
+const leaderboardIconFor = (key: string) => {
+  const icon = leaderboardIcons[`../assets/icons/leaderboard/${key}.png`]?.default;
+  if (!icon) throw new Error(`Missing leaderboard icon: ${key}`);
+  return icon;
+};
+const classIconFor = (key: string) => {
+  const icon = classIcons[`../assets/icons/classes/${key}.jpg`]?.default;
+  if (!icon) throw new Error(`Missing class icon: ${key}`);
+  return icon;
+};
+const iconFor = (key?: string) => (key ? icons[`../assets/icons/weapons/${key}.png`]?.default : undefined);
+
+for (const entry of classes)
+  for (const slot of entry.slots)
+    for (const item of slot.items)
+      if (item.icon && !iconFor(item.icon)) throw new Error(`Missing weapon icon: ${item.icon}`);
+
+const itemCount = classes.reduce((n, c) => n + c.slots.reduce((m, s) => m + s.items.length, 0), 0);
+---
+
+<Layout
+  title="Weapon Reverts | True Fortress 2012"
+  description="Every weapon change True Fortress 2012 reverts to its pre-Mann vs. Machine (August 2012) state, by class and loadout slot.">
+
+  <section class="page-intro">
+    <h1>Weapon Reverts</h1>
+    <p class="page-lead">
+      {itemCount} weapons and weapon groups are back to how they were before August 15, 2012.
+    </p>
+    <nav class="links class-jump" aria-label="Jump to class">
+      {classes.map((entry) => (
+        <a href={`#${entry.key}`} class="class-jump-link">
+          <Image src={leaderboardIconFor(entry.key)} alt="" width={48} height={48} class="class-jump-icon" loading="eager" decoding="async" />
+          {entry.name}
+        </a>
+      ))}
+    </nav>
+  </section>
+
+  <div class="revert-classes">
+    {classes.map((entry) => (
+      <section class="revert-class" id={entry.key} aria-labelledby={`${entry.key}-title`}>
+        <h2 id={`${entry.key}-title`} class="revert-class-title">
+          <Image src={classIconFor(entry.key)} alt="" width={128} height={128} class="class-icon" loading="lazy" decoding="async" />
+          {entry.name}
+        </h2>
+        {entry.slots.map((slot) => (
+          <section class="revert-slot">
+            <h3 class="revert-slot-title">{slot.name}</h3>
+            <div class="revert-grid">
+              {slot.items.map((item) => {
+                const icon = iconFor(item.icon);
+                return (
+                  <article class="question revert-card">
+                    <header class="revert-card-header">
+                      {icon && (
+                        <Image src={icon} alt="" width={128} height={128} class="weapon-icon" loading="lazy" decoding="async" />
+                      )}
+                      <div>
+                        <h4>{item.name}</h4>
+                      </div>
+                    </header>
+                    <Notes notes={item.notes} dates={false} />
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        ))}
+      </section>
+    ))}
+  </div>
+
+</Layout>

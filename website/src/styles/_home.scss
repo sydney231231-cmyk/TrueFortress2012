@@ -1,0 +1,99 @@
+// IMPORTS
+
+@use './colors';
+@use './fonts';
+@use './layout';
+
+// RULES
+
+// > Home hero
+
+.home-hero {
+  width: min(100%, layout.$content-width);
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 1.5rem;
+}
+
+.home-tagline {
+  flex: 1 1 24rem;
+  margin: 0;
+  text-align: left;
+
+  > a {
+    color: colors.$primary;
+    text-decoration: underline;
+
+    &:hover,
+    &:focus-visible {
+      color: colors.$accent;
+    }
+  }
+}
+
+// > Session notifications panel
+
+.session-panel {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.7rem 1.1rem 0.7rem 0.5rem;
+  background: colors.$secondary-bg;
+  border-radius: 4px;
+}
+
+.session-soldier {
+  width: 5.75rem;
+  height: auto;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 0.4rem 0.4rem rgba(0, 0, 0, 0.28));
+}
+
+.session-panel-content {
+  display: grid;
+  gap: 0.55rem;
+
+  > h2 {
+    margin: 0;
+    color: colors.$text-color;
+    font-size: 1.3rem;
+  }
+}
+
+.session-links {
+  justify-content: flex-start;
+  gap: 0.5rem;
+
+  > a {
+    min-height: 1.9rem;
+    padding: 0.35rem 0.6rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .home-tagline {
+    text-align: center;
+  }
+
+  .session-panel {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .session-panel {
+    flex-direction: column;
+    padding: 0.9rem;
+    text-align: center;
+  }
+
+  .session-panel-content {
+    justify-items: center;
+  }
+}

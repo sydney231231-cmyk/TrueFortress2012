@@ -1,0 +1,569 @@
+// True Fortress 2012 pages: reverts, misc changes, servers, blog.
+// Uses the original layout's colors and fonts.
+
+@use './colors';
+@use './fonts';
+@use './layout';
+
+.logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 6px;
+}
+
+// > Shared bits
+
+.when {
+  display: inline-block;
+  margin-left: 0.35rem;
+  padding: 0.05rem 0.4rem;
+  color: colors.$text-soft;
+  background: colors.$surface-inset;
+  border: 1px solid colors.$border-muted;
+  border-radius: 3px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.approx {
+  color: colors.$text-muted;
+}
+
+.note-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: rgba(colors.$text-color, 0.8);
+  line-height: 1.55;
+
+  li + li {
+    margin-top: 0.3rem;
+  }
+
+  .note-list {
+    margin-top: 0.3rem;
+  }
+
+  strong {
+    color: colors.$text-color;
+  }
+
+  code {
+    padding: 0.05rem 0.3rem;
+    color: colors.$accent;
+    background: colors.$surface-inset;
+    border-radius: 3px;
+    font-size: 0.88em;
+  }
+}
+
+.class-jump {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+// > Reverts
+
+.revert-classes {
+  width: min(100%, layout.$content-width);
+  margin-inline: auto;
+  display: grid;
+  gap: 3rem;
+}
+
+.revert-class {
+  scroll-margin-top: 1rem;
+
+  > h2 {
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(colors.$text-color, 0.18);
+  }
+}
+
+.revert-slot {
+  margin-top: 1.5rem;
+}
+
+.revert-slot-title {
+  margin: 0 0 0.75rem;
+  color: colors.$text-soft;
+  font-size: 1.4rem;
+}
+
+.revert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  gap: 1rem;
+}
+
+.revert-card {
+  background: colors.$surface-card;
+
+  &:hover {
+    background: colors.$surface-card-hover;
+  }
+}
+
+.revert-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+
+  h4 {
+    margin: 0 0 0.25rem;
+    color: colors.$primary;
+    font-family: fonts.$tf2-build;
+    font-size: 1.2rem;
+    font-weight: normal;
+    text-transform: uppercase;
+    line-height: 1.05;
+  }
+
+  .when {
+    margin-left: 0;
+  }
+}
+
+.weapon-icon {
+  flex: 0 0 auto;
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  background: colors.$surface-inset;
+  border-radius: 4px;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.3));
+}
+
+// > Misc changes
+
+.misc-sections {
+  width: min(100%, 56rem);
+  margin-inline: auto;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.misc-section {
+  scroll-margin-top: 1rem;
+
+  > h2 {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+  }
+
+  > .when {
+    margin-left: 0.6rem;
+  }
+}
+
+// > Servers
+
+.tf-server-list {
+  width: min(100%, 56rem);
+  margin-inline: auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.tf-server-card > h3 {
+  line-height: 1.1;
+}
+
+.tf-server-meta {
+  margin: 0.5rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 0.6rem 1rem;
+
+  dt {
+    color: colors.$text-muted;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  dd {
+    margin: 0.1rem 0 0;
+    color: colors.$text-color;
+  }
+}
+
+// > Blog
+
+.blog-list {
+  width: min(100%, 56rem);
+  margin: 2.5rem auto 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.blog-entry {
+  > h3 a {
+    color: colors.$primary;
+
+    &:hover,
+    &:focus-visible {
+      color: colors.$accent;
+    }
+  }
+
+  > .links {
+    justify-content: flex-start;
+    margin-top: 0.75rem;
+  }
+}
+
+.blog-date {
+  margin: 0 0 0.35rem;
+  color: colors.$text-muted;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.blog-post {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+
+  > .links {
+    justify-content: flex-start;
+    margin-top: 2rem;
+  }
+}
+
+.blog-body {
+  margin-top: 1rem;
+  color: rgba(colors.$text-color, 0.85);
+  line-height: 1.65;
+
+  h2 {
+    margin: 1.5rem 0 0.5rem;
+    font-size: 1.8rem;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+// > Home: Quickplay feature
+
+.home-tagline .tagline-highlight {
+  color: colors.$primary;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.quickplay-feature {
+  width: min(100%, 64rem);
+  margin: 0 auto;
+  padding: 1.25rem 1.75rem 1.25rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: colors.$secondary-bg;
+  border: 1px solid colors.$primary;
+  border-left-width: 6px;
+  border-radius: 7px;
+}
+
+.quickplay-art {
+  flex: 0 0 auto;
+  width: 18rem;
+  height: auto;
+  // The art sits on black; lighten blends that black into the panel grey.
+  mix-blend-mode: lighten;
+}
+
+.quickplay-text {
+  flex: 1 1 auto;
+
+  > h2 {
+    margin-bottom: 0.6rem;
+    color: colors.$primary;
+  }
+
+  > p {
+    margin: 0 0 0.75rem;
+    font-family: fonts.$nunito;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 700px) {
+  .quickplay-feature {
+    flex-direction: column;
+    padding: 1rem 1.25rem 1.5rem;
+    text-align: center;
+  }
+
+  .quickplay-art {
+    width: min(100%, 16rem);
+  }
+
+  .quickplay-text > .note-list {
+    text-align: left;
+  }
+}
+
+// > Reverts: class icons
+
+.revert-class-title {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.class-icon {
+  flex: 0 0 auto;
+  width: 64px;
+  height: 64px;
+  border: 2px solid colors.$border-muted;
+  border-radius: 6px;
+}
+
+.class-jump > a.class-jump-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.class-jump-icon {
+  width: 24px;
+  height: 24px;
+}
+
+// > Header tabs in the TF2 font
+
+.site-nav > a {
+  font-family: fonts.$tf2-build;
+  font-weight: normal;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+// > Cosmetics (same look as the reverts cards)
+
+.cosmetic-grid {
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0.85rem;
+}
+
+.cosmetic-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 0.6rem;
+  text-align: center;
+
+  > .weapon-icon {
+    width: 80px;
+    height: 80px;
+  }
+
+  > h3 {
+    margin: 0;
+    color: colors.$primary;
+    font-family: fonts.$tf2-build;
+    font-size: 1rem;
+    font-weight: normal;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+}
+
+.cosmetic-classes {
+  margin: 0;
+  color: colors.$text-muted;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.cosmetic-count {
+  padding: 0.1rem 0.5rem;
+  color: colors.$text-soft;
+  background: colors.$surface-inset;
+  border: 1px solid colors.$border-muted;
+  border-radius: 4px;
+  font-family: fonts.$tf2-build;
+  font-size: 1.15rem;
+  font-weight: normal;
+}
+
+// > Home: Steam release notice
+
+.steam-release {
+  width: min(100%, 64rem);
+  margin: 2rem auto 0;
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  background: colors.$secondary-bg;
+  border: 1px solid rgba(colors.$text-color, 0.18);
+  border-radius: 7px;
+
+  > p {
+    margin: 0;
+    font-family: fonts.$nunito;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+
+  strong {
+    color: colors.$primary;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+.steam-release-icon {
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  background-color: colors.$text-color;
+  mask: var(--icon) center / contain no-repeat;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+}
+
+
+// > Credits: lead developer card
+
+.credit-lead {
+  border-color: colors.$primary;
+
+  > .note-list {
+    margin-top: 0.6rem;
+  }
+}
+
+.credit-lead-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+
+  > p {
+    margin: 0;
+    color: rgba(colors.$text-color, 0.74);
+    line-height: 1.6;
+  }
+}
+
+.credit-avatar {
+  object-fit: cover;
+}
+
+.tf2-number {
+  color: colors.$primary;
+  font-family: fonts.$tf2-build;
+  font-weight: normal;
+}
+
+// > Jump buttons (Reverts, Cosmetics, Misc) in the TF2 font
+
+.class-jump > a {
+  font-family: fonts.$tf2-build;
+  font-weight: normal;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+// > Home: trailer
+
+.trailer {
+  width: min(100%, 56rem);
+  margin: 2.5rem auto 0;
+
+  > h2 {
+    margin-bottom: 0.85rem;
+  }
+}
+
+.trailer-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: colors.$secondary-bg;
+  border: 1px solid rgba(colors.$text-color, 0.18);
+  border-radius: 7px;
+
+  > iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
+.trailer-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1rem;
+  text-align: center;
+
+  > p {
+    margin: 0;
+    color: rgba(colors.$text-color, 0.74);
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+.trailer-placeholder-icon {
+  width: 4rem;
+  height: 4rem;
+  background-color: colors.$primary;
+  mask: var(--icon) center / contain no-repeat;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+}
+
+.trailer-soon {
+  color: colors.$primary !important;
+  font-family: fonts.$tf2-build;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  text-transform: uppercase;
+}
+
+// > Header wordmark
+
+.brand-wordmark {
+  display: block;
+  width: auto;
+  height: 44px;
+  filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.26));
+}
+
+@media (max-width: 600px) {
+  .brand-wordmark {
+    height: 30px;
+  }
+}
+
+// > Home intro in the TF2 font
+
+.home-tagline.page-lead {
+  font-family: fonts.$tf2-build;
+  font-weight: normal;
+  font-size: clamp(1.15rem, 1.7vw, 1.35rem);
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}

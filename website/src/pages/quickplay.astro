@@ -1,0 +1,39 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../layouts/default.astro";
+import quickplayArt from "../assets/tf2012/quickplay_art.png";
+---
+
+<Layout
+  title="Quickplay | True Fortress 2012"
+  description="The 2012 Quickplay is back in True Fortress 2012: press Start Playing and you're in a game.">
+
+  <section class="page-intro">
+    <h1 id="quickplay-title">Quickplay Is Back!!!</h1>
+  </section>
+
+  <section class="quickplay-feature" aria-labelledby="quickplay-title">
+    <Image
+      src={quickplayArt}
+      class="quickplay-art"
+      alt="BLU Scout and Demoman riding a payload cart down the tracks, racing a RED cart"
+      width={360}
+      height={360}
+      densities={[1, 2]}
+      loading="eager"
+      decoding="async"
+    />
+    <div class="quickplay-text">
+      <p>
+        Press <strong>Start Playing</strong>, pick a game mode and you're in a game, just like in 2012.
+        The 2012 Quickplay finds a good server for you automatically, with no lobbies and no queue.
+      </p>
+      <ul class="note-list">
+        <li>Picks populated servers close to you first.</li>
+        <li>Finds both dedicated servers and servers players host from <strong>Create Server</strong>.</li>
+        <li>Choose dedicated servers, locally created servers, or both, from the gear button.</li>
+      </ul>
+    </div>
+  </section>
+
+</Layout>

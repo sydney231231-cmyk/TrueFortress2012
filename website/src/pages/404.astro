@@ -1,0 +1,23 @@
+---
+import Layout from "../layouts/default.astro";
+import { url } from "../lib/url";
+---
+
+<Layout 
+  title="404 | True Fortress 2012"
+  description="This page doesn't exist."
+  noindex>
+
+<div class="mid-align">
+
+  <h1>404</h1>
+
+  <p>The page you're looking for doesn't exist.</p>
+
+  <div class="links">
+    <a href={url("/")}>Return to homepage</a>
+  </div>
+
+</div>
+
+</Layout>

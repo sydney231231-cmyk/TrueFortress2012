@@ -1,0 +1,44 @@
+---
+import Layout from "../layouts/default.astro";
+import servers from "../data/servers.yaml";
+
+type Server = {
+  name: string;
+  host: string;
+  region: string;
+  location: string;
+  mode: string;
+  official?: boolean;
+};
+
+const list = servers as Server[];
+---
+
+<Layout
+  title="Servers | True Fortress 2012"
+  description="True Fortress 2012 servers you can find in the in-game server browser.">
+
+  <section class="page-intro">
+    <h1>Servers</h1>
+    <p class="page-lead">
+      These servers show up in the True Fortress 2012 in-game server browser.
+      They use Steam networking, so their addresses change on restart. Join them from
+      the server browser in the game.
+    </p>
+  </section>
+
+  <section class="tf-server-list" aria-label="Server list">
+    {list.map((server) => (
+      <article class="question tf-server-card">
+        <h3>{server.name}</h3>
+        <dl class="tf-server-meta">
+          <div><dt>Host</dt><dd>{server.host}{server.official && <span class="when">Official</span>}</dd></div>
+          <div><dt>Region</dt><dd>{server.region}</dd></div>
+          <div><dt>Location</dt><dd>{server.location}</dd></div>
+          <div><dt>Maps</dt><dd>{server.mode}</dd></div>
+        </dl>
+      </article>
+    ))}
+  </section>
+
+</Layout>
