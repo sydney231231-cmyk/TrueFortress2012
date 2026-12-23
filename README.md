@@ -5,7 +5,7 @@ CHECK RELEASE TAB FOR THE MOD!!!!!
 
 True Fortress 2012 is a free mod that recreates Team Fortress 2 as it was before Mann vs. Machine (August 2012). Specifically it's aimed to be as accurate to the triad pack update to the T
 
-This is the FIRST public playtest. Expect bugs, and please report them in the Issues tab.
+This is the FIRST public playtest. Expect bugs, and please report them in the Issues tab. Visit the website for more details https://sydney231231-cmyk.github.io/TrueFortress2012/
 
 Requirements
 - Steam
@@ -27,4 +27,3 @@ Server hosts: SourceMod is optional. See sourcemod_setup/README_SOURCEMOD.txt.
 CREDITS: Kradmas for letting me use their amazing hud
 
 
-A steam release is planned soon 
