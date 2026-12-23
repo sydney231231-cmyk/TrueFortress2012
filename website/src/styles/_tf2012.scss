@@ -563,7 +563,34 @@
 .home-tagline.page-lead {
   font-family: fonts.$tf2-build;
   font-weight: normal;
-  font-size: clamp(1.15rem, 1.7vw, 1.35rem);
-  line-height: 1.35;
+  font-size: clamp(0.95rem, 1.2vw, 1.08rem);
+  line-height: 1.45;
   letter-spacing: 0.01em;
+}
+
+// Home hero: centred blurb with the community links underneath
+.home-hero {
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.home-hero > .home-tagline {
+  flex: 0 0 auto;
+  width: min(100%, 62rem);
+  max-width: none;
+  text-align: center;
+}
+
+.home-hero > .session-panel {
+  flex: 0 0 auto;
+  padding: 0.8rem 1.25rem 0.95rem;
+}
+
+.home-hero .session-panel-content {
+  justify-items: center;
+}
+
+.home-hero .session-links {
+  justify-content: center;
 }
