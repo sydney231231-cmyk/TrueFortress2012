@@ -251,7 +251,7 @@
 
 .home-tagline .tagline-highlight {
   color: colors.$primary;
-  font-weight: 800;
+  font-weight: normal;
   text-decoration: none;
 }
 
@@ -583,13 +583,13 @@
 .brand-wordmark {
   display: block;
   width: auto;
-  height: 44px;
+  height: 64px;
   filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.26));
 }
 
 @media (max-width: 600px) {
   .brand-wordmark {
-    height: 30px;
+    height: 44px;
   }
 }
 

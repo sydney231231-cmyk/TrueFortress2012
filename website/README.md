@@ -23,11 +23,10 @@ npm run check
 npm run build
 ```
 
-Pushing changes under `website/` to `main` builds and deploys the site to GitHub Pages
-(`.github/workflows/deploy-website.yml` at the repository root).
-Live at https://sydney231231-cmyk.github.io/TrueFortress2012/
+Pushing to `main` builds and deploys the site to GitHub Pages
+(`.github/workflows/deploy.yml`).
 
 ## Credits
 
-Site layout by [_Spark](https://sparkhere-sys.github.io), used with permission
+[Website layout](https://vanillafortress.github.io) by [_Spark](https://sparkhere-sys.github.io), used with permission
 (MIT License, see `LICENSE`). See `THIRD_PARTY_NOTICES.md` for third-party assets.
