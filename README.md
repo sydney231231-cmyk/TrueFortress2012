@@ -13,8 +13,8 @@ Requirements
 - Source SDK Base 2013 Multiplayer (Steam Library -> Tools)
 
 Downloads
-- Windows: TrueFortress2012_PublicPlaytest9.zip
-- Linux / Steam Deck (runs through Proton): TrueFortress2012_PublicPlaytest9_Linux.tar.gz
+- Windows: TrueFortress2012_PublicPlaytest20.zip
+- Linux / Steam Deck (runs through Proton): TrueFortress2012_PublicPlaytest20_Linux.tar.gz
 
 Install
 Extract into your Steam "sourcemods" folder so you end up with
