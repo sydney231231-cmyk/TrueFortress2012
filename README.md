@@ -1,5 +1,5 @@
 # TrueFortress2012
-![App screenshot](IMG_7934.png)
+![App screenshot](truefortress2012.png)
 CHECK RELEASE TAB FOR THE MOD!!!!!
 
 
