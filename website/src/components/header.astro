@@ -1,6 +1,5 @@
 ﻿---
 import { Image } from "astro:assets";
-import logo from "../assets/tf2012/site_icon.png";
 import wordmark from "../assets/tf2012/wordmark.png";
 import { url } from "../lib/url";
 
@@ -27,15 +26,6 @@ const isCurrentPage = (href: string) =>
 <div class="site-header-inner">
 
   <a href={url("/")} class="brand">
-    <Image
-      src={logo}
-      class="logo"
-      alt=""
-      width={128}
-      height={128}
-      loading="eager"
-      decoding="async"
-    />
     <Image
       src={wordmark}
       class="brand-wordmark"
