@@ -426,10 +426,10 @@
           icon: short_circuit
           notes:
             - "Fires a short-range electrical field: 5 damage per hit, 35 metal per shot."
-            - The field destroys enemy projectiles up to 256 units in front of you.
+            - The field destroys enemy projectiles in front of you.
             - No alt-fire orb.
             - No continuous spark stream while holding fire.
-            - A lightning arc shoots from the arm to every player or projectile the field hits.
+            - A lightning arc shoots from the arm to every projectile or enemy the field hits.
     - name: Melee
       items:
         - name: Wrench and buildings
