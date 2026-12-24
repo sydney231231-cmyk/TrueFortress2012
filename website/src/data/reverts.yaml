@@ -527,7 +527,7 @@
         - name: Huntsman
           icon: huntsman
           notes:
-            - Releasing a shot in mid-air fires when you land; old draw speed.
+            - Releasing a shot in mid-air fires when you land.
         - name: Sydney Sleeper
           icon: sydney_sleeper
           notes:
