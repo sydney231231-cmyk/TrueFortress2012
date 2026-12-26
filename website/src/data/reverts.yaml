@@ -333,7 +333,7 @@
           icon: ullapool_caber
           notes:
             - Explosion deals 100 base damage with full close-range ramp-up.
-            - The explosion is explosive damage, not melee damage, and ignores damage and radius attributes, as in the August 2012 game files.
+            - The explosion is explosive damage, not melee damage, and ignores damage and radius attributes.
             - 35 melee damage; normal swing speed and switch speed [Tough Break].
 
 - key: heavy
