@@ -238,6 +238,7 @@
           when: Jungle Inferno
           notes:
             - Always crits burning players, -50% damage vs non-burning players, no random crits.
+            - "Trivia: just like in 2012, a swing can still roll a random crit and play the crit sound, but against a non-burning player the hit only does normal damage."
         - name: Third Degree
           icon: third_degree
           when: Sept 4 2012
