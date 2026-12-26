@@ -4,6 +4,12 @@
     Mann vs. Machine update (August 15, 2012): the old weapon stats, the old HUD and menus,
     Quickplay-era rules and the 2012 versions of the official maps.
 
+- question: How do you know this is accurate to 2012 TF2?
+  answer: |
+    I asked players who played TF2 back in that era for advice and checked the changes with
+    them, and I also got help from the developers of the weapon reverts plugin. Wherever
+    possible, values are also checked against the actual TF2 game files from August 2012.
+
 - question: When is it coming to Steam?
   answer: |
     The Steam release is planned for around March 2027. The date may change.
