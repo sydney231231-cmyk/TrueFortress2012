@@ -24,6 +24,16 @@
     - Classic rendering. No radial fog, no bicubic lightmaps.
     - "**The classic voice codec is back** as the server default, with security updates: voice data is checked before it's decoded, and it runs on Valve's maintained audio decoder instead of the old, unpatched Speex library."
 
+- key: qol
+  name: Modern quality-of-life settings
+  notes:
+    - "For convenience, a few modern quality-of-life options are allowed in the mod so they don't get in the way of a good game. They're only settings: nothing immersion-breaking, and none of them change balance or how 2012 played. You can turn any of them off in Options (Advanced)."
+    - Field of view defaults to **90** (was 75).
+    - Hit sounds and kill sounds are on by default.
+    - The Sniper Rifle plays a bell when the charge is full.
+    - Medi Gun heals on click (toggle) instead of needing to be held down.
+    - Automatic Medic callers are on, so Medics see hurt teammates who need healing.
+
 - key: set-bonuses
   name: Item set bonuses
   when: removed July 10 2013
@@ -69,10 +79,7 @@
 - key: visuals
   name: Visuals and models
   notes:
-    - 2012 first-person weapon models and class arms for stock weapons, Natascha, the Red-Tape Recorder, Flying Guillotine, Ambassador and Enforcer.
-    - The Lugermorph, Iron Curtain (including the reissues), Pretty Boy's Pocket Pistol and the Winger use their 2012 models.
-    - The Ambassador, Big Kill, L'Etranger, Enforcer and Diamondback use the old (pre-Love & War) Spy revolver reload animation.
-    - 2012 third-person models for the stock Shotgun, Pistol and PDAs.
+    - First-person weapon models and animations come from a 2013-style viewmodel pack (the one the mod used in its early days), with every weapon draw animation, the Spy watches and the disguise kit at the full 30 fps. The Kritzkrieg uses its 2012 model.
     - 2012 main menu characters, loading tips and HUD.
     - The main menu never shows the Mann vs. Machine background.
 
