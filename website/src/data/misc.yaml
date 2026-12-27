@@ -33,6 +33,8 @@
     - The Sniper Rifle plays a bell when the charge is full.
     - Medi Gun heals on click (toggle) instead of needing to be held down.
     - Automatic Medic callers are on, so Medics see hurt teammates who need healing.
+    - Auto reload is on, so weapons reload by themselves when you're not firing.
+    - Plus other small modern quality-of-life optimizations.
 
 - key: set-bonuses
   name: Item set bonuses
