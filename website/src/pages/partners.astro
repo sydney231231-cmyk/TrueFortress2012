@@ -1,0 +1,28 @@
+---
+import Layout from "../layouts/default.astro";
+import ExternalLink from "../components/external_link.astro";
+import socials from "../data/socials.yaml";
+---
+
+<Layout
+  title="Partners | True Fortress 2012"
+  description="Communities and projects that True Fortress 2012 partners with.">
+
+  <section class="page-intro">
+    <h1>Partners</h1>
+    <p class="page-lead">Communities and projects we partner with.</p>
+  </section>
+
+  <div class="about-content">
+    <section class="faq-list" aria-label="Partners">
+      <article class="question">
+        <h3>Vanilla Fortress</h3>
+        <p>
+          Check out Vanilla Fortress at
+          {" "}<ExternalLink href={socials.vftf}>vanillafortress.github.io</ExternalLink>.
+        </p>
+      </article>
+    </section>
+  </div>
+
+</Layout>
