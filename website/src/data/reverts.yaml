@@ -22,7 +22,8 @@
           when: Smissmas 2013
           notes:
             - Hype builds up while you run instead of from damage dealt.
-            - At full Hype you automatically get mini-crits on all weapons for 8 s.
+            - At full Hype you automatically get mini-crits on all weapons for 10 s, like after the Pyromania update (June 2012).
+            - No whoosh sound when Hype ends.
             - No extra mid-air jumps; no alt-fire activation.
         - name: Baby Face's Blaster
           icon: baby_faces_blaster
