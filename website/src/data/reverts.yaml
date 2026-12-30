@@ -139,6 +139,7 @@
           when: Meet Your Match
           notes:
             - 16 damage per hit.
+            - The old, bigger hitbox is back (about the size of a Dispenser), like before Gun Mettle.
             - Old damage over distance. 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too).
             - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
             - Shots light a friendly Sniper's Huntsman arrow.
@@ -412,6 +413,7 @@
           icon: pomson_6000
           notes:
             - The beam passes through enemies and deals 16 damage per tick.
+            - The old, bigger hitbox is back (about the size of a Dispenser), like before Gun Mettle.
             - Drains Über and cloak at any distance.
             - Old damage over distance. 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too).
             - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
