@@ -142,7 +142,8 @@
             - 16 damage per hit.
             - The old, bigger hitbox is back (about the size of a Dispenser), like before Gun Mettle.
             - Old damage over distance. 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too).
-            - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
+            - Sonic damage, so bullet resistance doesn't reduce it.
+            - Hits push enemies back a little (some knockback).
             - Shots light a friendly Sniper's Huntsman arrow.
         - name: Concheror
           icon: concheror
@@ -417,7 +418,8 @@
             - The old, bigger hitbox is back (about the size of a Dispenser), like before Gun Mettle.
             - Drains Über and cloak at any distance.
             - Old damage over distance. 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too).
-            - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
+            - Sonic damage, so bullet resistance doesn't reduce it.
+            - Hits push enemies back a little (some knockback).
             - Shots light a friendly Sniper's Huntsman arrow.
     - name: Secondary
       items:
