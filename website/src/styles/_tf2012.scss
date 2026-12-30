@@ -542,22 +542,31 @@
   }
 }
 
-// > Several trailers: newest big, older ones in a grid below
+// > Trailers: a row of smaller videos, newest first (3 per row on desktop, wraps on small screens)
 .trailer-item {
   margin: 0;
+  min-width: 0;
 
   > figcaption {
-    margin-top: 0.45rem;
+    margin-top: 0.4rem;
     color: rgba(colors.$text-color, 0.8);
-    font-size: 0.95rem;
+    font-size: 0.9rem;
+    line-height: 1.3;
   }
 }
 
 .trailer-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
-  gap: 1.25rem;
-  margin-top: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+
+  @media (max-width: 52rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (max-width: 34rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .trailer-placeholder {

@@ -15,7 +15,6 @@ import { url } from "../lib/url";
 const trailers = (Array.isArray(trailer.trailers) ? trailer.trailers : [])
   .map((t: { youtube_id?: unknown; title?: unknown }) => ({ id: String(t?.youtube_id ?? ""), title: String(t?.title ?? "True Fortress 2012 trailer") }))
   .filter((t: { id: string }) => /^[A-Za-z0-9_-]{11}$/.test(t.id));
-const [featuredTrailer, ...olderTrailers] = trailers;
 const embedAllow = "accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
 ---
 
@@ -69,36 +68,9 @@ const embedAllow = "accelerometer; clipboard-write; encrypted-media; gyroscope; 
 
 <section class="trailer" aria-labelledby="trailer-title">
   <h2 id="trailer-title">{trailers.length > 1 ? "Official Trailers" : "Official Trailer"}</h2>
-  {featuredTrailer ? (
-    <figure class="trailer-item">
-      <div class="trailer-frame">
-        <iframe
-          src={`https://www.youtube-nocookie.com/embed/${featuredTrailer.id}`}
-          title={featuredTrailer.title}
-          loading="lazy"
-          allow={embedAllow}
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-        ></iframe>
-      </div>
-      <figcaption>{featuredTrailer.title}</figcaption>
-    </figure>
-  ) : (
-    <div class="trailer-frame">
-      <div class="trailer-placeholder">
-        <span class="trailer-placeholder-icon" style={`--icon: url("${youtubeIcon}")`} aria-hidden="true"></span>
-        <p class="trailer-soon">Trailer Coming Soon</p>
-        <p>
-          Subscribe on
-          {" "}<ExternalLink href={socials.youtube}>YouTube</ExternalLink>{" "}
-          so you don't miss it.
-        </p>
-      </div>
-    </div>
-  )}
-  {olderTrailers.length > 0 && (
+  {trailers.length > 0 ? (
     <div class="trailer-grid">
-      {olderTrailers.map((t) => (
+      {trailers.map((t) => (
         <figure class="trailer-item">
           <div class="trailer-frame">
             <iframe
@@ -113,6 +85,18 @@ const embedAllow = "accelerometer; clipboard-write; encrypted-media; gyroscope; 
           <figcaption>{t.title}</figcaption>
         </figure>
       ))}
+    </div>
+  ) : (
+    <div class="trailer-frame">
+      <div class="trailer-placeholder">
+        <span class="trailer-placeholder-icon" style={`--icon: url("${youtubeIcon}")`} aria-hidden="true"></span>
+        <p class="trailer-soon">Trailer Coming Soon</p>
+        <p>
+          Subscribe on
+          {" "}<ExternalLink href={socials.youtube}>YouTube</ExternalLink>{" "}
+          so you don't miss it.
+        </p>
+      </div>
     </div>
   )}
 </section>

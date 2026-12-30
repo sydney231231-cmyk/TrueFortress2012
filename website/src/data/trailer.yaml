@@ -1,5 +1,5 @@
 # Official trailers shown on the home page, above News & Updates.
-# NEWEST FIRST: the first entry is shown big, the rest below it.
+# NEWEST FIRST: they are shown in a row of smaller videos (3 per row on desktop).
 # To add one, copy an entry and paste the YouTube video ID (the 11 characters after "watch?v=").
 # Example: for https://www.youtube.com/watch?v=dQw4w9WgXcQ the ID is dQw4w9WgXcQ
 # An empty list (trailers: []) shows the "coming soon" placeholder.
