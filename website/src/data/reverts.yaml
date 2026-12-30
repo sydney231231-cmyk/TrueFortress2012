@@ -170,6 +170,10 @@
           icon: mantreads
           notes:
             - No airblast resistance, no extra air control while blast jumping, no "stomp" text above the victim.
+        - name: Gunboats
+          icon: gunboats
+          notes:
+            - Not allowed in Medieval Mode.
     - name: Melee
       items:
         - name: Market Gardener
