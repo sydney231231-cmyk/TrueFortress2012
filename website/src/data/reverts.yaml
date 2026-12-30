@@ -630,7 +630,8 @@
         - name: Dead Ringer
           icon: dead_ringer
           notes:
-            - Feign death lasts 6.5 s with 90% damage reduction.
+            - Feign death lasts 6.5 s with a flat 90% damage reduction.
+            - Damage taken does not decrease the duration of the Feign Death effect.
             - No speed boost or afterburn immunity while feigning.
             - +80% cloak regen, +60% cloak drain; ammo refills cloak (35% max per pickup).
             - No feign screen overlay.
