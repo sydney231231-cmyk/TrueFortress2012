@@ -542,6 +542,24 @@
   }
 }
 
+// > Several trailers: newest big, older ones in a grid below
+.trailer-item {
+  margin: 0;
+
+  > figcaption {
+    margin-top: 0.45rem;
+    color: rgba(colors.$text-color, 0.8);
+    font-size: 0.95rem;
+  }
+}
+
+.trailer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
 .trailer-placeholder {
   position: absolute;
   inset: 0;
