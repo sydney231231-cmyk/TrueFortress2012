@@ -16,6 +16,7 @@
           when: Gun Mettle, July 2015
           notes:
             - No increased knockback taken, no airblast vulnerability, no alt-fire shove.
+            - Uses secondary ammo again, so it shares one reserve with your pistol (it switched to primary ammo in Gun Mettle).
         - name: Soda Popper
           icon: soda_popper
           when: Smissmas 2013
