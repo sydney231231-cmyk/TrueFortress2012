@@ -267,12 +267,12 @@
   slots:
     - name: Primary
       items:
-        - name: Grenade Launcher / Stickybomb Launcher
+        - name: Grenade Launcher
           icon: grenade_launcher
           when: Smissmas 2014
           notes:
-            - Explosion radius 159 units.
-            - Old damage spread.
+            - Explosion radius 159 units (cut to 146 in Smissmas 2014).
+            - Old damage spread (+/-10%, now +/-2%).
             - Blast jumps use the full radius.
             - Direct-hit grenades don't get automatic full damage; damage depends on how close the blast is to the target's feet or center, as before Dec 22 2014.
         - name: Loch-n-Load
@@ -299,9 +299,13 @@
             - Impact damage at any point of the charge, +15% explosive resistance, normal recharge rate.
         - name: Stickybomb Launchers
           icon: stickybomb_launcher
-          when: Sept 2014
+          when: Smissmas 2014
           notes:
-            - Stickybombs can be detonated while taunting.
+            - Explosion radius 159 units (cut to 146 in Smissmas 2014).
+            - Air-detonated stickybombs always have the full blast radius. Since Smissmas 2014 a stickybomb detonated in the air starts at 85% radius and only reaches 100% 2 s after arming.
+            - Old damage spread (+/-10%, now +/-2%).
+            - Sticky jumps use the full radius.
+            - Stickybombs can be detonated while taunting (removed in Sept 2014).
         - name: Sticky Jumper
           icon: sticky_jumper
           notes:
