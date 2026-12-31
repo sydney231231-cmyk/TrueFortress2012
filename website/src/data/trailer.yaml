@@ -4,6 +4,8 @@
 # Example: for https://www.youtube.com/watch?v=dQw4w9WgXcQ the ID is dQw4w9WgXcQ
 # An empty list (trailers: []) shows the "coming soon" placeholder.
 trailers:
+  - youtube_id: "i060wmdJVPc"
+    title: "True Fortress 2012 - Gameplay Playtest Clips 2"
   - youtube_id: "bDC4IGs5gb4"
     title: "True Fortress 2012 - Gameplay Clips 1"
   - youtube_id: "4ISuau8Jw-g"
