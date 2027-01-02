@@ -28,14 +28,29 @@ if (!key) {
   process.exit(0);
 }
 
-const params = new URLSearchParams({ key, filter: `\\gamedir\\${GAMEDIR}`, limit: "500" });
-const url = `https://api.steampowered.com/IGameServersService/GetServerList/v1/?${params}`;
+// Source SDK Base 2013 Multiplayer - the app every Source mod server runs under
+const APPID = "243750";
 
-try {
-  const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
+async function query(filter) {
+  const params = new URLSearchParams({ key, filter, limit: "5000" });
+  const res = await fetch(`https://api.steampowered.com/IGameServersService/GetServerList/v1/?${params}`, {
+    signal: AbortSignal.timeout(20000),
+  });
   if (!res.ok) throw new Error(`Steam answered HTTP ${res.status}`);
   const body = await res.json();
-  const raw = Array.isArray(body?.response?.servers) ? body.response.servers : [];
+  return Array.isArray(body?.response?.servers) ? body.response.servers : [];
+}
+
+try {
+  let raw = await query(`\\appid\\${APPID}\\gamedir\\${GAMEDIR}`);
+  if (raw.length === 0) {
+    // diagnostics only (public info): which mod folders Steam lists for this app
+    const all = await query(`\\appid\\${APPID}`);
+    const dirs = {};
+    for (const s of all) dirs[String(s.gamedir ?? "?")] = (dirs[String(s.gamedir ?? "?")] ?? 0) + 1;
+    console.log(`No ${GAMEDIR} servers found; app ${APPID} has ${all.length} server(s) by folder: ${JSON.stringify(dirs)}`);
+    raw = all;
+  }
 
   const servers = raw
     .filter((s) => String(s.gamedir ?? "").toLowerCase() === GAMEDIR)
