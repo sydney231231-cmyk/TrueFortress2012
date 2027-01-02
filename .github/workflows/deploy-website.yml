@@ -8,6 +8,9 @@ on:
       - "website/**"
       - ".github/workflows/deploy-website.yml"
   workflow_dispatch:
+  # refresh the live server list on the Servers page every 10 minutes
+  schedule:
+    - cron: "*/10 * * * *"
 
 permissions:
   contents: read
@@ -36,6 +39,10 @@ jobs:
           cache-dependency-path: website/package-lock.json
 
       - run: npm ci
+      - name: Fetch live server list
+        run: node scripts/fetch-servers.mjs
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
       - run: npm run build
 
       - uses: actions/upload-pages-artifact@v5

@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/default.astro";
 import servers from "../data/servers.yaml";
+import live from "../data/live_servers.json";
 
 type Server = {
   name: string;
@@ -11,34 +12,95 @@ type Server = {
   official?: boolean;
 };
 
+type LiveServer = {
+  name: string;
+  map: string;
+  players: number;
+  bots: number;
+  max_players: number;
+  os: string;
+};
+
 const list = servers as Server[];
+const liveData = live as { ok: boolean; updated: string; servers: LiveServer[] };
+const liveList = liveData.ok ? liveData.servers : [];
+
+// Known servers (servers.yaml) add their host / region / location to the live entry with the same name.
+const known = new Map(list.map((s) => [s.name, s]));
+const offline = list.filter((s) => !liveList.some((l) => l.name === s.name));
+const totalPlayers = liveList.reduce((sum, s) => sum + s.players, 0);
 ---
 
 <Layout
   title="Servers | True Fortress 2012"
-  description="True Fortress 2012 servers you can find in the in-game server browser.">
+  description="True Fortress 2012 servers online right now, from the Steam server list.">
 
   <section class="page-intro">
     <h1>Servers</h1>
     <p class="page-lead">
-      These servers show up in the True Fortress 2012 in-game server browser.
-      They use Steam networking, so their addresses change on restart. Join them from
-      the server browser in the game.
+      Every True Fortress 2012 server that is online right now, from Steam's server list.
+      Servers use Steam networking, so join them from the server browser in the game.
     </p>
   </section>
 
   <section class="tf-server-list" aria-label="Server list">
-    {list.map((server) => (
-      <article class="question tf-server-card">
-        <h3>{server.name}</h3>
+    {liveData.ok ? (
+      <p class="tf-server-status">
+        <strong>{liveList.length}</strong> {liveList.length === 1 ? "server" : "servers"} online,
+        <strong>{totalPlayers}</strong> {totalPlayers === 1 ? "player" : "players"}.
+        <span class="tf-server-updated" data-updated={liveData.updated}>
+          Updated {new Date(liveData.updated).toUTCString()}.
+        </span>
+      </p>
+    ) : (
+      <p class="tf-server-status">The live server list couldn't be loaded right now. It refreshes every few minutes.</p>
+    )}
+
+    {liveList.map((server) => {
+      const info = known.get(server.name);
+      return (
+        <article class="question tf-server-card">
+          <h3>{server.name}{info?.official && <span class="when">Official</span>}</h3>
+          <dl class="tf-server-meta">
+            <div><dt>Map</dt><dd>{server.map || "-"}</dd></div>
+            <div>
+              <dt>Players</dt>
+              <dd>
+                {server.players} / {server.max_players}
+                {server.bots > 0 && <span class="tf-server-bots"> ({server.bots} {server.bots === 1 ? "bot" : "bots"})</span>}
+              </dd>
+            </div>
+            {info && <div><dt>Location</dt><dd>{info.location}</dd></div>}
+            {info && <div><dt>Maps</dt><dd>{info.mode}</dd></div>}
+          </dl>
+        </article>
+      );
+    })}
+
+    {liveData.ok && liveList.length === 0 && (
+      <p class="tf-server-status">No servers are online at the moment.</p>
+    )}
+
+    {offline.map((server) => (
+      <article class="question tf-server-card tf-server-offline">
+        <h3>{server.name}{server.official && <span class="when">Official</span>}</h3>
         <dl class="tf-server-meta">
-          <div><dt>Host</dt><dd>{server.host}{server.official && <span class="when">Official</span>}</dd></div>
-          <div><dt>Region</dt><dd>{server.region}</dd></div>
+          <div><dt>Status</dt><dd>{liveData.ok ? "Offline" : "Unknown"}</dd></div>
           <div><dt>Location</dt><dd>{server.location}</dd></div>
           <div><dt>Maps</dt><dd>{server.mode}</dd></div>
         </dl>
       </article>
     ))}
   </section>
+
+  <script>
+    // "Updated 4 min ago" in the visitor's browser
+    const el = document.querySelector<HTMLElement>(".tf-server-updated");
+    const when = el?.dataset.updated ? Date.parse(el.dataset.updated) : NaN;
+    if (el && !Number.isNaN(when)) {
+      const mins = Math.max(0, Math.round((Date.now() - when) / 60000));
+      el.textContent = mins < 1 ? "Updated just now." : `Updated ${mins} min ago.`;
+    }
+  </script>
 
 </Layout>

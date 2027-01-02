@@ -190,6 +190,23 @@
   }
 }
 
+.tf-server-status {
+  margin: 0;
+  color: colors.$text-muted;
+
+  strong {
+    color: colors.$text-color;
+  }
+}
+
+.tf-server-bots {
+  color: colors.$text-muted;
+}
+
+.tf-server-offline {
+  opacity: 0.6;
+}
+
 // > Blog
 
 .blog-list {
